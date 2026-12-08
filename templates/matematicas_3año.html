@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemáticas - Tercer año | Mundo del Saber</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/matematicas_3año.css') }}">
+</head>
+<body>
+
+<header class="encabezado">
+    <a href="{{ url_for('matematicas_3año') }}" class="logo">
+        <span class="logo-icono">✦</span>
+        <span>MUNDO DEL SABER</span>
+    </a>
+
+    <a href="{{ url_for('matematicas') }}" class="regresar">
+        ← Regresar
+    </a>
+</header>
+
+<main class="contenedor">
+
+    <section class="portada">
+        <span class="etiqueta">MATEMÁTICAS · SECUNDARIA</span>
+        <h1>Matemáticas de tercer año</h1>
+        <p>
+            En este nivel aprenderás a resolver problemas mediante expresiones
+            algebraicas, ecuaciones, funciones y sistemas matemáticos.
+            Estos conocimientos ayudan a comprender situaciones de la vida diaria
+            y a desarrollar el razonamiento lógico.
+        </p>
+        <div class="portada-dato">
+            <span>4 temas principales</span>
+            <span>Aprende paso a paso</span>
+        </div>
+    </section>
+
+    <nav class="indice">
+        <h2>Contenido de aprendizaje</h2>
+        <a href="#tema1">1. Productos notables y factorización</a>
+        <a href="#tema2">2. Ecuaciones cuadráticas</a>
+        <a href="#tema3">3. Funciones lineales y cuadráticas</a>
+        <a href="#tema4">4. Sistemas de ecuaciones</a>
+    </nav>
+
+    <section class="tema" id="tema1">
+        <div class="numero">01</div>
+        <div class="contenido-tema">
+            <span class="etiqueta">ÁLGEBRA</span>
+            <h2>Productos notables y factorización</h2>
+
+            <p>
+                Los productos notables son multiplicaciones algebraicas que
+                siguen reglas específicas. Permiten desarrollar expresiones
+                de manera más rápida sin realizar todas las multiplicaciones
+                por separado.
+            </p>
+
+            <h3>Cuadrado de un binomio</h3>
+            <p>
+                Se obtiene elevando al cuadrado cada término y sumando o
+                restando el doble producto de ambos términos.
+            </p>
+            <div class="formula">
+                (a + b)² = a² + 2ab + b²
+            </div>
+            <div class="formula">
+                (a - b)² = a² - 2ab + b²
+            </div>
+
+            <h3>Binomios conjugados</h3>
+            <p>
+                Son dos binomios que tienen los mismos términos, pero uno
+                contiene una suma y el otro una resta.
+            </p>
+            <div class="formula">
+                (a + b)(a - b) = a² - b²
+            </div>
+
+            <h3>Factorización</h3>
+            <p>
+                Es el procedimiento contrario al desarrollo de productos
+                algebraicos. Consiste en expresar una suma o resta como una
+                multiplicación de factores.
+            </p>
+
+            <div class="ejemplo">
+                <h4>Ejemplo</h4>
+                <p>La expresión x² + 5x + 6 puede escribirse como:</p>
+                <div class="formula">(x + 2)(x + 3)</div>
+                <p>
+                    Al multiplicar los factores se obtiene nuevamente
+                    x² + 5x + 6.
+                </p>
+            </div>
+
+            <h3>¿Para qué sirve?</h3>
+            <p>
+                Se utiliza para simplificar expresiones, resolver ecuaciones,
+                encontrar valores desconocidos y representar situaciones
+                matemáticas de distintas maneras.
+            </p>
+        </div>
+    </section>
+
+    <section class="tema" id="tema2">
+        <div class="numero">02</div>
+        <div class="contenido-tema">
+            <span class="etiqueta">ECUACIONES</span>
+            <h2>Ecuaciones cuadráticas</h2>
+
+            <p>
+                Una ecuación cuadrática es una igualdad algebraica en la que
+                la incógnita tiene como mayor exponente el número dos.
+                Su forma general es:
+            </p>
+
+            <div class="formula">
+                ax² + bx + c = 0
+            </div>
+
+            <p>
+                Las letras a, b y c representan números conocidos. La letra x
+                representa la incógnita y el valor de a no puede ser cero.
+            </p>
+
+            <h3>Elementos de una ecuación cuadrática</h3>
+            <ul>
+                <li><strong>a:</strong> coeficiente del término cuadrático.</li>
+                <li><strong>b:</strong> coeficiente del término lineal.</li>
+                <li><strong>c:</strong> término independiente.</li>
+                <li><strong>x:</strong> incógnita que se desea encontrar.</li>
+            </ul>
+
+            <h3>Formas de resolverlas</h3>
+            <p>
+                Existen diferentes métodos para encontrar las soluciones
+                de una ecuación cuadrática:
+            </p>
+            <ul>
+                <li>Factorización: se descompone la expresión en factores.</li>
+                <li>Fórmula general: permite calcular las soluciones usando
+                    los coeficientes de la ecuación.</li>
+                <li>Completar el cuadrado: transforma la ecuación en una
+                    expresión que contiene un binomio al cuadrado.</li>
+            </ul>
+
+            <div class="formula">
+                x = (-b ± √(b² - 4ac)) / 2a
+            </div>
+
+            <div class="ejemplo">
+                <h4>Ejemplo</h4>
+                <p>Considera la ecuación:</p>
+                <div class="formula">x² - 5x + 6 = 0</div>
+                <p>Se puede factorizar de esta manera:</p>
+                <div class="formula">(x - 2)(x - 3) = 0</div>
+                <p>
+                    Por lo tanto, sus soluciones son x = 2 y x = 3.
+                </p>
+            </div>
+
+            <h3>Discriminante</h3>
+            <p>
+                El discriminante es la parte de la fórmula general que se
+                encuentra dentro de la raíz: b² - 4ac. Permite conocer
+                cuántas soluciones reales tiene una ecuación cuadrática.
+            </p>
+        </div>
+    </section>
+    <section class="tema" id="tema3">
+        <div class="numero">03</div>
+        <div class="contenido-tema">
+            <span class="etiqueta">FUNCIONES</span>
+            <h2>Funciones lineales y cuadráticas</h2>
+
+            <p>
+                Una función relaciona dos variables, generalmente llamadas
+                x y y. A cada valor de entrada le corresponde un valor de
+                salida. Se utilizan para representar y analizar relaciones
+                entre cantidades.
+            </p>
+
+            <h3>Funciones lineales</h3>
+            <p>
+                Una función lineal representa una relación cuya gráfica es
+                una línea recta. Su forma más común es:
+            </p>
+            <div class="formula">y = mx + b</div>
+
+            <ul>
+                <li><strong>m:</strong> representa la pendiente o inclinación
+                    de la recta.</li>
+                <li><strong>b:</strong> indica el punto donde la recta cruza
+                    el eje vertical.</li>
+                <li><strong>x:</strong> es la variable independiente.</li>
+                <li><strong>y:</strong> es la variable dependiente.</li>
+            </ul>
+
+            <div class="ejemplo">
+                <h4>Ejemplo</h4>
+                <p>
+                    Si una persona paga $20 de transporte por cada viaje,
+                    el costo total depende de la cantidad de viajes.
+                </p>
+                <div class="formula">y = 20x</div>
+                <p>
+                    Si realiza 3 viajes, el costo será de $60.
+                </p>
+            </div>
+
+            <h3>Funciones cuadráticas</h3>
+            <p>
+                Son funciones en las que la variable independiente aparece
+                elevada al cuadrado. Su gráfica tiene forma de parábola.
+            </p>
+            <div class="formula">y = ax² + bx + c</div>
+
+            <p>
+                La parábola puede abrir hacia arriba o hacia abajo,
+                dependiendo del signo del coeficiente a. También posee
+                un vértice, que representa su punto máximo o mínimo.
+            </p>
+
+            <h3>Diferencias principales</h3>
+            <ul>
+                <li>La función lineal tiene una gráfica en forma de recta.</li>
+                <li>La función cuadrática tiene una gráfica en forma de parábola.</li>
+                <li>La función lineal tiene como mayor exponente el uno.</li>
+                <li>La función cuadrática tiene como mayor exponente el dos.</li>
+            </ul>
+
+            <h3>Aplicaciones</h3>
+            <p>
+                Las funciones ayudan a representar costos, distancias,
+                velocidades, ganancias, trayectorias y cambios en diferentes
+                situaciones.
+            </p>
+        </div>
+    </section>
+
+    <section class="tema" id="tema4">
+        <div class="numero">04</div>
+        <div class="contenido-tema">
+            <span class="etiqueta">RESOLUCIÓN DE PROBLEMAS</span>
+            <h2>Sistemas de ecuaciones de dos incógnitas</h2>
+
+            <p>
+                Un sistema de ecuaciones está formado por dos o más
+                ecuaciones que comparten las mismas incógnitas. En este
+                tema se estudian principalmente sistemas con dos ecuaciones
+                y dos variables.
+            </p>
+
+            <div class="formula">
+                ax + by = c
+            </div>
+            <div class="formula">
+                dx + ey = f
+            </div>
+
+            <p>
+                El objetivo es encontrar los valores de x y de y que
+                cumplen ambas ecuaciones al mismo tiempo.
+            </p>
+
+            <h3>Métodos de solución</h3>
+
+            <ul>
+                <li>
+                    <strong>Sustitución:</strong> se despeja una incógnita
+                    en una ecuación y se sustituye su expresión en la otra.
+                </li>
+                <li>
+                    <strong>Igualación:</strong> se despeja la misma
+                    incógnita en ambas ecuaciones y después se igualan
+                    las expresiones.
+                </li>
+                <li>
+                    <strong>Reducción o eliminación:</strong> se suman
+                    o restan las ecuaciones para eliminar una de las
+                    incógnitas.
+                </li>
+                <li>
+                    <strong>Método gráfico:</strong> se representan las
+                    ecuaciones en un plano cartesiano. El punto donde
+                    se cruzan las rectas representa la solución.
+                </li>
+            </ul>
+
+            <div class="ejemplo">
+                <h4>Ejemplo</h4>
+                <p>Observa el siguiente sistema:</p>
+                <div class="formula">x + y = 10</div>
+                <div class="formula">x - y = 2</div>
+                <p>
+                    Al sumar las dos ecuaciones se obtiene 2x = 12,
+                    por lo tanto x = 6. Después se sustituye el valor
+                    en la primera ecuación y se obtiene y = 4.
+                </p>
+                <p>
+                    La solución es x = 6 y y = 4, porque ambos valores
+                    cumplen las dos ecuaciones.
+                </p>
+            </div>
+
+            <h3>¿Dónde se utilizan?</h3>
+            <p>
+                Los sistemas de ecuaciones permiten resolver problemas
+                relacionados con precios, cantidades, edades, distancias
+                y comparación de diferentes situaciones.
+            </p>
+        </div>
+    </section>
+
+    <section class="resumen">
+        <span class="etiqueta">REPASO GENERAL</span>
+        <h2>Lo que aprendiste</h2>
+        <p>
+            En tercer año de secundaria, el álgebra permite trabajar con
+            expresiones y ecuaciones más complejas. Los productos notables
+            ayudan a desarrollar expresiones; la factorización permite
+            descomponerlas; las ecuaciones cuadráticas permiten encontrar
+            incógnitas; las funciones representan relaciones entre variables
+            y los sistemas de ecuaciones ayudan a resolver problemas con
+            dos incógnitas.
+        </p>
+    </section>
+
+    <section class="zona-ejercicios">
+        <span class="etiqueta">PON A PRUEBA LO APRENDIDO</span>
+        <h2>¿Listo para practicar?</h2>
+        <p>
+            Ya conoces los temas principales de matemáticas de tercer año.
+            Continúa con actividades para reforzar tus conocimientos.
+        </p>
+
+        <a href="{{ url_for('matematicas_3año_ejercicios') }}"
+           class="btn-ejercicios">
+            Ejercicios →
+        </a>
+    </section>
+
+</main>
+
+<footer class="pie">
+    <span>✦ MUNDO DEL SABER ✦</span>
+    <p>Aprende · Descubre · Crece</p>
+</footer>
+
+</body>
+</html>

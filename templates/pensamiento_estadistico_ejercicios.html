@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicios de Pensamiento Estadístico</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/pensamiento_estadistico_ejercicios.css') }}">
+</head>
+
+<body>
+
+<header class="encabezado">
+    <a href="{{ url_for('pensamiento_estadistico_informacion') }}"
+       class="logo">
+        <span class="logo-icono">✦</span>
+        Mundo del Saber
+    </a>
+
+    <a href="{{ url_for('pensamiento_estadistico_informacion') }}"
+       class="regresar">
+        ← Volver a la información
+    </a>
+</header>
+
+<main class="contenedor">
+
+    <!-- PORTADA -->
+
+    <section class="portada">
+
+        <div class="portada-texto">
+
+            <span class="nivel">
+                SEXTO SEMESTRE · MATEMÁTICAS
+            </span>
+
+            <h1>
+                Pensamiento
+                <span>Estadístico</span>
+            </h1>
+
+            <p>
+                Pon a prueba tus conocimientos sobre datos,
+                gráficas, medidas estadísticas y probabilidad.
+            </p>
+
+            <a href="#zona-ejercicios" class="boton-portada">
+                Comenzar a practicar →
+            </a>
+
+        </div>
+
+        <div class="figura-estadistica">
+            <div class="grafica-decorativa">
+                <span style="height:35%"></span>
+                <span style="height:65%"></span>
+                <span style="height:45%"></span>
+                <span style="height:90%"></span>
+                <span style="height:70%"></span>
+            </div>
+
+            <div class="formula-decorativa">Σ x / n</div>
+            <small>ANÁLISIS DE DATOS</small>
+        </div>
+
+    </section>
+
+    <!-- INFORMACION GENERAL -->
+
+    <section class="resumen">
+
+        <article>
+            <span class="resumen-numero">10</span>
+            <h3>Ejercicios</h3>
+            <p>Por cada ronda.</p>
+        </article>
+
+        <article>
+            <span class="resumen-numero">01</span>
+            <h3>Por pregunta</h3>
+            <p>Selecciona una respuesta.</p>
+        </article>
+
+        <article>
+            <span class="resumen-numero">∞</span>
+            <h3>Nuevas rondas</h3>
+            <p>Practica nuevamente.</p>
+        </article>
+
+        <article>
+            <span class="resumen-numero">100%</span>
+            <h3>Aprendizaje</h3>
+            <p>Revisa tus resultados.</p>
+        </article>
+
+    </section>
+
+    <!-- EJERCICIOS -->
+
+    <section class="zona-ejercicios" id="zona-ejercicios">
+
+        <div class="encabezado-seccion">
+
+            <span class="etiqueta">PRACTICA Y APRENDE</span>
+
+            <h2>Resuelve los ejercicios</h2>
+
+            <div class="linea"></div>
+
+            <p>
+                Lee cada pregunta y elige la opción que consideres
+                correcta. Al terminar podrás revisar tus respuestas.
+            </p>
+
+        </div>
+
+        <!-- PROGRESO -->
+
+        <div class="panel-progreso">
+
+            <div class="progreso-texto">
+                <span>Tu progreso</span>
+                <strong id="progreso">0 / 10</strong>
+            </div>
+
+            <div class="barra-fondo">
+                <div class="barra-progreso" id="barraProgreso"></div>
+            </div>
+
+        </div>
+
+        <!-- INSTRUCCIONES -->
+
+        <div class="instrucciones">
+            <span>✦</span>
+            <p>
+                Cada ronda contiene 10 preguntas seleccionadas
+                aleatoriamente. Las preguntas no se repiten
+                dentro de la misma ronda.
+            </p>
+        </div>
+
+        <!-- CONTENEDOR DE PREGUNTAS -->
+
+        <div id="contenedorPreguntas" class="contenedor-preguntas">
+
+            <div class="mensaje-inicial">
+                <span class="simbolo-inicial">Σ</span>
+
+                <h3>¿Listo para comenzar?</h3>
+
+                <p>
+                    Presiona el botón para generar tus ejercicios
+                    y comenzar a practicar.
+                </p>
+
+                <button id="btnComenzar" class="boton-principal">
+                    Comenzar ejercicios
+                </button>
+            </div>
+
+        </div>
+
+        <!-- BOTONES -->
+
+        <div class="acciones">
+
+            <button id="btnCalificar" class="boton-principal" disabled>
+                Calificar respuestas
+            </button>
+
+            <button id="btnNuevo" class="boton-secundario" hidden>
+                Nueva ronda
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- RESULTADOS -->
+
+    <section id="resultado" class="resultado" hidden>
+
+        <span class="etiqueta">RESULTADO FINAL</span>
+
+        <h2>Tu desempeño</h2>
+
+        <div class="calificacion" id="calificacion">
+            0/10
+        </div>
+
+        <h3 id="mensajeResultado"></h3>
+
+        <p id="resumenResultado"></p>
+
+        <div id="revision" class="revision"></div>
+
+    </section>
+
+    <!-- CIERRE DE LA PRIMERA PARTE -->
+     <!-- CONSEJOS -->
+
+    <section class="consejos">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">RECUERDA</span>
+            <h2>Consejos para resolver</h2>
+            <div class="linea"></div>
+        </div>
+
+        <div class="consejos-grid">
+
+            <article class="consejo">
+                <span>01</span>
+                <h3>Lee con atención</h3>
+                <p>
+                    Identifica qué información proporciona
+                    el problema y qué necesitas encontrar.
+                </p>
+            </article>
+
+            <article class="consejo">
+                <span>02</span>
+                <h3>Utiliza fórmulas</h3>
+                <p>
+                    Recuerda las operaciones necesarias para
+                    calcular media, mediana y probabilidad.
+                </p>
+            </article>
+
+            <article class="consejo">
+                <span>03</span>
+                <h3>Comprueba tus resultados</h3>
+                <p>
+                    Revisa tus operaciones antes de elegir
+                    una respuesta.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- TEMAS QUE SE PRACTICAN -->
+
+    <section class="temas">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">CONTENIDO</span>
+            <h2>¿Qué vas a practicar?</h2>
+            <div class="linea"></div>
+        </div>
+
+        <div class="temas-grid">
+
+            <article>
+                <span>Σ</span>
+                <h3>Media aritmética</h3>
+                <p>Promedio de un conjunto de datos.</p>
+            </article>
+
+            <article>
+                <span>↗</span>
+                <h3>Mediana y moda</h3>
+                <p>Valores centrales y frecuentes.</p>
+            </article>
+
+            <article>
+                <span>▥</span>
+                <h3>Tablas y gráficas</h3>
+                <p>Organización y representación de datos.</p>
+            </article>
+
+            <article>
+                <span>%</span>
+                <h3>Probabilidad</h3>
+                <p>Posibilidad de que ocurra un evento.</p>
+            </article>
+
+            <article>
+                <span>↔</span>
+                <h3>Rango</h3>
+                <p>Diferencia entre el dato mayor y menor.</p>
+            </article>
+
+            <article>
+                <span>◉</span>
+                <h3>Población y muestra</h3>
+                <p>Elementos de una investigación estadística.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- MENSAJE FINAL -->
+
+    <section class="mensaje-final">
+
+        <span class="estrella">✦</span>
+
+        <h2>Aprender también es practicar</h2>
+
+        <p>
+            La estadística nos ayuda a comprender la información,
+            interpretar nuestro entorno y tomar mejores decisiones.
+            Sigue practicando y mejora tus habilidades.
+        </p>
+
+        <a href="#zona-ejercicios" class="boton-final">
+            Volver a los ejercicios ↑
+        </a>
+
+    </section>
+
+    <nav class="navegacion-final">
+
+        <a href="{{ url_for('pensamiento_estadistico_informacion') }}"
+           class="enlace-final">
+            ← Información
+        </a>
+
+        <a href="{{ url_for('panel') }}"
+           class="enlace-final principal">
+            Ir al panel principal
+        </a>
+
+    </nav>
+
+</main>
+
+<footer class="pie">
+
+    <div class="pie-logo">✦ Mundo del Saber</div>
+
+    <p>APRENDE · DESCUBRE · CRECE</p>
+
+    <span>Plataforma educativa · Matemáticas</span>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/pensamiento_estadistico_ejercicios.js') }}"></script>
+
+</body>
+</html>

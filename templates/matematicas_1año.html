@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemáticas 1.º - Información</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/matematicas_1año.css') }}">
+</head>
+
+<body>
+
+<header class="encabezado">
+    <a href="{{ url_for('matematicas_1año') }}" class="logo">
+        <span class="logo-icono">✦</span>
+        <span>MUNDO DEL SABER</span>
+    </a>
+
+    <a href="{{ url_for('matematicas') }}" class="regresar">
+        ← Regresar
+    </a>
+</header>
+
+<main class="contenedor">
+
+    <!-- PORTADA -->
+    <section class="portada">
+        <span class="etiqueta">SECUNDARIA · PRIMER GRADO</span>
+
+        <h1>Matemáticas <span>1.º</span></h1>
+
+        <p>
+            Primer parcial: aprende los conceptos fundamentales
+            de los números, las operaciones y la proporcionalidad.
+        </p>
+
+        <div class="portada-detalle">
+            <span>✦</span>
+            <span>INFORMACIÓN DE ESTUDIO</span>
+            <span>✦</span>
+        </div>
+    </section>
+
+    <!-- ÍNDICE -->
+    <section class="indice">
+        <h2>Contenido del parcial</h2>
+
+        <a href="#tema1">01. Números naturales y enteros</a>
+        <a href="#tema2">02. Fracciones y números decimales</a>
+        <a href="#tema3">03. Operaciones básicas</a>
+        <a href="#tema4">04. Proporcionalidad</a>
+    </section>
+
+    <!-- TEMA 1 -->
+    <section class="tema" id="tema1">
+
+        <div class="tema-encabezado">
+            <span class="numero">01</span>
+
+            <div>
+                <span class="etiqueta">PRIMER TEMA</span>
+                <h2>Números naturales y enteros</h2>
+            </div>
+        </div>
+
+        <h3>¿Qué son los números naturales?</h3>
+
+        <p>
+            Los números naturales son aquellos que utilizamos para contar
+            elementos y representar cantidades completas. Se emplean
+            diariamente para contar personas, objetos, animales y
+            organizar diferentes cantidades.
+        </p>
+
+        <div class="formula">
+            1, 2, 3, 4, 5, 6, 7, 8, 9...
+        </div>
+
+        <p>
+            En algunos contextos también se incluye el cero dentro
+            del conjunto de números naturales.
+        </p>
+
+        <h3>¿Qué son los números enteros?</h3>
+
+        <p>
+            Los números enteros incluyen los números positivos,
+            los negativos y el cero. Se utilizan para representar
+            situaciones donde existen cantidades mayores o menores
+            que cero.
+        </p>
+
+        <div class="formula">
+            ... -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5 ...
+        </div>
+
+        <div class="tarjetas">
+            <div class="tarjeta">
+                <strong>Positivos</strong>
+                <p>Son mayores que cero. Ejemplo: 5, 12 y 30.</p>
+            </div>
+
+            <div class="tarjeta">
+                <strong>Negativos</strong>
+                <p>Son menores que cero. Ejemplo: -2, -8 y -15.</p>
+            </div>
+
+            <div class="tarjeta">
+                <strong>Cero</strong>
+                <p>Es el punto que separa los números positivos de los negativos.</p>
+            </div>
+        </div>
+
+        <h3>La recta numérica</h3>
+
+        <p>
+            La recta numérica es una línea donde se representan
+            los números en orden. Los números positivos se ubican
+            a la derecha del cero y los negativos a la izquierda.
+        </p>
+
+        <div class="recta">
+            <span>-4</span>
+            <span>-3</span>
+            <span>-2</span>
+            <span>-1</span>
+            <span class="cero">0</span>
+            <span>1</span>
+            <span>2</span>
+            <span>3</span>
+            <span>4</span>
+        </div>
+
+        <h3>Comparación de números enteros</h3>
+
+        <p>
+            Para comparar números enteros se utilizan los signos:
+        </p>
+
+        <ul>
+            <li><strong>Mayor que (&gt;):</strong> indica que una cantidad es mayor.</li>
+            <li><strong>Menor que (&lt;):</strong> indica que una cantidad es menor.</li>
+            <li><strong>Igual (=):</strong> indica que dos cantidades tienen el mismo valor.</li>
+        </ul>
+
+        <div class="ejemplo">
+            <strong>Ejemplo:</strong>
+            <p>-2 es mayor que -5, porque está más a la derecha en la recta numérica.</p>
+            <span>-2 &gt; -5</span>
+        </div>
+
+        <h3>Valor absoluto</h3>
+
+        <p>
+            El valor absoluto representa la distancia de un número
+            hasta el cero, sin importar si es positivo o negativo.
+        </p>
+
+        <div class="ejemplo">
+            <strong>Ejemplo:</strong>
+            <p>El valor absoluto de -7 es 7.</p>
+            <span>|-7| = 7</span>
+        </div>
+
+        <h3>Operaciones con números enteros</h3>
+
+        <p>
+            Para sumar números enteros con el mismo signo se suman
+            sus valores y se conserva el signo. Cuando tienen signos
+            diferentes, se restan sus valores y se conserva el signo
+            del número con mayor valor absoluto.
+        </p>
+
+        <div class="ejemplo">
+            <strong>Ejemplos:</strong>
+            <p>5 + 3 = 8</p>
+            <p>-4 + (-2) = -6</p>
+            <p>8 + (-3) = 5</p>
+        </div>
+
+    </section>
+
+    <!-- TEMA 2 -->
+    <section class="tema" id="tema2">
+
+        <div class="tema-encabezado">
+            <span class="numero">02</span>
+
+            <div>
+                <span class="etiqueta">SEGUNDO TEMA</span>
+                <h2>Fracciones y números decimales</h2>
+            </div>
+        </div>
+
+        <h3>¿Qué es una fracción?</h3>
+
+        <p>
+            Una fracción representa una parte de un todo que ha sido
+            dividido en partes iguales. Está formada por un numerador
+            y un denominador.
+        </p>
+
+        <div class="formula fraccion">
+            <span>3</span>
+            <hr>
+            <span>4</span>
+        </div>
+
+        <div class="tarjetas">
+            <div class="tarjeta">
+                <strong>Numerador</strong>
+                <p>Indica cuántas partes se toman del total.</p>
+            </div>
+
+            <div class="tarjeta">
+                <strong>Denominador</strong>
+                <p>Indica en cuántas partes iguales se divide el entero.</p>
+            </div>
+        </div>
+
+        <h3>Tipos de fracciones</h3>
+
+        <ul>
+            <li><strong>Propias:</strong> el numerador es menor que el denominador. Ejemplo: 2/5.</li>
+            <li><strong>Impropias:</strong> el numerador es mayor que el denominador. Ejemplo: 7/4.</li>
+            <li><strong>Aparentes:</strong> representan un número entero. Ejemplo: 8/4 = 2.</li>
+            <li><strong>Equivalentes:</strong> representan la misma cantidad. Ejemplo: 1/2 = 2/4.</li>
+        </ul>
+
+        <h3>Fracciones equivalentes</h3>
+
+        <p>
+            Son fracciones que tienen diferentes numeradores y
+            denominadores, pero representan la misma cantidad.
+            Se pueden obtener multiplicando o dividiendo el
+            numerador y el denominador por un mismo número distinto de cero.
+        </p>
+
+        <div class="ejemplo">
+            <strong>Ejemplo:</strong>
+            <p>1/2 y 2/4 son equivalentes.</p>
+        </div>
+
+        <h3>Operaciones con fracciones</h3>
+
+        <p><strong>Suma y resta con igual denominador:</strong></p>
+
+        <p>
+            Se suman o restan los numeradores y se conserva
+            el mismo denominador.
+        </p>
+
+        <div class="ejemplo">
+            <strong>Ejemplo:</strong>
+            <p>2/5 + 1/5 = 3/5</p>
+        </div>
+
+        <p><strong>Suma y resta con diferente denominador:</strong></p>
+
+        <p>
+            Se busca un denominador común, se convierten las fracciones
+            equivalentes y después se realiza la operación.
+        </p>
+
+        <div class="ejemplo">
+            <strong>Ejemplo:</strong>
+            <p>1/2 + 1/4 = 2/4 + 1/4 = 3/4</p>
+        </div>
+
+        <p><strong>Multiplicación:</strong></p>
+
+        <p>
+            Se multiplican los numeradores entre sí y los denominadores
+            entre sí.
+        </p>
+
+        <div class="ejemplo">
+            <strong>Ejemplo:</strong>
+            <p>2/3 × 3/4 = 6/12 = 1/2</p>
+        </div>
+
+        <p><strong>División:</strong></p>
+
+        <p>
+            Se multiplica la primera fracción por el inverso
+            de la segunda.
+        </p>
+
+        <div class="ejemplo">
+            <strong>Ejemplo:</strong>
+            <p>1/2 ÷ 2/3 = 1/2 × 3/2 = 3/4</p>
+        </div>
+
+        <h3>Números decimales</h3>
+
+        <p>
+            Los números decimales representan cantidades que tienen
+            una parte entera y una parte decimal, separadas por
+            un punto o una coma decimal, según la notación utilizada.
+        </p>
+
+        <div class="formula">
+            3.75
+        </div>
+
+        <p>
+            En el número 3.75, el 3 representa las unidades,
+            el 7 representa las décimas y el 5 las centésimas.
+        </p>
+
+        <h3>Operaciones con decimales</h3>
+
+        <ul>
+            <li><strong>Suma y resta:</strong> se alinean los puntos decimales.</li>
+            <li><strong>Multiplicación:</strong> se multiplica normalmente y se cuentan las cifras decimales.</li>
+            <li><strong>División:</strong> se puede convertir el divisor en un número entero moviendo el punto decimal en ambos números.</li>
+        </ul>
+
+        <div class="ejemplo">
+            <strong>Ejemplo:</strong>
+            <p>2.5 + 1.25 = 3.75</p>
+            <p>1.5 × 2 = 3</p>
+        </div>
+
+    </section>
+
+    <!-- TEMA 3 -->
+    <section class="tema" id="tema3">
+
+        <div class="tema-encabezado">
+            <span class="numero">03</span>
+
+            <div>
+                <span class="etiqueta">TERCER TEMA</span>
+                <h2>Operaciones básicas</h2>
+            </div>
+        </div>
+
+        <h3>¿Qué son las operaciones básicas?</h3>
+
+        <p>
+            Son procedimientos matemáticos que permiten combinar
+            cantidades, calcular resultados y resolver problemas.
+            Las cuatro operaciones principales son suma, resta,
+            multiplicación y división.
+        </p>
+
+        <div class="operaciones-grid">
+
+            <div class="operacion">
+                <span>+</span>
+                <h3>Suma</h3>
+                <p>Consiste en reunir dos o más cantidades.</p>
+                <strong>8 + 5 = 13</strong>
+            </div>
+
+            <div class="operacion">
+                <span>−</span>
+                <h3>Resta</h3>
+                <p>Permite calcular la diferencia entre cantidades.</p>
+                <strong>12 - 4 = 8</strong>
+            </div>
+
+            <div class="operacion">
+                <span>×</span>
+                <h3>Multiplicación</h3>
+                <p>Representa una suma repetida de una cantidad.</p>
+                <strong>4 × 3 = 12</strong>
+            </div>
+
+            <div class="operacion">
+                <span>÷</span>
+                <h3>División</h3>
+                <p>Consiste en repartir una cantidad en partes iguales.</p>
+                <strong>20 ÷ 5 = 4</strong>
+            </div>
+
+        </div>
+
+        <h3>Jerarquía de operaciones</h3>
+
+        <p>
+            Cuando una expresión contiene varias operaciones,
+            se debe seguir un orden para obtener el resultado correcto.
+            Este orden se conoce como jerarquía de operaciones.
+        </p>
+
+        <div class="lista-orden">
+            <div>
+                <span>01</span>
+                <p><strong>Paréntesis:</strong> resolver primero las operaciones agrupadas.</p>
+            </div>
+
+            <div>
+                <span>02</span>
+                <p><strong>Potencias y raíces:</strong> calcular las potencias y raíces.</p>
+            </div>
+
+            <div>
+                <span>03</span>
+                <p><strong>Multiplicaciones y divisiones:</strong> resolver de izquierda a derecha.</p>
+            </div>
+
+            <div>
+                <span>04</span>
+                <p><strong>Sumas y restas:</strong> resolver de izquierda a derecha.</p>
+            </div>
+        </div>
+
+        <h3>Ejemplo de jerarquía</h3>
+
+        <div class="ejemplo">
+            <strong>Resolver:</strong>
+            <p>5 + 3 × 2</p>
+            <p>Primero se realiza la multiplicación:</p>
+            <p>5 + 6</p>
+            <p>Después se realiza la suma:</p>
+            <span>11</span>
+        </div>
+
+        <h3>Uso de las operaciones en la vida diaria</h3>
+
+        <p>
+            Las operaciones básicas se utilizan para calcular precios,
+            repartir objetos, administrar dinero, medir cantidades
+            y resolver situaciones cotidianas.
+        </p>
+
+    </section>
+
+    <!-- TEMA 4 -->
+    <section class="tema" id="tema4">
+
+        <div class="tema-encabezado">
+            <span class="numero">04</span>
+
+            <div>
+                <span class="etiqueta">CUARTO TEMA</span>
+                <h2>Proporcionalidad</h2>
+            </div>
+        </div>
+
+        <h3>¿Qué es la proporcionalidad?</h3>
+
+        <p>
+            La proporcionalidad es la relación que existe entre
+            dos cantidades que cambian de acuerdo con una regla.
+            Permite comparar valores y resolver problemas
+            relacionados con cantidades.
+        </p>
+
+        <h3>Razón</h3>
+
+        <p>
+            Una razón es la comparación entre dos cantidades
+            mediante una división.
+        </p>
+
+        <div class="formula">
+            2 : 4 = 2/4 = 1/2
+        </div>
+
+        <h3>Proporción</h3>
+
+        <p>
+            Una proporción es la igualdad entre dos razones.
+            Se utiliza para identificar relaciones entre cantidades.
+        </p>
+
+        <div class="formula">
+            2/4 = 3/6
+        </div>
+
+        <h3>Proporcionalidad directa</h3>
+
+        <p>
+            Dos cantidades son directamente proporcionales cuando
+            al aumentar una, la otra también aumenta en la misma
+            proporción. Si una disminuye, la otra también disminuye.
+        </p>
+
+        <div class="ejemplo">
+            <strong>Ejemplo:</strong>
+            <p>Si un cuaderno cuesta $20, dos cuadernos cuestan $40.</p>
+            <p>Si compras tres, pagarás $60.</p>
+        </div>
+
+        <h3>Proporcionalidad inversa</h3>
+
+        <p>
+            Dos cantidades son inversamente proporcionales cuando
+            al aumentar una, la otra disminuye de manera proporcional.
+        </p>
+
+        <div class="ejemplo">
+            <strong>Ejemplo:</strong>
+            <p>
+                Si cuatro personas realizan un trabajo en cierto tiempo,
+                al aumentar el número de personas, el tiempo necesario
+                puede disminuir, suponiendo que todas trabajan al mismo ritmo.
+            </p>
+        </div>
+
+        <h3>Regla de tres</h3>
+
+        <p>
+            La regla de tres es un procedimiento que permite encontrar
+            un valor desconocido cuando se conocen tres valores
+            relacionados mediante una proporción directa.
+        </p>
+
+        <div class="formula">
+            x = (b × c) / a
+        </div>
+
+        <div class="ejemplo">
+            <strong>Ejemplo:</strong>
+            <p>Si 2 lápices cuestan $10, ¿cuánto cuestan 4?</p>
+            <p>x = (10 × 4) / 2</p>
+            <span>x = $20</span>
+        </div>
+
+        <h3>Porcentajes</h3>
+
+        <p>
+            Un porcentaje representa una cantidad como una parte
+            de cada cien. Se utiliza para calcular descuentos,
+            aumentos, calificaciones y comparar cantidades.
+        </p>
+
+        <div class="formula">
+            25% = 25/100 = 0.25
+        </div>
+
+        <h3>Cómo calcular un porcentaje</h3>
+
+        <p>
+            Para calcular un porcentaje de una cantidad,
+            se multiplica la cantidad por el porcentaje
+            y se divide entre cien.
+        </p>
+
+        <div class="formula">
+            Porcentaje = (Cantidad × porcentaje) / 100
+        </div>
+
+        <div class="ejemplo">
+            <strong>Ejemplo:</strong>
+            <p>¿Cuánto es el 20% de 150?</p>
+            <p>(150 × 20) / 100</p>
+            <span>Resultado: 30</span>
+        </div>
+
+        <h3>Aplicaciones de la proporcionalidad</h3>
+
+        <ul>
+            <li>Calcular precios de varios productos.</li>
+            <li>Determinar descuentos en compras.</li>
+            <li>Comparar distancias y tiempos.</li>
+            <li>Preparar recetas con diferentes cantidades.</li>
+            <li>Resolver problemas de reparto y producción.</li>
+        </ul>
+
+    </section>
+
+    <!-- RESUMEN -->
+    <section class="resumen-final">
+
+        <span class="etiqueta">REPASO GENERAL</span>
+
+        <h2>Lo que aprendiste</h2>
+
+        <p>
+            En este primer parcial conociste los números naturales
+            y enteros, el uso de fracciones y decimales, las cuatro
+            operaciones básicas y las relaciones de proporcionalidad.
+            Estos conocimientos son fundamentales para resolver
+            problemas matemáticos de mayor dificultad.
+        </p>
+
+    </section>
+
+    <!-- BOTÓN DE EJERCICIOS -->
+    <section class="zona-ejercicios">
+
+        <span class="etiqueta">PON A PRUEBA TUS CONOCIMIENTOS</span>
+
+        <h2>¿Listo para practicar?</h2>
+
+        <p>
+            Ahora que conoces los temas del primer parcial,
+            continúa con actividades para reforzar lo aprendido.
+        </p>
+
+        <a href="{{ url_for('matematicas_1año_ejercicios') }}" class="boton-ejercicios">
+            Ejercicios →
+        </a>
+
+    </section>
+
+</main>
+
+<footer class="pie">
+    <span>✦ MUNDO DEL SABER</span>
+    <p>APRENDE · DESCUBRE · CRECE</p>
+    <small>Matemáticas · Primer grado de secundaria</small>
+</footer>
+
+</body>
+</html>

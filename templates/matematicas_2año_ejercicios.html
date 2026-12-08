@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicios de Matemáticas | Mundo del Saber</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/matematicas_2año_ejercicios.css') }}">
+</head>
+
+<body>
+
+<header class="encabezado">
+
+    <div class="logo">
+        <span class="logo-icono">✦</span>
+        <span>MUNDO DEL SABER</span>
+    </div>
+
+    <a class="regresar" href="{{ url_for('matematicas_2año') }}">
+        ← Información
+    </a>
+
+</header>
+
+<main class="contenedor">
+
+    <section class="portada">
+
+        <span class="etiqueta">Matemáticas · Segundo año</span>
+
+        <h1>¡Hora de practicar!</h1>
+
+        <p>
+            Demuestra lo que aprendiste sobre exponentes,
+            raíces, álgebra, ecuaciones y proporcionalidad.
+        </p>
+
+    </section>
+
+    <section class="panel-progreso">
+
+        <div class="datos-progreso">
+            <span id="contador">Respondidas: 0 de 10</span>
+            <span id="aciertos">Pendientes: 10</span>
+        </div>
+
+        <div class="barra-fondo">
+            <div class="barra-progreso" id="barraProgreso"></div>
+        </div>
+
+    </section>
+
+    <section class="instrucciones">
+
+        <strong>Instrucciones:</strong>
+
+        Lee cuidadosamente cada pregunta y selecciona
+        la respuesta correcta. Cuando termines las diez,
+        presiona el botón "Calificar" para conocer tu resultado.
+
+    </section>
+
+    <section class="zona-ejercicios">
+
+        <div id="contenedorPreguntas"></div>
+
+    </section>
+
+    <div class="botones">
+
+        <button class="btn btn-principal" id="btnComenzar">
+            Comenzar ejercicios
+        </button>
+
+        <button class="btn btn-principal" id="btnCalificar" disabled>
+            Calificar
+        </button>
+
+        <button class="btn btn-secundario" id="btnNuevo" hidden>
+            Nueva ronda
+        </button>
+
+    </div>
+
+    <section class="resultado" id="resultado">
+
+        <h2>¡Terminaste los ejercicios!</h2>
+
+        <div class="calificacion" id="calificacion">
+            0/10
+        </div>
+
+        <p id="mensajeResultado"></p>
+
+        <p class="resumen-resultado" id="resumenResultado"></p>
+
+    </section>
+
+</main>
+
+<footer class="pie">
+
+    <p>✦ MUNDO DEL SABER ✦</p>
+    <p>Aprende · Descubre · Crece</p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/matematicas_2año_ejercicios.js') }}"></script>
+
+</body>
+</html>

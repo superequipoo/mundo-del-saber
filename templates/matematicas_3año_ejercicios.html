@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios de Matemáticas - Tercer año</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/matematicas_3año_ejercicios.css') }}">
+</head>
+<body>
+
+<header class="encabezado">
+    <a href="{{ url_for('matematicas_3año') }}" class="logo">
+        <span class="logo-icono">✦</span>
+        MUNDO DEL SABER
+    </a>
+
+    <a href="{{ url_for('matematicas_3año') }}" class="regresar">
+        ← Volver a información
+    </a>
+</header>
+
+<main class="contenedor">
+
+    <section class="portada">
+        <span class="etiqueta">MATEMÁTICAS · TERCER AÑO</span>
+        <h1>Zona de ejercicios</h1>
+        <p>
+            Demuestra lo que has aprendido resolviendo diferentes
+            problemas de álgebra, ecuaciones, funciones y sistemas.
+        </p>
+
+        <div class="datos">
+            <div>
+                <strong id="contador">0 / 10</strong>
+                <span>Preguntas</span>
+            </div>
+            <div>
+                <strong id="aciertos">0</strong>
+                <span>Aciertos</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="instrucciones">
+        <h2>Instrucciones</h2>
+        <p>
+            Lee cuidadosamente cada pregunta y selecciona una respuesta.
+            Al terminar, presiona el botón para revisar tu resultado.
+        </p>
+        <p>
+            Los ejercicios cambian cada vez que comienzas una nueva ronda.
+        </p>
+    </section>
+
+    <section class="zona-preguntas">
+
+        <div class="progreso-contenedor">
+            <div class="progreso-texto">
+                <span>Progreso</span>
+                <span id="textoProgreso">0%</span>
+            </div>
+
+            <div class="progreso-fondo">
+                <div id="barraProgreso"></div>
+            </div>
+        </div>
+
+        <div id="contenedorPreguntas">
+            <div class="mensaje-inicial">
+                <span>✦</span>
+                <h2>¿Estás listo para comenzar?</h2>
+                <p>
+                    Presiona el botón para generar tus 10 ejercicios.
+                </p>
+                <button id="btnComenzar" class="btn principal">
+                    Comenzar ejercicios
+                </button>
+            </div>
+        </div>
+
+        <div class="botones">
+            <button id="btnCalificar" class="btn principal" disabled>
+                Calificar respuestas
+            </button>
+
+            <button id="btnNuevo" class="btn secundario">
+                Nueva ronda
+            </button>
+        </div>
+
+    </section>
+
+    <section id="resultado" class="resultado oculto">
+        <span class="etiqueta">RESULTADO FINAL</span>
+        <h2 id="calificacion">0 / 10</h2>
+        <h3 id="mensajeResultado"></h3>
+        <p id="resumenResultado"></p>
+    </section>
+
+    <section id="revision" class="revision oculto">
+        <h2>Revisión de respuestas</h2>
+        <p>Observa cuáles respuestas fueron correctas y aprende de tus errores.</p>
+        <div id="listaRevision"></div>
+    </section>
+
+</main>
+
+<footer class="pie">
+    <span>✦ MUNDO DEL SABER ✦</span>
+    <p>Aprende · Descubre · Crece</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/matematicas_3año_ejercicios.js') }}"></script>
+</body>
+</html>

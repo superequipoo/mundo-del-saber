@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lengua y Comunicación III | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/lengua_3parcial.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header">
+
+    <div class="logo">
+        <span>✦</span>
+        MUNDO DEL SABER
+        <small>CONOCIMIENTO · CIENCIA · APRENDIZAJE</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#coleccion">Contenido</a>
+        <a href="#historia">Aprendizaje</a>
+    </nav>
+
+    <div class="header-icon">✧</div>
+
+</header>
+
+
+<!-- PORTADA PRINCIPAL -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitulo">
+            TERCER PARCIAL · PREPARATORIA
+        </span>
+
+        <h1>
+            El arte de<br>
+            comunicar<br>
+            <i>ideas.</i>
+        </h1>
+
+        <p>
+            Descubre cómo se construyen los mensajes,
+            desarrolla tu expresión escrita y oral,
+            y aprende a interpretar la información
+            que encontramos en diferentes medios.
+        </p>
+
+        <a href="#coleccion" class="btn-gold">
+            EXPLORAR CONTENIDO →
+        </a>
+
+        <div class="hero-details">
+            <span>✧ COMUNICACIÓN</span>
+            <span>✧ INTERPRETACIÓN</span>
+            <span>✧ EXPRESIÓN</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img
+        src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1100&q=85"
+        alt="Escritura y comunicación">
+    </div>
+
+</section>
+
+
+<!-- FRANJA DE INTRODUCCIÓN -->
+
+<section class="intro">
+
+    <div>
+
+        <span class="subtitulo">
+            EL PODER DE LAS PALABRAS
+        </span>
+
+        <h2>
+            Comunicar es compartir<br>
+            conocimientos e ideas.
+        </h2>
+
+    </div>
+
+    <p>
+        La comunicación nos permite expresar pensamientos,
+        transmitir información y comprender diferentes
+        puntos de vista. Aprender a utilizar el lenguaje
+        correctamente fortalece nuestra participación
+        en la sociedad.
+    </p>
+
+</section>
+
+
+<!-- COLECCIÓN DE CONTENIDOS -->
+
+<section class="coleccion" id="coleccion">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="subtitulo">
+                EXPLORA Y APRENDE
+            </span>
+
+            <h2>Contenido académico</h2>
+
+        </div>
+
+        <span class="section-number">01 — 03</span>
+
+    </div>
+
+
+    <div class="tarjetas">
+
+
+        <!-- INFORMACIÓN -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+
+                <img
+                src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=85"
+                alt="Libros y conocimiento">
+
+                <span class="tarjeta-numero">01</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">CONOCIMIENTO</span>
+
+                <h3>Información de Lengua y Comunicación</h3>
+
+                <p>
+                    Consulta los contenidos del tercer parcial.
+                    Aprende conceptos, características,
+                    ejemplos y elementos importantes
+                    de la comunicación.
+                </p>
+
+                <a href="{{ url_for('lengua_3parcial_informacion') }}"
+                class="enlace">
+
+                    EXPLORAR INFORMACIÓN <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- PREGUNTAS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+
+                <img
+                src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=85"
+                alt="Cuaderno de evaluación">
+
+                <span class="tarjeta-numero">02</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">EVALUACIÓN</span>
+
+                <h3>Preguntas de Lengua y Comunicación</h3>
+
+                <p>
+                    Comprueba tus conocimientos mediante
+                    preguntas sobre los temas estudiados
+                    durante el tercer parcial.
+                </p>
+
+                <a href="{{ url_for('lengua_3parcial_preguntas') }}"
+                class="enlace">
+
+                    REALIZAR EVALUACIÓN <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- EJERCICIOS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+
+                <img
+                src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=800&q=85"
+                alt="Material de estudio y ejercicios">
+
+                <span class="tarjeta-numero">03</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">PRÁCTICA</span>
+
+                <h3>Ejercicios de Lengua y Comunicación</h3>
+
+                <p>
+                    Resuelve actividades para aplicar
+                    lo aprendido, reforzar tus habilidades
+                    y mejorar tu comprensión.
+                </p>
+
+                <a href="{{ url_for('lengua_3parcial_ejercicios') }}"
+                class="enlace">
+
+                    COMENZAR EJERCICIOS <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- SECCIÓN DESTACADA -->
+
+<section class="destacado" id="historia">
+
+    <div class="destacado-imagen">
+
+        <img
+        src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1000&q=85"
+        alt="Lectura y aprendizaje">
+
+    </div>
+
+    <div class="destacado-contenido">
+
+        <span class="subtitulo">
+            ENFOQUE DE APRENDIZAJE
+        </span>
+
+        <h2>
+            Las ideas<br>
+            transforman<br>
+            <i>el mundo.</i>
+        </h2>
+
+        <p>
+            La comunicación es una herramienta fundamental
+            para aprender, compartir información y expresar
+            opiniones. Comprender los mensajes y utilizar
+            correctamente el lenguaje nos permite desarrollar
+            un pensamiento más claro y crítico.
+        </p>
+
+        <a href="{{ url_for('lengua_3parcial_informacion') }}"
+        class="btn-outline">
+
+            DESCUBRIR MÁS →
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- LÍNEA DE APRENDIZAJE -->
+
+<section class="historia">
+
+    <span class="subtitulo">
+        UN RECORRIDO POR EL CONOCIMIENTO
+    </span>
+
+    <h2>Tu camino de aprendizaje</h2>
+
+    <div class="linea">
+
+        <div class="linea-item">
+
+            <span>01</span>
+
+            <h3>Comprende</h3>
+
+            <p>
+                Estudia los conceptos y reconoce
+                los elementos fundamentales
+                de la comunicación.
+            </p>
+
+        </div>
+
+
+        <div class="linea-item">
+
+            <span>02</span>
+
+            <h3>Practica</h3>
+
+            <p>
+                Desarrolla tus habilidades mediante
+                actividades y ejercicios relacionados
+                con los temas.
+            </p>
+
+        </div>
+
+
+        <div class="linea-item">
+
+            <span>03</span>
+
+            <h3>Demuestra</h3>
+
+            <p>
+                Responde las preguntas y comprueba
+                cuánto has aprendido durante
+                el tercer parcial.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <h2>✦ MUNDO DEL SABER</h2>
+
+        <span>APRENDE · DESCUBRE · CRECE</span>
+
+    </div>
+
+    <div class="footer-links">
+
+        <a href="{{ url_for('panel') }}">
+            Inicio
+        </a>
+
+        <a href="{{ url_for('lengua_3parcial_informacion') }}">
+            Información
+        </a>
+
+        <a href="{{ url_for('lengua_3parcial_preguntas') }}">
+            Evaluación
+        </a>
+
+        <a href="{{ url_for('lengua_3parcial_ejercicios') }}">
+            Ejercicios
+        </a>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>
+            LENGUA Y COMUNICACIÓN III · TERCER PARCIAL
+        </span>
+
+        <span>
+            © MUNDO DEL SABER
+        </span>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

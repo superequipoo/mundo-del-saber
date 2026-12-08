@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo Diferencial | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/calculo_diferencial_informacion.css') }}">
+</head>
+
+<body>
+
+<header class="encabezado">
+    <div class="marca">
+        <div class="marca-icono">∫</div>
+        <div>
+            <h1>Mundo del Saber</h1>
+            <p>APRENDE · DESCUBRE · CRECE</p>
+        </div>
+    </div>
+
+    <a href="{{ url_for('panel') }}" class="btn-regresar">
+        ← Regresar al panel
+    </a>
+</header>
+
+<main class="contenedor">
+
+    <section class="portada">
+        <div class="portada-contenido">
+            <span class="etiqueta">MATEMÁTICAS · CUARTO SEMESTRE</span>
+            <h2>Cálculo Diferencial</h2>
+
+            <p>
+                Aprende a estudiar los cambios y movimientos
+                mediante funciones, límites y derivadas.
+            </p>
+
+            <a href="#introduccion" class="btn-explorar">
+                Comenzar a aprender ↓
+            </a>
+        </div>
+
+        <div class="portada-formula">
+            <span>f'(x)</span>
+            <small>La derivada</small>
+        </div>
+    </section>
+
+    <section class="datos-generales">
+        <div class="dato">
+            <span>01</span>
+            <h3>Funciones</h3>
+            <p>Relaciones matemáticas.</p>
+        </div>
+
+        <div class="dato">
+            <span>02</span>
+            <h3>Límites</h3>
+            <p>Valores de aproximación.</p>
+        </div>
+
+        <div class="dato">
+            <span>03</span>
+            <h3>Derivadas</h3>
+            <p>Tasas de cambio.</p>
+        </div>
+
+        <div class="dato">
+            <span>04</span>
+            <h3>Aplicaciones</h3>
+            <p>Problemas reales.</p>
+        </div>
+    </section>
+
+    <!-- INTRODUCCIÓN -->
+
+    <section class="seccion" id="introduccion">
+
+        <div class="titulo-seccion">
+            <span class="numero-seccion">01</span>
+            <div>
+                <span class="subtitulo">CONCEPTO PRINCIPAL</span>
+                <h2>¿Qué es el cálculo diferencial?</h2>
+            </div>
+        </div>
+
+        <p>
+            El cálculo diferencial es una rama de las matemáticas
+            que estudia cómo cambian las cantidades respecto a
+            otras variables.
+        </p>
+
+        <p>
+            Su herramienta principal es la derivada, que permite
+            conocer la rapidez con la que una función aumenta
+            o disminuye.
+        </p>
+
+        <div class="formula-central">
+            <span>f'(x)</span>
+            <small>Representación de una derivada.</small>
+        </div>
+
+        <div class="nota">
+            **Importancia:** Se utiliza para estudiar movimientos,
+            velocidades, crecimiento y diferentes fenómenos
+            de la vida cotidiana.
+        </div>
+
+    </section>
+
+    <!-- FUNCIONES -->
+
+    <section class="seccion fondo-suave" id="funciones">
+
+        <div class="titulo-seccion">
+            <span class="numero-seccion">02</span>
+            <div>
+                <span class="subtitulo">BASE MATEMÁTICA</span>
+                <h2>Funciones matemáticas</h2>
+            </div>
+        </div>
+
+        <p>
+            Una función relaciona dos variables: a cada valor
+            de entrada le corresponde un resultado determinado.
+            Se representa como f(x).
+        </p>
+
+        <div class="formula-central">
+            <span>f(x) = 2x + 3</span>
+            <small>Ejemplo de función.</small>
+        </div>
+
+        <h3 class="subtitulo-contenido">Tipos de funciones</h3>
+
+        <div class="tarjetas-grid">
+
+            <article class="tarjeta">
+                <h3>Lineal</h3>
+                <p>Su gráfica es una línea recta. Ejemplo: f(x) = 2x.</p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Cuadrática</h3>
+                <p>Contiene una variable elevada al cuadrado. Ejemplo: x².</p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Constante</h3>
+                <p>Su resultado siempre es el mismo. Ejemplo: f(x) = 5.</p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Polinómica</h3>
+                <p>Está formada por varios términos algebraicos.</p>
+            </article>
+
+        </div>
+
+        <div class="ejemplo">
+            <h3>Ejemplo de evaluación</h3>
+            <p>Si f(x) = 2x + 3 y x = 4:</p>
+            <ol>
+                <li>f(4) = 2(4) + 3</li>
+                <li>f(4) = 8 + 3</li>
+                <li><strong>Resultado: 11</strong></li>
+            </ol>
+        </div>
+
+    </section>
+
+    <!-- LÍMITES -->
+
+    <section class="seccion" id="limites">
+
+        <div class="titulo-seccion">
+            <span class="numero-seccion">03</span>
+            <div>
+                <span class="subtitulo">APROXIMACIONES</span>
+                <h2>Límites</h2>
+            </div>
+        </div>
+
+        <p>
+            Un límite representa el valor al que se aproxima
+            una función cuando la variable independiente
+            se acerca a un número determinado.
+        </p>
+
+        <div class="formula-central">
+            <span>lim f(x) = L</span>
+            <small>Cuando x se aproxima a un valor.</small>
+        </div>
+
+        <p>
+            Los límites permiten analizar el comportamiento
+            de las funciones y son fundamentales para comprender
+            el concepto de derivada.
+        </p>
+
+        <div class="ejemplo">
+            <h3>Ejemplo</h3>
+            <p>Calcular el límite de f(x) = x + 2 cuando x se acerca a 3.</p>
+            <ol>
+                <li>Sustituimos x por 3.</li>
+                <li>3 + 2 = 5.</li>
+                <li><strong>El límite es 5.</strong></li>
+            </ol>
+        </div>
+
+    </section>
+    <!-- CONTINUIDAD -->
+
+    <section class="seccion fondo-suave" id="continuidad">
+
+        <div class="titulo-seccion">
+            <span class="numero-seccion">04</span>
+            <div>
+                <span class="subtitulo">COMPORTAMIENTO</span>
+                <h2>Continuidad de una función</h2>
+            </div>
+        </div>
+
+        <p>
+            Una función es continua cuando su gráfica no presenta
+            interrupciones, saltos o huecos en un intervalo.
+        </p>
+
+        <p>Para que sea continua en un punto:</p>
+
+        <div class="lista-conceptos">
+            <div>La función debe estar definida en ese punto.</div>
+            <div>Debe existir el límite.</div>
+            <div>El límite debe coincidir con el valor de la función.</div>
+        </div>
+
+    </section>
+
+    <!-- DERIVADAS -->
+
+    <section class="seccion" id="derivadas">
+
+        <div class="titulo-seccion">
+            <span class="numero-seccion">05</span>
+            <div>
+                <span class="subtitulo">HERRAMIENTA PRINCIPAL</span>
+                <h2>Derivadas</h2>
+            </div>
+        </div>
+
+        <p>
+            La derivada mide la rapidez con la que cambia una
+            función respecto a una variable. También representa
+            la pendiente de la recta tangente a una curva.
+        </p>
+
+        <div class="formula-central">
+            <span>f'(x) = nxⁿ⁻¹</span>
+            <small>Regla básica de la potencia.</small>
+        </div>
+
+        <h3 class="subtitulo-contenido">Reglas principales</h3>
+
+        <div class="tabla-contenedor">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Regla</th>
+                        <th>Fórmula</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Constante</td>
+                        <td>c' = 0</td>
+                    </tr>
+                    <tr>
+                        <td>Potencia</td>
+                        <td>(xⁿ)' = nxⁿ⁻¹</td>
+                    </tr>
+                    <tr>
+                        <td>Suma</td>
+                        <td>(f + g)' = f' + g'</td>
+                    </tr>
+                    <tr>
+                        <td>Resta</td>
+                        <td>(f - g)' = f' - g'</td>
+                    </tr>
+                    <tr>
+                        <td>Producto</td>
+                        <td>(fg)' = f'g + fg'</td>
+                    </tr>
+                    <tr>
+                        <td>Cociente</td>
+                        <td>(f/g)' = (f'g - fg') / g²</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <!-- EJEMPLOS -->
+
+    <section class="seccion fondo-suave" id="ejemplos">
+
+        <div class="titulo-seccion">
+            <span class="numero-seccion">06</span>
+            <div>
+                <span class="subtitulo">PRACTICA LOS PROCEDIMIENTOS</span>
+                <h2>Ejemplos resueltos</h2>
+            </div>
+        </div>
+
+        <div class="ejemplo-resuelto">
+            <h3>Ejemplo 1: derivada de una potencia</h3>
+            <div class="formula">f(x) = x⁴</div>
+            <ol>
+                <li>Multiplicamos 4 por 1.</li>
+                <li>Restamos uno al exponente.</li>
+            </ol>
+            <div class="resultado">f'(x) = 4x³</div>
+        </div>
+
+        <div class="ejemplo-resuelto">
+            <h3>Ejemplo 2: derivada de un polinomio</h3>
+            <div class="formula">f(x) = 3x² + 5x + 2</div>
+            <ol>
+                <li>Derivamos 3x² = 6x.</li>
+                <li>Derivamos 5x = 5.</li>
+                <li>La constante 2 se convierte en cero.</li>
+            </ol>
+            <div class="resultado">f'(x) = 6x + 5</div>
+        </div>
+
+    </section>
+
+    <!-- APLICACIONES -->
+
+    <section class="seccion" id="aplicaciones">
+
+        <div class="titulo-seccion">
+            <span class="numero-seccion">07</span>
+            <div>
+                <span class="subtitulo">USOS EN LA VIDA REAL</span>
+                <h2>Aplicaciones del cálculo diferencial</h2>
+            </div>
+        </div>
+
+        <div class="aplicaciones-grid">
+
+            <article class="aplicacion">
+                <span>01</span>
+                <h3>Física</h3>
+                <p>Calcula velocidades y aceleraciones.</p>
+            </article>
+
+            <article class="aplicacion">
+                <span>02</span>
+                <h3>Economía</h3>
+                <p>Analiza costos, ganancias y producción.</p>
+            </article>
+
+            <article class="aplicacion">
+                <span>03</span>
+                <h3>Ingeniería</h3>
+                <p>Ayuda a diseñar y mejorar sistemas.</p>
+            </article>
+
+            <article class="aplicacion">
+                <span>04</span>
+                <h3>Biología</h3>
+                <p>Estudia el crecimiento de poblaciones.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- CONCLUSIÓN -->
+
+    <section class="conclusion">
+
+        <span class="subtitulo">CONCLUSIÓN</span>
+
+        <h2>Comprender el cambio</h2>
+
+        <p>
+            El cálculo diferencial permite estudiar cómo cambian
+            las cantidades mediante funciones, límites y derivadas.
+            Es una herramienta importante para resolver problemas
+            matemáticos y comprender fenómenos de la vida cotidiana.
+        </p>
+
+        <div class="frase-final">
+            "Comprender el cambio es comprender el mundo."
+        </div>
+
+    </section>
+
+    <!-- NAVEGACIÓN -->
+
+    <section class="navegacion-final">
+
+        <div>
+            <span class="subtitulo">SIGUIENTE ACTIVIDAD</span>
+            <h2>¿Listo para practicar?</h2>
+            <p>Comprueba lo que aprendiste con los ejercicios.</p>
+        </div>
+
+        <a href="{{ url_for('calculo_diferencial_ejercicios') }}"
+           class="btn-explorar">
+            Ir a ejercicios →
+        </a>
+
+    </section>
+
+</main>
+
+<footer class="pie">
+    <div class="pie-logo">∫ Mundo del Saber</div>
+    <p>APRENDE · DESCUBRE · CRECE</p>
+    <span>La educación abre caminos hacia nuevas posibilidades.</span>
+</footer>
+
+</body>
+</html>

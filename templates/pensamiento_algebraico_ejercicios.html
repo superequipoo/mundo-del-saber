@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicios de Pensamiento Algebraico | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/pensamiento_algebraico_ejercicios.css') }}">
+</head>
+
+<body>
+
+<header class="encabezado">
+    <div class="logo">
+        <span class="simbolo">✦</span>
+        <div>
+            <h1>Mundo del Saber</h1>
+            <p>APRENDE · DESCUBRE · CRECE</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="{{ url_for('pensamiento_algebraico_informacion') }}">
+            Información
+        </a>
+        <a href="#practica">Ejercicios</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="portada">
+        <div class="portada-contenido">
+            <span class="etiqueta">MATEMÁTICAS · 3.er SEMESTRE</span>
+
+            <h2>Practica el<br>Pensamiento Algebraico</h2>
+
+            <p>
+                Pon a prueba tu razonamiento matemático con ejercicios
+                dinámicos sobre expresiones, variables, patrones y ecuaciones.
+            </p>
+
+            <a href="#practica" class="boton-dorado">
+                Comenzar práctica →
+            </a>
+        </div>
+
+        <div class="portada-decoracion">
+            <span>x + 5</span>
+            <span>2x - 3</span>
+            <span>y² + 4</span>
+        </div>
+    </section>
+
+    <section class="resumen">
+
+        <article class="dato">
+            <span class="dato-icono">✦</span>
+            <h3 id="totalRespuestas">0</h3>
+            <p>Respuestas contestadas</p>
+        </article>
+
+        <article class="dato">
+            <span class="dato-icono">✓</span>
+            <h3 id="totalAciertos">0</h3>
+            <p>Respuestas correctas</p>
+        </article>
+
+        <article class="dato">
+            <span class="dato-icono">★</span>
+            <h3 id="porcentaje">0%</h3>
+            <p>Precisión</p>
+        </article>
+
+    </section>
+
+    <section class="introduccion">
+        <span class="subtitulo">APRENDE PRACTICANDO</span>
+
+        <h2>¿Qué vas a reforzar?</h2>
+
+        <p>
+            Resolverás problemas que te ayudarán a reconocer expresiones
+            algebraicas, encontrar valores desconocidos y descubrir
+            relaciones entre números.
+        </p>
+    </section>
+
+    <section class="categorias">
+
+        <article class="categoria">
+            <span>01</span>
+            <h3>Lenguaje algebraico</h3>
+            <p>Transforma frases en expresiones matemáticas.</p>
+        </article>
+
+        <article class="categoria">
+            <span>02</span>
+            <h3>Expresiones</h3>
+            <p>Identifica variables, constantes y coeficientes.</p>
+        </article>
+
+        <article class="categoria">
+            <span>03</span>
+            <h3>Operaciones</h3>
+            <p>Evalúa y simplifica expresiones algebraicas.</p>
+        </article>
+
+        <article class="categoria">
+            <span>04</span>
+            <h3>Sucesiones</h3>
+            <p>Encuentra patrones y términos siguientes.</p>
+        </article>
+
+        <article class="categoria">
+            <span>05</span>
+            <h3>Ecuaciones</h3>
+            <p>Calcula el valor de una incógnita.</p>
+        </article>
+
+        <article class="categoria">
+            <span>06</span>
+            <h3>Exponentes</h3>
+            <p>Reconoce y resuelve operaciones con potencias.</p>
+        </article>
+
+    </section>
+
+    <section class="zona-practica" id="practica">
+
+        <div class="titulo-seccion">
+            <span class="subtitulo">ZONA DE PRÁCTICA</span>
+            <h2>Cuestionario algebraico</h2>
+            <p>
+                Cada cuestionario contiene 10 preguntas aleatorias.
+            </p>
+        </div>
+
+        <div class="panel-inicio" id="panelInicio">
+
+            <div class="panel-icono">✦</div>
+
+            <h3>¿Listo para comenzar?</h3>
+
+            <p>
+                Lee cada pregunta, selecciona una respuesta y comprueba
+                si has acertado. Al finalizar podrás consultar tu resultado.
+            </p>
+
+            <div class="configuracion">
+                <label for="temaSeleccionado">Selecciona un tema:</label>
+
+                <select id="temaSeleccionado">
+                    <option value="todos">Todos los temas</option>
+                    <option value="lenguaje">Lenguaje algebraico</option>
+                    <option value="elementos">Variables y coeficientes</option>
+                    <option value="evaluacion">Evaluación de expresiones</option>
+                    <option value="reduccion">Términos semejantes</option>
+                    <option value="sucesiones">Patrones y sucesiones</option>
+                    <option value="ecuaciones">Ecuaciones</option>
+                    <option value="potencias">Exponentes</option>
+                </select>
+            </div>
+
+            <button class="boton-principal" id="comenzarBtn">
+                Iniciar ejercicios →
+            </button>
+
+        </div>
+
+        <div class="panel-pregunta oculto" id="panelPregunta">
+
+            <div class="barra-superior">
+                <span id="numeroPregunta">Pregunta 1 de 10</span>
+                <span id="temaPregunta">Álgebra</span>
+            </div>
+
+            <div class="progreso">
+                <div id="barraProgreso"></div>
+            </div>
+
+            <div class="contenido-pregunta">
+
+                <span class="subtitulo">RESUELVE EL SIGUIENTE EJERCICIO</span>
+
+                <h3 id="textoPregunta">
+                    Pregunta de ejemplo
+                </h3>
+
+                <div class="operacion" id="operacion">
+                    2x + 5
+                </div>
+
+                <div class="opciones" id="opciones">
+                    <!-- Las respuestas se generan con JavaScript -->
+                </div>
+
+                <div class="mensaje" id="mensaje"></div>
+
+                <div class="explicacion oculto" id="explicacion">
+                    <h4>Explicación</h4>
+                    <p id="textoExplicacion"></p>
+                </div>
+
+                <div class="acciones">
+                    <button class="boton-principal" id="comprobarBtn">
+                        Comprobar respuesta
+                    </button>
+
+                    <button class="boton-secundario oculto" id="siguienteBtn">
+                        Siguiente pregunta →
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="panel-resultados oculto" id="panelResultados">
+
+        <span class="subtitulo">RESULTADO FINAL</span>
+
+        <h2>¡Has terminado la práctica!</h2>
+
+        <div class="resultado-circulo">
+            <span id="calificacion">0%</span>
+            <small>de precisión</small>
+        </div>
+
+        <div class="resultado-datos">
+
+            <div>
+                <strong id="resultadoAciertos">0</strong>
+                <span>Correctas</span>
+            </div>
+
+            <div>
+                <strong id="resultadoErrores">0</strong>
+                <span>Incorrectas</span>
+            </div>
+
+            <div>
+                <strong id="resultadoTotal">10</strong>
+                <span>Preguntas</span>
+            </div>
+
+        </div>
+
+        <p id="mensajeFinal">
+            Sigue practicando para mejorar tus resultados.
+        </p>
+
+        <button class="boton-principal" id="repetirBtn">
+            Realizar otro cuestionario ↻
+        </button>
+
+        <a href="{{ url_for('pensamiento_algebraico_informacion') }}"
+           class="enlace-informacion">
+            Repasar la información del tema →
+        </a>
+
+    </div>
+
+</section>
+
+<section class="consejo">
+    <span class="subtitulo">CONSEJO DE APRENDIZAJE</span>
+    <h2>¡No tengas miedo de equivocarte!</h2>
+    <p>
+        Cada error es una oportunidad para comprender mejor las matemáticas.
+        Lee las explicaciones y utiliza lo aprendido en el siguiente ejercicio.
+    </p>
+</section>
+
+<div class="volver">
+    <a href="{{ url_for('panel') }}" class="boton-dorado">
+        ← Volver al panel principal
+    </a>
+</div>
+
+</main>
+
+<footer>
+    <h3>✦ Mundo del Saber ✦</h3>
+    <p>APRENDE · DESCUBRE · CRECE</p>
+    <small>Matemáticas · Tercer semestre</small>
+</footer>
+
+<script src="{{ url_for('static', filename='js/pensamiento_algebraico_ejercicios.js') }}"></script>
+
+</body>
+</html>

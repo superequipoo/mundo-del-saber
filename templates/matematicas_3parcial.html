@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pensamiento Algebraico y Geometría Plana | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/matematicas_3parcial.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header">
+
+    <div class="logo">
+        <span>✦</span>
+        MUNDO DEL SABER
+        <small>CONOCIMIENTO · CIENCIA · APRENDIZAJE</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#contenido">Contenido</a>
+        <a href="#aprendizaje">Aprendizaje</a>
+    </nav>
+
+    <div class="header-icon">✧</div>
+
+</header>
+
+
+<!-- PORTADA -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitulo">
+            PREPARATORIA · TERCER SEMESTRE
+        </span>
+
+        <h1>
+            El arte de<br>
+            comprender<br>
+            las <i>formas.</i>
+        </h1>
+
+        <p>
+            Descubre el pensamiento algebraico y la geometría
+            plana. Aprende a interpretar expresiones, resolver
+            ecuaciones y reconocer las propiedades de las
+            figuras geométricas.
+        </p>
+
+        <a href="#contenido" class="btn-gold">
+            EXPLORAR CONTENIDO →
+        </a>
+
+        <div class="hero-details">
+            <span>✧ ÁLGEBRA</span>
+            <span>✧ GEOMETRÍA</span>
+            <span>✧ RAZONAMIENTO</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img
+        src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1100&q=85"
+        alt="Figuras geométricas y matemáticas">
+
+    </div>
+
+</section>
+
+
+<!-- INTRODUCCIÓN -->
+
+<section class="intro">
+
+    <div>
+
+        <span class="subtitulo">
+            EL PENSAMIENTO MATEMÁTICO
+        </span>
+
+        <h2>
+            Los números también<br>
+            representan ideas.
+        </h2>
+
+    </div>
+
+    <p>
+        El pensamiento algebraico permite representar
+        cantidades desconocidas mediante letras,
+        símbolos y expresiones matemáticas. La geometría
+        plana estudia las figuras de dos dimensiones,
+        sus características, medidas y relaciones.
+        Ambas áreas ayudan a desarrollar el razonamiento
+        lógico y la resolución de problemas.
+    </p>
+
+</section>
+
+
+<!-- CONTENIDO -->
+
+<section class="coleccion" id="contenido">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="subtitulo">
+                EXPLORA Y APRENDE
+            </span>
+
+            <h2>Contenido académico</h2>
+
+        </div>
+
+        <span class="section-number">01 — 03</span>
+
+    </div>
+
+
+    <div class="tarjetas">
+
+
+        <!-- INFORMACIÓN -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+
+                <img
+                src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=800&q=85"
+                alt="Representaciones algebraicas">
+
+                <span class="tarjeta-numero">01</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">
+                    CONOCIMIENTO
+                </span>
+
+                <h3>Información de álgebra y geometría</h3>
+
+                <p>
+                    Aprende sobre expresiones algebraicas,
+                    ecuaciones, operaciones, figuras planas,
+                    perímetros y áreas.
+                </p>
+
+                <a href="{{ url_for('pensamiento_algebraico_informacion') }}"
+                class="enlace">
+
+                    EXPLORAR INFORMACIÓN <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- EJERCICIOS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+
+                <img
+                src="https://images.unsplash.com/photo-1596495578065-6e0763fa1178?auto=format&fit=crop&w=800&q=85"
+                alt="Práctica de matemáticas">
+
+                <span class="tarjeta-numero">02</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">
+                    PRÁCTICA
+                </span>
+
+                <h3>Ejercicios matemáticos</h3>
+
+                <p>
+                    Practica operaciones algebraicas,
+                    ecuaciones, cálculo de áreas y
+                    resolución de problemas geométricos.
+                </p>
+
+                <a href="{{ url_for('pensamiento_algebraico_ejercicios') }}"
+                class="enlace">
+
+                    COMENZAR A PRACTICAR <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PREGUNTAS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+
+                <img
+                src="https://images.unsplash.com/photo-1453738773917-9c3eff1db985?auto=format&fit=crop&w=800&q=85"
+                alt="Libros y aprendizaje">
+
+                <span class="tarjeta-numero">03</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">
+                    EVALUACIÓN
+                </span>
+
+                <h3>Preguntas de matemáticas</h3>
+
+                <p>
+                    Comprueba tus conocimientos mediante
+                    preguntas sobre álgebra y geometría
+                    plana.
+                </p>
+
+                <a href="{{ url_for('pensamiento_algebraico_preguntas') }}"
+                class="enlace">
+
+                    REALIZAR EVALUACIÓN <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- SECCIÓN DESTACADA -->
+
+<section class="destacado" id="aprendizaje">
+
+    <div class="destacado-imagen">
+
+        <img
+        src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1000&q=85"
+        alt="Estudio de matemáticas">
+
+    </div>
+
+    <div class="destacado-contenido">
+
+        <span class="subtitulo">
+            MATEMÁTICAS Y RAZONAMIENTO
+        </span>
+
+        <h2>
+            Cada símbolo<br>
+            tiene un<br>
+            <i>significado.</i>
+        </h2>
+
+        <p>
+            El álgebra ayuda a expresar relaciones
+            matemáticas mediante símbolos y variables.
+            La geometría permite estudiar las formas,
+            sus dimensiones y las relaciones entre
+            sus elementos.
+        </p>
+
+        <a href="{{ url_for('pensamiento_algebraico_informacion') }}"
+        class="btn-outline">
+
+            DESCUBRIR MÁS →
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- RECORRIDO DE APRENDIZAJE -->
+
+<section class="historia">
+
+    <span class="subtitulo">
+        UN RECORRIDO POR EL CONOCIMIENTO
+    </span>
+
+    <h2>Tu camino de aprendizaje</h2>
+
+    <div class="linea">
+
+        <div class="linea-item">
+
+            <span>01</span>
+
+            <h3>Comprende</h3>
+
+            <p>
+                Reconoce variables, expresiones,
+                símbolos y elementos geométricos.
+            </p>
+
+        </div>
+
+        <div class="linea-item">
+
+            <span>02</span>
+
+            <h3>Resuelve</h3>
+
+            <p>
+                Utiliza operaciones y procedimientos
+                para solucionar problemas matemáticos.
+            </p>
+
+        </div>
+
+        <div class="linea-item">
+
+            <span>03</span>
+
+            <h3>Demuestra</h3>
+
+            <p>
+                Aplica tus conocimientos en ejercicios
+                y evaluaciones.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <h2>✦ MUNDO DEL SABER</h2>
+
+        <span>APRENDE · DESCUBRE · CRECE</span>
+
+    </div>
+
+    <div class="footer-links">
+
+        <a href="{{ url_for('panel') }}">Inicio</a>
+
+        <a href="{{ url_for('pensamiento_algebraico_informacion') }}">
+            Información
+        </a>
+
+        <a href="{{ url_for('pensamiento_algebraico_ejercicios') }}">
+            Ejercicios
+        </a>
+
+        <a href="{{ url_for('pensamiento_algebraico_preguntas') }}">
+            Evaluación
+        </a>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>
+            PENSAMIENTO MATEMÁTICO · TERCER SEMESTRE
+        </span>
+
+        <span>© MUNDO DEL SABER</span>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

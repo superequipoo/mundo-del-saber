@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lengua y Comunicación II | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/lengua_2parcial.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header">
+
+    <div class="logo">
+        <span>✦</span>
+        MUNDO DEL SABER
+        <small>CONOCIMIENTO · CIENCIA · APRENDIZAJE</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#coleccion">Contenido</a>
+        <a href="#historia">Aprendizaje</a>
+    </nav>
+
+    <div class="header-icon">✧</div>
+
+</header>
+
+
+<!-- PORTADA PRINCIPAL -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitulo">SEGUNDO PARCIAL · PREPARATORIA</span>
+
+        <h1>
+            El lenguaje<br>
+            que construye<br>
+            <i>ideas.</i>
+        </h1>
+
+        <p>
+            Aprende a reconocer diferentes tipos de textos,
+            identifica sus características y descubre cómo
+            se organizan las ideas para comunicar información.
+        </p>
+
+        <a href="#coleccion" class="btn-gold">
+            EXPLORAR CONTENIDO →
+        </a>
+
+        <div class="hero-details">
+            <span>✧ EXPRESIÓN</span>
+            <span>✧ INTERPRETACIÓN</span>
+            <span>✧ ESCRITURA</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img
+        src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1100&q=85"
+        alt="Escritura y lenguaje">
+    </div>
+
+</section>
+
+
+<!-- FRANJA DE INTRODUCCIÓN -->
+
+<section class="intro">
+
+    <div>
+        <span class="subtitulo">EL VALOR DE LA COMUNICACIÓN</span>
+        <h2>Las ideas toman forma<br>a través del lenguaje.</h2>
+    </div>
+
+    <p>
+        Los textos permiten transmitir conocimientos,
+        narrar acontecimientos, explicar situaciones
+        y expresar opiniones. Conocer sus características
+        mejora nuestra comprensión y expresión.
+    </p>
+
+</section>
+<!-- COLECCIÓN DE CONTENIDOS -->
+
+<section class="coleccion" id="coleccion">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="subtitulo">EXPLORA Y APRENDE</span>
+            <h2>Contenido académico</h2>
+        </div>
+
+        <span class="section-number">01 — 03</span>
+
+    </div>
+
+
+    <div class="tarjetas">
+
+        <!-- INFORMACIÓN -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen imagen-uno">
+
+                <img
+                src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=85"
+                alt="Libros y conocimiento">
+
+                <span class="tarjeta-numero">01</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">CONOCIMIENTO</span>
+
+                <h3>Información de Lengua y Comunicación</h3>
+
+                <p>
+                    Estudia las características de los textos,
+                    sus estructuras, funciones y elementos
+                    principales de comunicación.
+                </p>
+
+                <a href="{{ url_for('lengua_2parcial_informacion') }}"
+                class="enlace">
+                    EXPLORAR INFORMACIÓN <span>↗</span>
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+
+        <!-- PREGUNTAS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen imagen-tres">
+
+                <img
+                src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=85"
+                alt="Cuaderno de actividades">
+
+                <span class="tarjeta-numero">02</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">EVALUACIÓN</span>
+
+                <h3>Preguntas de Lengua y Comunicación</h3>
+
+                <p>
+                    Evalúa lo aprendido con preguntas
+                    relacionadas con los tipos de textos,
+                    sus funciones y características.
+                </p>
+
+                <a href="{{ url_for('lengua_2parcial_preguntas') }}"
+                class="enlace">
+                    REALIZAR EVALUACIÓN <span>↗</span>
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- SECCIÓN DESTACADA -->
+
+<section class="destacado" id="historia">
+
+    <div class="destacado-imagen">
+
+        <img
+        src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1000&q=85"
+        alt="Lectura y conocimiento">
+
+    </div>
+
+    <div class="destacado-contenido">
+
+        <span class="subtitulo">ENFOQUE DE APRENDIZAJE</span>
+
+        <h2>
+            Cada texto<br>
+            tiene algo<br>
+            <i>que contar.</i>
+        </h2>
+
+        <p>
+            Los textos cumplen diferentes propósitos:
+            algunos cuentan historias, otros describen
+            lugares, explican conocimientos o defienden
+            una opinión. Identificarlos permite comprender
+            mejor la intención de cada mensaje.
+        </p>
+
+        <a href="{{ url_for('lengua_2parcial_informacion') }}"
+        class="btn-outline">
+            DESCUBRIR MÁS →
+        </a>
+
+    </div>
+
+</section>
+<!-- LÍNEA DE APRENDIZAJE -->
+
+<section class="historia">
+
+    <span class="subtitulo">UN RECORRIDO POR EL CONOCIMIENTO</span>
+
+    <h2>Tu camino de aprendizaje</h2>
+
+    <div class="linea">
+
+        <div class="linea-item">
+
+            <span>01</span>
+
+            <h3>Aprende</h3>
+
+            <p>
+                Descubre las características y funciones
+                de los diferentes tipos de textos.
+            </p>
+
+        </div>
+
+        <div class="linea-item">
+
+            <span>02</span>
+
+            <h3>Identifica</h3>
+
+            <p>
+                Reconoce estructuras, ideas principales
+                y propósitos comunicativos.
+            </p>
+
+        </div>
+
+        <div class="linea-item">
+
+            <span>03</span>
+
+            <h3>Demuestra</h3>
+
+            <p>
+                Responde preguntas y comprueba
+                tus conocimientos.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <h2>✦ MUNDO DEL SABER</h2>
+
+        <span>APRENDE · DESCUBRE · CRECE</span>
+
+    </div>
+
+    <div class="footer-links">
+
+        <a href="{{ url_for('panel') }}">Inicio</a>
+
+        <a href="{{ url_for('lengua_2parcial_informacion') }}">
+            Información
+        </a>
+
+        <a href="{{ url_for('lengua_2parcial_preguntas') }}">
+            Evaluación
+        </a>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>LENGUA Y COMUNICACIÓN II · SEGUNDO PARCIAL</span>
+
+        <span>© MUNDO DEL SABER</span>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

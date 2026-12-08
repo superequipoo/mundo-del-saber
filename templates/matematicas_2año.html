@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Matemáticas de segundo | Mundo del Saber</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/matematicas_2año.css') }}">
+</head>
+
+<body>
+
+<header class="encabezado">
+    <div class="logo">
+        <span class="logo-icono">✦</span>
+        <span>MUNDO DEL SABER</span>
+    </div>
+
+    <a href="{{ url_for('matematicas') }}" class="regresar">
+        ← Regresar
+    </a>
+</header>
+
+<main class="contenedor">
+
+    <section class="portada">
+        <span class="etiqueta">Matemáticas · Segundo año</span>
+
+        <h1>Aprende y descubre las matemáticas</h1>
+
+        <p>
+            Conoce los conceptos y procedimientos matemáticos
+            que te ayudarán a resolver problemas de la vida diaria.
+        </p>
+
+        <div class="decoracion">✦</div>
+    </section>
+
+    <section class="introduccion">
+        <h2>Introducción</h2>
+
+        <p>
+            Las matemáticas de segundo de secundaria permiten
+            desarrollar el razonamiento lógico y comprender
+            relaciones entre números, cantidades y figuras.
+            Durante este curso se estudian las potencias,
+            raíces, expresiones algebraicas, ecuaciones y
+            proporcionalidad.
+        </p>
+
+        <p>
+            Estos conocimientos ayudan a interpretar situaciones,
+            encontrar soluciones y resolver problemas mediante
+            diferentes procedimientos.
+        </p>
+    </section>
+
+    <nav class="indice">
+        <h2>Temas de estudio</h2>
+
+        <a href="#exponentes">01. Leyes de exponentes y raíces</a>
+        <a href="#algebra">02. Expresiones algebraicas</a>
+        <a href="#ecuaciones">03. Ecuaciones de primer grado</a>
+        <a href="#proporcionalidad">04. Proporcionalidad y porcentajes</a>
+    </nav>
+
+    <!-- TEMA 1 -->
+
+    <section class="tema" id="exponentes">
+
+        <div class="numero">01</div>
+
+        <span class="etiqueta-tema">Números y operaciones</span>
+
+        <h2>Leyes de exponentes y raíces</h2>
+
+        <p>
+            Una potencia representa una multiplicación repetida
+            de un mismo número. Está formada por una base y un
+            exponente. La base es el número que se multiplica
+            y el exponente indica cuántas veces aparece como factor.
+        </p>
+
+        <div class="formula">
+            <strong>Ejemplo:</strong>
+            <span>2³ = 2 × 2 × 2 = 8</span>
+        </div>
+
+        <h3>Elementos de una potencia</h3>
+
+        <ul>
+            <li><strong>Base:</strong> número que se multiplica.</li>
+            <li><strong>Exponente:</strong> indica las veces que se utiliza la base.</li>
+            <li><strong>Potencia:</strong> resultado de la operación.</li>
+        </ul>
+
+        <h3>Principales leyes de los exponentes</h3>
+
+        <div class="tarjetas">
+
+            <article class="tarjeta">
+                <h4>Multiplicación de potencias</h4>
+                <p>
+                    Cuando las potencias tienen la misma base,
+                    se conserva la base y se suman los exponentes.
+                </p>
+                <div class="formula-pequena">
+                    a² × a³ = a⁵
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <h4>División de potencias</h4>
+                <p>
+                    Cuando las potencias tienen la misma base,
+                    se conserva la base y se restan los exponentes.
+                </p>
+                <div class="formula-pequena">
+                    a⁵ ÷ a² = a³
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <h4>Potencia de una potencia</h4>
+                <p>
+                    Se conserva la base y se multiplican
+                    los exponentes.
+                </p>
+                <div class="formula-pequena">
+                    (a²)³ = a⁶
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <h4>Exponente cero</h4>
+                <p>
+                    Toda base diferente de cero elevada
+                    a la potencia cero es igual a uno.
+                </p>
+                <div class="formula-pequena">
+                    5⁰ = 1
+                </div>
+            </article>
+
+        </div>
+
+        <h3>¿Qué son las raíces?</h3>
+
+        <p>
+            La radicación es la operación inversa de la potenciación.
+            Permite encontrar un número que, al multiplicarse por sí
+            mismo cierta cantidad de veces, produce otro número.
+        </p>
+
+        <div class="formula">
+            <strong>Ejemplo:</strong>
+            <span>√25 = 5 porque 5 × 5 = 25</span>
+        </div>
+
+        <h3>Tipos de raíces</h3>
+
+        <ul>
+            <li><strong>Raíz cuadrada:</strong> busca un número que multiplicado por sí mismo dé el resultado.</li>
+            <li><strong>Raíz cúbica:</strong> busca un número que multiplicado tres veces por sí mismo dé el resultado.</li>
+        </ul>
+
+        <div class="ejemplo">
+            <h4>Ejemplo resuelto</h4>
+            <p>Calcula 3² + √16.</p>
+            <p>Primero: 3² = 9.</p>
+            <p>Después: √16 = 4.</p>
+            <strong>Resultado: 9 + 4 = 13.</strong>
+        </div>
+
+    </section>
+
+    <!-- TEMA 2 -->
+
+    <section class="tema" id="algebra">
+
+        <div class="numero">02</div>
+
+        <span class="etiqueta-tema">Lenguaje matemático</span>
+
+        <h2>Expresiones algebraicas</h2>
+
+        <p>
+            El álgebra es una rama de las matemáticas que utiliza
+            letras, números y signos para representar cantidades
+            y relaciones. Las letras representan valores que pueden
+            ser desconocidos o cambiar.
+        </p>
+
+        <div class="formula">
+            <strong>Ejemplo:</strong>
+            <span>3x + 5</span>
+        </div>
+
+        <h3>Elementos de una expresión algebraica</h3>
+
+        <div class="tarjetas">
+
+            <article class="tarjeta">
+                <h4>Variable</h4>
+                <p>
+                    Es una letra que representa una cantidad
+                    que puede cambiar.
+                </p>
+                <div class="formula-pequena">x, y, z</div>
+            </article>
+
+            <article class="tarjeta">
+                <h4>Coeficiente</h4>
+                <p>
+                    Es el número que multiplica a una variable.
+                </p>
+                <div class="formula-pequena">5x → 5</div>
+            </article>
+
+            <article class="tarjeta">
+                <h4>Constante</h4>
+                <p>
+                    Es un número que no contiene variables.
+                </p>
+                <div class="formula-pequena">x + 7 → 7</div>
+            </article>
+
+            <article class="tarjeta">
+                <h4>Exponente</h4>
+                <p>
+                    Indica la potencia a la que está elevada
+                    una variable.
+                </p>
+                <div class="formula-pequena">x² → 2</div>
+            </article>
+
+        </div>
+
+        <h3>Tipos de expresiones algebraicas</h3>
+
+        <ul>
+            <li><strong>Monomio:</strong> expresión de un solo término, como 4x.</li>
+            <li><strong>Binomio:</strong> expresión de dos términos, como x + 3.</li>
+            <li><strong>Trinomio:</strong> expresión de tres términos, como x² + 2x + 1.</li>
+            <li><strong>Polinomio:</strong> expresión formada por varios términos algebraicos.</li>
+        </ul>
+
+        <h3>Términos semejantes</h3>
+
+        <p>
+            Son términos que tienen las mismas variables elevadas
+            a los mismos exponentes. Estos pueden sumarse o restarse
+            para simplificar una expresión.
+        </p>
+
+        <div class="ejemplo">
+            <h4>Ejemplo resuelto</h4>
+            <p>Simplifica: 3x + 5x - 2x.</p>
+            <p>Se suman y restan los coeficientes:</p>
+            <p>3 + 5 - 2 = 6.</p>
+            <strong>Resultado: 6x.</strong>
+        </div>
+
+        <h3>Valor numérico</h3>
+
+        <p>
+            Consiste en sustituir las variables por números
+            y realizar las operaciones correspondientes.
+        </p>
+
+        <div class="formula">
+            <strong>Ejemplo:</strong>
+            <span>Si x = 3, entonces 2x + 4 = 2(3) + 4 = 10.</span>
+        </div>
+
+    </section>
+
+    <!-- TEMA 3 -->
+
+    <section class="tema" id="ecuaciones">
+
+        <div class="numero">03</div>
+
+        <span class="etiqueta-tema">Resolución de problemas</span>
+
+        <h2>Ecuaciones de primer grado</h2>
+
+        <p>
+            Una ecuación es una igualdad matemática que contiene
+            una o más incógnitas. Resolverla significa encontrar
+            el valor que hace verdadera la igualdad.
+        </p>
+
+        <div class="formula">
+            <strong>Ejemplo:</strong>
+            <span>x + 5 = 12</span>
+        </div>
+
+        <h3>Partes de una ecuación</h3>
+
+        <ul>
+            <li><strong>Incógnita:</strong> valor desconocido, normalmente representado por una letra.</li>
+            <li><strong>Miembros:</strong> expresiones que aparecen a cada lado del signo igual.</li>
+            <li><strong>Términos:</strong> cantidades que forman cada expresión.</li>
+            <li><strong>Igualdad:</strong> indica que ambos miembros tienen el mismo valor.</li>
+        </ul>
+
+        <h3>¿Cómo resolver una ecuación?</h3>
+
+        <p>
+            Para encontrar la incógnita se realizan operaciones
+            inversas en ambos lados de la igualdad, manteniendo
+            el equilibrio de la ecuación.
+        </p>
+
+        <div class="pasos">
+
+            <article class="paso">
+                <span>1</span>
+                <div>
+                    <h4>Identificar la incógnita</h4>
+                    <p>Reconocer la letra cuyo valor se desea encontrar.</p>
+                </div>
+            </article>
+
+            <article class="paso">
+                <span>2</span>
+                <div>
+                    <h4>Aislar la incógnita</h4>
+                    <p>Utilizar sumas, restas, multiplicaciones o divisiones inversas.</p>
+                </div>
+            </article>
+
+            <article class="paso">
+                <span>3</span>
+                <div>
+                    <h4>Realizar las operaciones</h4>
+                    <p>Simplificar hasta dejar sola la variable.</p>
+                </div>
+            </article>
+
+            <article class="paso">
+                <span>4</span>
+                <div>
+                    <h4>Comprobar el resultado</h4>
+                    <p>Sustituir el valor obtenido en la ecuación original.</p>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="ejemplo">
+            <h4>Ejemplo resuelto</h4>
+
+            <p>Resolver: 2x + 4 = 14.</p>
+
+            <p>Restamos 4 en ambos lados:</p>
+            <p>2x = 14 - 4.</p>
+
+            <p>Dividimos entre 2:</p>
+            <p>x = 10 ÷ 2.</p>
+
+            <strong>Resultado: x = 5.</strong>
+
+            <p>Comprobación: 2(5) + 4 = 14.</p>
+        </div>
+
+        <h3>Aplicaciones de las ecuaciones</h3>
+
+        <p>
+            Las ecuaciones permiten resolver situaciones como
+            calcular precios, encontrar edades, determinar
+            distancias y descubrir cantidades desconocidas.
+        </p>
+
+    </section>
+
+    <!-- TEMA 4 -->
+
+    <section class="tema" id="proporcionalidad">
+
+        <div class="numero">04</div>
+
+        <span class="etiqueta-tema">Relaciones entre cantidades</span>
+
+        <h2>Proporcionalidad y porcentajes</h2>
+
+        <p>
+            La proporcionalidad estudia la relación entre dos
+            cantidades. Permite conocer cómo cambia una cantidad
+            cuando la otra aumenta o disminuye.
+        </p>
+
+        <h3>Proporcionalidad directa</h3>
+
+        <p>
+            Se presenta cuando dos cantidades aumentan o disminuyen
+            manteniendo la misma relación. Por ejemplo, si se compran
+            más productos al mismo precio, el costo total aumenta.
+        </p>
+
+        <div class="formula">
+            <strong>Ejemplo:</strong>
+            <span>Si 1 cuaderno cuesta $20, 3 cuadernos cuestan $60.</span>
+        </div>
+
+        <h3>Proporcionalidad inversa</h3>
+
+        <p>
+            Ocurre cuando una cantidad aumenta mientras la otra
+            disminuye, manteniendo constante el producto de ambas.
+            Por ejemplo, si varias personas realizan el mismo
+            trabajo, al aumentar el número de personas puede
+            disminuir el tiempo necesario.
+        </p>
+
+        <h3>Regla de tres</h3>
+
+        <p>
+            Es un procedimiento que permite encontrar un valor
+            desconocido cuando se conocen tres valores relacionados
+            proporcionalmente.
+        </p>
+
+        <div class="formula">
+            <strong>Fórmula para proporcionalidad directa:</strong>
+            <span>x = (b × c) / a</span>
+        </div>
+
+        <div class="ejemplo">
+            <h4>Ejemplo resuelto</h4>
+
+            <p>Si 2 kilogramos de manzanas cuestan $50, ¿cuánto cuestan 4 kilogramos?</p>
+
+            <p>x = (50 × 4) ÷ 2</p>
+
+            <strong>Resultado: $100.</strong>
+        </div>
+
+        <h3>¿Qué son los porcentajes?</h3>
+
+        <p>
+            Un porcentaje representa una cantidad de cada cien.
+            Se utiliza para expresar descuentos, aumentos,
+            calificaciones, impuestos y comparaciones.
+        </p>
+
+        <div class="formula">
+            <strong>Fórmula:</strong>
+            <span>Porcentaje = (cantidad × porcentaje) ÷ 100</span>
+        </div>
+
+        <h3>Ejemplos de porcentajes</h3>
+
+        <div class="tarjetas">
+
+            <article class="tarjeta">
+                <h4>10%</h4>
+                <p>El 10% de 200 es:</p>
+                <div class="formula-pequena">200 × 10 ÷ 100 = 20</div>
+            </article>
+
+            <article class="tarjeta">
+                <h4>25%</h4>
+                <p>El 25% de 400 es:</p>
+                <div class="formula-pequena">400 × 25 ÷ 100 = 100</div>
+            </article>
+
+            <article class="tarjeta">
+                <h4>50%</h4>
+                <p>El 50% de 80 es:</p>
+                <div class="formula-pequena">80 × 50 ÷ 100 = 40</div>
+            </article>
+
+        </div>
+
+        <h3>Usos en la vida cotidiana</h3>
+
+        <ul>
+            <li>Calcular descuentos en tiendas.</li>
+            <li>Comparar precios y cantidades.</li>
+            <li>Calcular propinas.</li>
+            <li>Interpretar resultados y estadísticas.</li>
+            <li>Organizar gastos y presupuestos.</li>
+        </ul>
+
+    </section>
+
+    <!-- RESUMEN -->
+
+    <section class="resumen">
+        <h2>Lo que aprendiste</h2>
+
+        <p>
+            En segundo de secundaria, las matemáticas permiten
+            comprender operaciones con potencias y raíces,
+            representar cantidades mediante el álgebra,
+            resolver ecuaciones y analizar relaciones
+            proporcionales entre diferentes valores.
+        </p>
+
+        <p>
+            Cada uno de estos temas desarrolla habilidades
+            importantes para resolver problemas escolares
+            y situaciones de la vida diaria.
+        </p>
+    </section>
+
+    <!-- BOTÓN DE EJERCICIOS -->
+
+    <section class="zona-ejercicios">
+        <span class="etiqueta">Pon a prueba tus conocimientos</span>
+
+        <h2>¿Listo para practicar?</h2>
+
+        <p>
+            Ahora que conoces los temas, demuestra lo que
+            aprendiste con una serie de ejercicios.
+        </p>
+
+        <a href="{{ url_for('matematicas_2año_ejercicios') }}"
+           class="btn-ejercicios">
+            Ejercicios →
+        </a>
+    </section>
+
+</main>
+
+<footer class="pie">
+    <p>✦ MUNDO DEL SABER ✦</p>
+    <p>APRENDE · DESCUBRE · CRECE</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicios de Español I | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/español_1año_ejercicios.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header">
+
+    <div class="logo">
+        <span>✦</span>
+        MUNDO DEL SABER
+        <small>APRENDE · DESCUBRE · CRECE</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="{{ url_for('español_1año') }}">Temario</a>
+        <a href="#ejercicios">Ejercicios</a>
+    </nav>
+
+    <div class="header-icon">✧</div>
+
+</header>
+
+
+<!-- PORTADA -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitulo">
+            ESPAÑOL · PRIMER GRADO DE SECUNDARIA
+        </span>
+
+        <h1>
+            Aprende,<br>
+            practica y<br>
+            <i>demuestra.</i>
+        </h1>
+
+        <p>
+            Pon a prueba tus conocimientos de español
+            mediante actividades que te ayudarán a
+            reforzar la lectura, escritura, gramática
+            y comunicación.
+        </p>
+
+        <a href="#ejercicios" class="btn-gold">
+            COMENZAR ACTIVIDADES →
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+        <img
+        src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1100&q=85"
+        alt="Cuaderno y materiales de escritura">
+    </div>
+
+</section>
+
+
+<!-- INTRODUCCIÓN -->
+
+<section class="intro">
+
+    <div>
+        <span class="subtitulo">PRACTICA LO QUE APRENDISTE</span>
+
+        <h2>
+            Cada pregunta es una oportunidad
+            para aprender algo nuevo.
+        </h2>
+    </div>
+
+    <p>
+        Resuelve las actividades seleccionando la
+        respuesta que consideres correcta. Al finalizar
+        podrás consultar tu resultado y conocer las
+        explicaciones de las respuestas. Los ejercicios
+        cambian cada vez que inicias una nueva práctica.
+    </p>
+
+</section>
+<!-- ÁREA DE EJERCICIOS -->
+
+<main class="zona-ejercicios" id="ejercicios">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="subtitulo">ACTIVIDAD INTERACTIVA</span>
+            <h2>Desafío de Español I</h2>
+        </div>
+
+        <span class="section-number">01 — 11</span>
+
+    </div>
+
+
+    <!-- INSTRUCCIONES -->
+
+    <section class="instrucciones">
+
+        <div class="instruccion-icono">✎</div>
+
+        <div>
+            <h3>Instrucciones</h3>
+
+            <p>
+                Lee cuidadosamente cada pregunta y
+                selecciona una sola respuesta. Tendrás
+                diez preguntas diferentes en cada intento.
+                Al terminar podrás revisar tus aciertos.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- INFORMACIÓN DE LA ACTIVIDAD -->
+
+    <section class="quiz-info">
+
+        <div class="info-card">
+            <span class="info-icono">✦</span>
+            <div>
+                <strong id="numero-pregunta">0 / 10</strong>
+                <small>Pregunta</small>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <span class="info-icono">◈</span>
+            <div>
+                <strong id="contador-respondidas">0</strong>
+                <small>Respondidas</small>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <span class="info-icono">✧</span>
+            <div>
+                <strong>10</strong>
+                <small>Total</small>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- BARRA DE PROGRESO -->
+
+    <div class="progreso-contenedor">
+
+        <div class="progreso-texto">
+            <span>Progreso de la actividad</span>
+            <span id="porcentaje">0%</span>
+        </div>
+
+        <div class="progreso-fondo">
+            <div
+                class="progreso-barra"
+                id="progreso-barra">
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- CONTENEDOR DINÁMICO -->
+
+    <section class="pregunta-contenedor">
+
+        <div id="contenido-pregunta">
+
+            <div class="bienvenida-quiz">
+
+                <span class="bienvenida-icono">✦</span>
+
+                <h3>¿Listo para comenzar?</h3>
+
+                <p>
+                    Inicia tu práctica para recibir
+                    diez preguntas aleatorias de los
+                    temas de Español de primer grado.
+                </p>
+
+                <button
+                    type="button"
+                    id="btn-comenzar"
+                    class="btn-gold">
+
+                    INICIAR EJERCICIOS →
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NAVEGACIÓN -->
+
+    <div class="navegacion-quiz" id="navegacion-quiz">
+
+        <button
+            type="button"
+            id="btn-anterior"
+            class="btn-secundario"
+            disabled>
+
+            ← ANTERIOR
+
+        </button>
+
+        <button
+            type="button"
+            id="btn-siguiente"
+            class="btn-gold"
+            disabled>
+
+            SIGUIENTE →
+
+        </button>
+
+    </div>
+
+
+    <!-- MENSAJE DE AYUDA -->
+
+    <p class="mensaje-ayuda" id="mensaje-ayuda">
+        Selecciona una respuesta para continuar.
+    </p>
+
+</main>
+<!-- RESULTADOS -->
+
+<section class="resultados" id="resultados">
+
+    <div class="resultado-contenido">
+
+        <span class="subtitulo">RESULTADO DE TU ACTIVIDAD</span>
+
+        <div class="resultado-icono" id="resultado-icono">
+            ✦
+        </div>
+
+        <h2 id="resultado-titulo">
+            ¡Actividad terminada!
+        </h2>
+
+        <p id="resultado-mensaje">
+            Aquí aparecerá el resultado de tu práctica.
+        </p>
+
+        <div class="calificacion-circulo">
+
+            <strong id="calificacion">0</strong>
+
+            <span>DE 10</span>
+
+        </div>
+
+        <div class="estadisticas-resultados">
+
+            <div class="estadistica correcta">
+                <strong id="total-correctas">0</strong>
+                <span>Correctas</span>
+            </div>
+
+            <div class="estadistica incorrecta">
+                <strong id="total-incorrectas">0</strong>
+                <span>Incorrectas</span>
+            </div>
+
+            <div class="estadistica">
+                <strong id="total-respondidas">0</strong>
+                <span>Respondidas</span>
+            </div>
+
+        </div>
+
+        <button
+            type="button"
+            id="btn-revisar"
+            class="btn-outline">
+
+            REVISAR RESPUESTAS
+
+        </button>
+
+        <button
+            type="button"
+            id="btn-reiniciar"
+            class="btn-gold">
+
+            INTENTAR DE NUEVO ↻
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- REVISIÓN DE RESPUESTAS -->
+
+<section class="revision" id="revision">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="subtitulo">APRENDE DE TUS RESPUESTAS</span>
+            <h2>Revisión de resultados</h2>
+        </div>
+
+    </div>
+
+    <div id="lista-revision"></div>
+
+</section>
+
+
+<!-- MENSAJE FINAL -->
+
+<section class="mensaje-final">
+
+    <span class="subtitulo">MUNDO DEL SABER</span>
+
+    <h2>
+        El conocimiento<br>
+        se fortalece <i>practicando.</i>
+    </h2>
+
+    <p>
+        Sigue aprendiendo, corrige tus errores
+        y recuerda que cada actividad te ayuda
+        a mejorar tus habilidades.
+    </p>
+
+    <a
+        href="{{ url_for('español_1año') }}"
+        class="btn-outline">
+
+        VOLVER AL TEMARIO →
+
+    </a>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <h2>✦ MUNDO DEL SABER</h2>
+
+        <span>APRENDE · DESCUBRE · CRECE</span>
+
+    </div>
+
+    <div class="footer-links">
+
+        <a href="{{ url_for('panel') }}">Inicio</a>
+
+        <a href="{{ url_for('español_1año') }}">Temario</a>
+
+        <a href="#ejercicios">Ejercicios</a>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>ESPAÑOL · PRIMER GRADO</span>
+
+        <span>© MUNDO DEL SABER</span>
+
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="{{ url_for('static', filename='js/español_1año_ejercicios.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Preguntas | Lengua y Comunicación I</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/lengua_1parcial_preguntas.css') }}">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        <span>✦</span>
+        MUNDO DEL SABER
+        <small>CONOCIMIENTO · CIENCIA · APRENDIZAJE</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#evaluacion">Evaluación</a>
+        <a href="#resultados">Resultados</a>
+    </nav>
+
+    <div class="header-icon">✧</div>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitulo">
+            PRIMER SEMESTRE · LENGUA Y COMUNICACIÓN I
+        </span>
+
+        <h1>
+            El poder de<br>
+            las palabras<br>
+            <i>y las ideas.</i>
+        </h1>
+
+        <p>
+            Demuestra lo que has aprendido sobre la lectura,
+            la escritura y la comunicación. Responde las
+            preguntas y descubre cuánto has avanzado.
+        </p>
+
+        <a href="#evaluacion" class="btn-gold">
+            COMENZAR EVALUACIÓN →
+        </a>
+
+        <div class="hero-details">
+            <span>✧ COMUNICACIÓN</span>
+            <span>✧ COMPRENSIÓN</span>
+            <span>✧ CONOCIMIENTO</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img
+        src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1100&q=85"
+        alt="Libros y escritura">
+    </div>
+
+</section>
+
+<section class="intro">
+
+    <div>
+        <span class="subtitulo">PON A PRUEBA TUS CONOCIMIENTOS</span>
+
+        <h2>
+            Cada pregunta es una<br>
+            oportunidad para aprender.
+        </h2>
+    </div>
+
+    <p>
+        Esta evaluación reúne conocimientos sobre los
+        fundamentos de la comunicación, el lenguaje,
+        la comprensión lectora y la producción escrita.
+        Lee cuidadosamente y selecciona la respuesta
+        que consideres correcta.
+    </p>
+
+</section>
+
+<section class="instrucciones">
+
+    <span class="subtitulo">ANTES DE COMENZAR</span>
+
+    <h2>Instrucciones de evaluación</h2>
+
+    <div class="instrucciones-grid">
+
+        <article>
+            <span>01</span>
+            <h3>Lee</h3>
+            <p>Revisa cada pregunta con atención antes de responder.</p>
+        </article>
+
+        <article>
+            <span>02</span>
+            <h3>Selecciona</h3>
+            <p>Elige una sola respuesta entre las opciones disponibles.</p>
+        </article>
+
+        <article>
+            <span>03</span>
+            <h3>Comprueba</h3>
+            <p>Al finalizar podrás conocer tu puntuación y revisar tus respuestas.</p>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="evaluacion" id="evaluacion">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="subtitulo">EVALUACIÓN ACADÉMICA</span>
+            <h2>Comprueba lo aprendido</h2>
+        </div>
+
+        <span class="section-number">01 — 15</span>
+
+    </div>
+
+    <div class="panel-evaluacion">
+
+        <div class="progreso-contenedor">
+
+            <div class="progreso-texto">
+                <span>PROGRESO</span>
+                <span id="progresoTexto">0 de 15</span>
+            </div>
+
+            <div class="progreso-fondo">
+                <div id="barraProgreso"></div>
+            </div>
+
+        </div>
+
+        <div class="pregunta-contenedor">
+
+            <div class="pregunta-numero" id="numeroPregunta">
+                PREGUNTA 01
+            </div>
+
+            <h3 id="preguntaTexto">
+                Cargando pregunta...
+            </h3>
+
+            <div class="opciones" id="opciones">
+            </div>
+
+            <div class="retroalimentacion"
+                 id="retroalimentacion"
+                 aria-live="polite">
+            </div>
+
+            <div class="navegacion-preguntas">
+
+                <button id="anterior" class="btn-anterior" disabled>
+                    ← ANTERIOR
+                </button>
+
+                <button id="siguiente" class="btn-siguiente">
+                    SIGUIENTE →
+                </button>
+
+                <button id="finalizar" class="btn-finalizar" hidden>
+                    FINALIZAR EVALUACIÓN
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="resultados" id="resultados" hidden>
+
+    <span class="subtitulo">RESULTADO FINAL</span>
+
+    <h2>Tu conocimiento tiene valor.</h2>
+
+    <div class="resultado-circulo">
+        <span id="calificacion">0%</span>
+        <small>DE ACIERTOS</small>
+    </div>
+
+    <h3 id="mensajeResultado">¡Evaluación terminada!</h3>
+
+    <p id="detalleResultado"></p>
+
+    <div class="resumen-resultados">
+        <div>
+            <span id="correctas">0</span>
+            <small>Correctas</small>
+        </div>
+
+        <div>
+            <span id="incorrectas">0</span>
+            <small>Incorrectas</small>
+        </div>
+
+        <div>
+            <span id="totalRespondidas">0</span>
+            <small>Respondidas</small>
+        </div>
+    </div>
+
+    <div class="revision">
+        <h3>Revisión de respuestas</h3>
+        <div id="listaRevision"></div>
+    </div>
+
+    <button class="btn-gold" id="reiniciar">
+        VOLVER A INTENTAR →
+    </button>
+
+</section>
+
+<section class="destacado">
+
+    <div class="destacado-imagen">
+        <img
+        src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=85"
+        alt="Biblioteca y libros">
+    </div>
+
+    <div class="destacado-contenido">
+
+        <span class="subtitulo">EL VALOR DE APRENDER</span>
+
+        <h2>
+            Leer para comprender,
+            escribir para
+            <i>expresarnos.</i>
+        </h2>
+
+        <p>
+            La lengua y la comunicación nos permiten
+            compartir pensamientos, interpretar nuestro
+            entorno y construir nuevas ideas.
+            Cada lectura y cada palabra representan
+            una oportunidad para desarrollar nuestro
+            pensamiento crítico.
+        </p>
+
+        <a href="{{ url_for('lengua_1parcial_informacion') }}"
+           class="btn-outline">
+            VOLVER A ESTUDIAR →
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="footer-logo">
+        <h2>✦ MUNDO DEL SABER</h2>
+        <span>APRENDE · DESCUBRE · CRECE</span>
+    </div>
+
+    <div class="footer-links">
+
+        <a href="{{ url_for('panel') }}">Inicio</a>
+
+        <a href="{{ url_for('lengua_1parcial_informacion') }}">
+            Información
+        </a>
+
+        <a href="#evaluacion">Evaluación</a>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>LENGUA Y COMUNICACIÓN I · PRIMER SEMESTRE</span>
+        <span>© MUNDO DEL SABER</span>
+    </div>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/lengua_1parcial_preguntas.js') }}"></script>
+
+</body>
+</html>

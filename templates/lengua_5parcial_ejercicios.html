@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicios | Lengua y Comunicación</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/lengua_5parcial_ejercicios.css') }}">
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="{{ url_for('panel') }}" class="logo">
+        <span>✦</span>
+        <div>
+            <strong>MUNDO DEL SABER</strong>
+            <small>APRENDE · DESCUBRE · CRECE</small>
+        </div>
+    </a>
+
+    <nav class="nav">
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="{{ url_for('lengua_5parcial_informacion') }}">Información</a>
+        <a href="{{ url_for('lengua_5parcial_preguntas') }}">Preguntas</a>
+    </nav>
+
+</header>
+
+
+<section class="hero">
+
+    <span class="subtitulo">LENGUA Y COMUNICACIÓN · QUINTO PARCIAL</span>
+
+    <h1>Aprende haciendo y <span>ponlo en práctica.</span></h1>
+
+    <p>
+        Resuelve situaciones, interpreta mensajes y aplica
+        tus conocimientos mediante actividades prácticas.
+    </p>
+
+</section>
+
+
+<main class="contenedor">
+
+    <section class="instrucciones">
+
+        <div class="icono">✦</div>
+
+        <h2>Actividades de aprendizaje</h2>
+
+        <p>
+            Lee cada situación y selecciona la opción que
+            resuelva correctamente el ejercicio.
+        </p>
+
+        <div class="datos">
+
+            <div>
+                <strong>10</strong>
+                <span>Actividades</span>
+            </div>
+
+            <div>
+                <strong>15</strong>
+                <span>Disponibles</span>
+            </div>
+
+            <div>
+                <strong>100%</strong>
+                <span>Calificación máxima</span>
+            </div>
+
+        </div>
+
+        <button id="iniciar" class="btn-gold">
+            Comenzar ejercicios
+        </button>
+
+    </section>
+
+
+    <section class="ejercicios" id="ejercicios" hidden>
+
+        <div class="progreso">
+
+            <div class="progreso-texto">
+                <span id="numeroEjercicio">Actividad 1 de 10</span>
+                <span id="porcentaje">10%</span>
+            </div>
+
+            <div class="barra">
+                <div class="barra-progreso" id="barraProgreso"></div>
+            </div>
+
+        </div>
+
+
+        <div class="tarjeta-ejercicio">
+
+            <span class="etiqueta-tema" id="tema">
+                ACTIVIDAD
+            </span>
+
+            <h2 id="tituloEjercicio"></h2>
+
+            <div class="situacion" id="situacion"></div>
+
+            <p class="instruccion" id="instruccion"></p>
+
+            <div class="opciones" id="opciones"></div>
+
+            <div id="retroalimentacion" class="retroalimentacion"></div>
+
+            <div class="botones">
+
+                <button id="comprobar" class="btn-gold" disabled>
+                    Comprobar respuesta
+                </button>
+
+                <button id="siguiente" class="btn-gold" hidden>
+                    Siguiente actividad
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="resultado" id="resultado" hidden>
+
+        <span class="subtitulo">ACTIVIDADES COMPLETADAS</span>
+
+        <h2>¡Terminaste los ejercicios!</h2>
+
+        <div class="circulo">
+            <strong id="calificacion">0</strong>
+            <span>/100</span>
+        </div>
+
+        <h3 id="mensajeResultado"></h3>
+
+        <p id="detalleResultado"></p>
+
+        <button id="reiniciar" class="btn-gold">
+            Volver a practicar
+        </button>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <div class="footer-logo">
+        <span>✦</span>
+        <h2>MUNDO DEL SABER</h2>
+        <p>APRENDE · DESCUBRE · CRECE</p>
+    </div>
+
+    <div class="footer-bottom">
+        Lengua y Comunicación · Quinto Parcial
+    </div>
+
+</footer>
+
+
+<script src="{{ url_for('static', filename='js/lengua_5parcial_ejercicios.js') }}"></script>
+
+</body>
+</html>

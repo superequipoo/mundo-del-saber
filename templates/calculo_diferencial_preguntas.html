@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Preguntas - Cálculo Diferencial</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/calculo_diferencial_preguntas.css') }}">
+</head>
+
+<body>
+
+<header class="encabezado">
+
+    <div class="marca">
+        <span class="marca-icono">✦</span>
+        <span>Mundo del Saber</span>
+    </div>
+
+    <a href="{{ url_for('calculo_diferencial_informacion') }}"
+       class="btn-regresar">
+        ← Regresar
+    </a>
+
+</header>
+
+<main class="contenedor">
+
+    <section class="portada">
+
+        <div class="portada-contenido">
+
+            <span class="etiqueta">CUARTO SEMESTRE · MATEMÁTICAS</span>
+
+            <h1>Preguntas de Cálculo Diferencial</h1>
+
+            <p>
+                Comprueba tus conocimientos sobre funciones, límites,
+                continuidad y derivadas mediante preguntas de opción múltiple.
+            </p>
+
+            <button class="btn-comenzar" id="btnComenzar">
+                Comenzar preguntas →
+            </button>
+
+        </div>
+
+        <div class="portada-formula">
+            <span>f'(x)</span>
+            <small>Conocimiento en práctica</small>
+        </div>
+
+    </section>
+
+
+    <section class="datos-generales">
+
+        <div class="dato">
+            <strong>10</strong>
+            <span>Preguntas por ronda</span>
+        </div>
+
+        <div class="dato">
+            <strong>4</strong>
+            <span>Opciones por pregunta</span>
+        </div>
+
+        <div class="dato">
+            <strong>∞</strong>
+            <span>Nuevas rondas</span>
+        </div>
+
+    </section>
+
+
+    <section class="instrucciones">
+
+        <h2>¿Cómo funciona?</h2>
+
+        <p>
+            Lee cada pregunta y selecciona la respuesta que consideres correcta.
+            Al finalizar podrás conocer tu puntuación y revisar tus respuestas.
+        </p>
+
+    </section>
+
+
+    <section class="zona-preguntas">
+
+        <div class="titulo-zona">
+
+            <div>
+                <span class="subtitulo">PON A PRUEBA LO APRENDIDO</span>
+                <h2>Cuestionario</h2>
+            </div>
+
+            <span class="contador" id="contador">
+                0 / 10
+            </span>
+
+        </div>
+
+        <div class="progreso">
+            <div class="barra-progreso" id="barraProgreso"></div>
+        </div>
+
+
+        <div id="contenedorPreguntas">
+
+            <div class="estado-inicial" id="estadoInicial">
+
+                <span class="simbolo">∫</span>
+
+                <h3>¿Listo para comenzar?</h3>
+
+                <p>
+                    Presiona el botón de inicio para generar tus preguntas.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="acciones">
+
+            <button id="btnCalificar" class="btn-calificar" disabled>
+                Finalizar cuestionario
+            </button>
+
+            <button id="btnNuevo" class="btn-nuevo">
+                Nueva ronda
+            </button>
+
+        </div>
+
+
+        <div id="resultado" class="resultado oculto">
+
+            <span class="subtitulo">RESULTADO FINAL</span>
+
+            <h2 id="calificacion">0 / 10</h2>
+
+            <p id="mensajeResultado"></p>
+
+            <div id="resumenResultado"></div>
+
+        </div>
+
+    </section>
+    </main>
+
+<footer class="pie">
+
+    <div class="pie-logo">∫ Mundo del Saber</div>
+
+    <p>APRENDE · DESCUBRE · CRECE</p>
+
+    <span>El conocimiento se construye practicando.</span>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/calculo_diferencial_preguntas.js') }}"></script>
+
+</body>
+</html>

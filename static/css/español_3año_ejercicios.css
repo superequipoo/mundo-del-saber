@@ -1,0 +1,402 @@
+:root {
+    --negro: #07131c;
+    --azul: #0b1d29;
+    --azul2: #142d3b;
+    --dorado: #b89555;
+    --oro-claro: #dfc48b;
+    --crema: #eee5d5;
+    --blanco: #fffaf0;
+    --texto: #55534d;
+    --verde: #527c60;
+    --rojo: #a64d4d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--crema);
+    color: var(--texto);
+    font-family: Georgia, serif;
+    line-height: 1.7;
+}
+
+/* ENCABEZADO */
+
+.header {
+    background: var(--negro);
+    color: var(--blanco);
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 3px solid var(--dorado);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    color: var(--oro-claro);
+    font-size: 34px;
+}
+
+.logo h1 {
+    color: var(--oro-claro);
+    font-size: 21px;
+}
+
+.logo p {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.header nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.header nav a {
+    color: var(--crema);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.header nav a:hover {
+    color: var(--oro-claro);
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, var(--azul), var(--azul2));
+    color: var(--blanco);
+    text-align: center;
+    padding: 65px 8%;
+    border-bottom: 5px solid var(--dorado);
+}
+
+.hero .subtitulo {
+    color: var(--oro-claro);
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.hero h2 {
+    color: var(--oro-claro);
+    font-size: clamp(30px, 5vw, 46px);
+    margin: 17px 0;
+}
+
+.hero p {
+    max-width: 720px;
+    margin: auto;
+    line-height: 1.9;
+}
+
+/* CONTENEDOR */
+
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.intro h2 {
+    color: var(--azul);
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+/* PROGRESO */
+
+.progreso {
+    background: var(--blanco);
+    border: 1px solid var(--dorado);
+    padding: 22px;
+    border-radius: 7px;
+    margin-bottom: 25px;
+}
+
+.progreso-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--azul);
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.barra {
+    background: #d8d0c2;
+    height: 11px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.barra-progreso {
+    width: 0%;
+    height: 100%;
+    background: var(--dorado);
+    transition: width .3s;
+}
+
+/* PREGUNTAS */
+
+.ejercicio {
+    background: var(--blanco);
+    padding: 32px;
+    border: 1px solid var(--dorado);
+    border-radius: 9px;
+    box-shadow: 0 8px 22px #07131c12;
+}
+
+.etiqueta-tema {
+    display: inline-block;
+    background: var(--azul);
+    color: var(--oro-claro);
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.ejercicio h3 {
+    color: var(--azul);
+    font-size: 23px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.opciones {
+    display: grid;
+    gap: 13px;
+}
+
+.opcion {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f3eee4;
+    border: 1px solid #d8c9aa;
+    padding: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.opcion:hover {
+    background: #e9dfca;
+    border-color: var(--dorado);
+}
+
+.opcion input {
+    accent-color: var(--dorado);
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+}
+
+.opcion.seleccionada {
+    border: 2px solid var(--dorado);
+    background: #eee3cb;
+}
+
+.opcion.correcta {
+    border: 2px solid var(--verde);
+    background: #e3eee4;
+}
+
+.opcion.incorrecta {
+    border: 2px solid var(--rojo);
+    background: #f4e2df;
+}
+
+/* RETROALIMENTACIÓN */
+
+.retroalimentacion {
+    display: none;
+    margin-top: 22px;
+    padding: 16px;
+    border-radius: 6px;
+    line-height: 1.7;
+}
+
+.retroalimentacion.visible {
+    display: block;
+}
+
+.retroalimentacion.bien {
+    background: #e3eee4;
+    color: #315a3c;
+    border-left: 5px solid var(--verde);
+}
+
+.retroalimentacion.mal {
+    background: #f4e2df;
+    color: #853d3d;
+    border-left: 5px solid var(--rojo);
+}
+
+/* BOTONES */
+
+.botones {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    border: none;
+    padding: 13px 24px;
+    border-radius: 5px;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-principal {
+    background: var(--dorado);
+    color: var(--negro);
+    font-weight: bold;
+}
+
+.btn-secundario {
+    background: var(--azul);
+    color: var(--blanco);
+}
+
+.btn:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* RESULTADO */
+
+.resultado {
+    display: none;
+    background: var(--blanco);
+    border: 2px solid var(--dorado);
+    border-radius: 9px;
+    padding: 35px;
+    text-align: center;
+}
+
+.resultado.visible {
+    display: block;
+}
+
+.resultado h2 {
+    color: var(--azul);
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.puntuacion {
+    font-size: 48px;
+    color: var(--dorado);
+    font-weight: bold;
+    margin: 18px 0;
+}
+
+.resultado p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* CONSEJO */
+
+.consejo {
+    margin-top: 30px;
+    padding: 22px;
+    background: var(--azul);
+    color: var(--crema);
+    border-left: 5px solid var(--dorado);
+    line-height: 1.8;
+}
+
+.consejo h3 {
+    color: var(--oro-claro);
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: var(--negro);
+    color: var(--crema);
+    text-align: center;
+    padding: 28px 15px;
+    border-top: 3px solid var(--dorado);
+    margin-top: 60px;
+    line-height: 1.8;
+}
+
+.footer span {
+    color: var(--oro-claro);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header nav {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 45px 6%;
+    }
+
+    .contenedor {
+        width: 93%;
+        margin: 30px auto;
+    }
+
+    .ejercicio {
+        padding: 22px 17px;
+    }
+
+    .ejercicio h3 {
+        font-size: 19px;
+    }
+
+    .progreso-info {
+        font-size: 13px;
+    }
+
+    .botones {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}

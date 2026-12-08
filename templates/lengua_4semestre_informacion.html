@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Información | Lengua y Comunicación 4.º semestre</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/lengua_4semestre_informacion.css') }}">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        <span>✦ Mundo del Saber</span>
+        <small>APRENDE · DESCUBRE · CRECE</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="{{ url_for('lengua_4parcial') }}">Cuarto semestre</a>
+        <a href="#temas">Temas</a>
+    </nav>
+
+</header>
+
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="categoria">LENGUA Y COMUNICACIÓN · 4.º SEMESTRE</span>
+
+        <h1>Investigar, interpretar y comunicar ideas.</h1>
+
+        <p>
+            Aprende a construir textos, investigar información,
+            reconocer fuentes confiables y expresar tus ideas
+            mediante una comunicación clara y organizada.
+        </p>
+
+        <a href="#temas" class="btn-gold">
+            Explorar contenidos
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1000&q=85"
+        alt="Libros y materiales de estudio">
+    </div>
+
+</section>
+
+
+<section class="introduccion">
+
+    <span class="section-number">01 / INTRODUCCIÓN</span>
+
+    <h2>La comunicación como herramienta para aprender.</h2>
+
+    <p>
+        La Lengua y Comunicación permite desarrollar habilidades
+        necesarias para comprender mensajes, investigar temas,
+        organizar información y expresar opiniones. Estas capacidades
+        ayudan a participar en la escuela y en la sociedad de manera
+        crítica, responsable y respetuosa.
+    </p>
+
+</section>
+
+
+<main class="temas" id="temas">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="section-number">02 / CONTENIDO</span>
+            <h2>Temas del cuarto semestre</h2>
+        </div>
+
+        <p>
+            Conoce los conceptos principales y revisa
+            los ejemplos de cada tema.
+        </p>
+
+    </div>
+
+
+    <!-- TEMA 1 -->
+
+    <article class="tema">
+
+        <div class="tema-imagen">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=85"
+            alt="Persona escribiendo un texto">
+            <span>01</span>
+        </div>
+
+        <div class="tema-contenido">
+
+            <span class="categoria">INVESTIGACIÓN</span>
+
+            <h2>1. La investigación documental</h2>
+
+            <p>
+                La investigación documental es un proceso que consiste
+                en buscar, seleccionar, analizar y organizar información
+                obtenida de diferentes fuentes, como libros, artículos,
+                revistas, documentos y páginas de internet.
+            </p>
+
+            <p>
+                Su propósito es conocer mejor un tema, responder preguntas
+                y construir explicaciones basadas en información
+                comprobable. Para realizarla correctamente es importante
+                definir qué se desea investigar y consultar materiales
+                relacionados con el tema.
+            </p>
+
+            <h3>Etapas de una investigación</h3>
+
+            <ul>
+                <li><strong>Elección del tema:</strong> seleccionar aquello que se desea conocer.</li>
+                <li><strong>Delimitación:</strong> establecer qué aspecto específico se investigará.</li>
+                <li><strong>Búsqueda:</strong> localizar libros, artículos y documentos.</li>
+                <li><strong>Selección:</strong> elegir información útil y confiable.</li>
+                <li><strong>Organización:</strong> ordenar los datos y las ideas.</li>
+                <li><strong>Redacción:</strong> presentar los resultados de manera clara.</li>
+            </ul>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                Si se investiga el uso de las redes sociales en los
+                adolescentes, se pueden consultar estudios, artículos
+                educativos y estadísticas para comprender sus beneficios
+                y posibles riesgos.
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- TEMA 2 -->
+
+    <article class="tema">
+
+        <div class="tema-imagen">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=85"
+            alt="Biblioteca con libros">
+            <span>02</span>
+        </div>
+
+        <div class="tema-contenido">
+
+            <span class="categoria">FUENTES DE INFORMACIÓN</span>
+
+            <h2>2. Fuentes de información y su confiabilidad</h2>
+
+            <p>
+                Las fuentes de información son los materiales o medios
+                de los que obtenemos datos y conocimientos. Pueden
+                encontrarse en formato impreso, digital, audiovisual
+                o mediante testimonios.
+            </p>
+
+            <p>
+                No toda la información disponible es confiable. Por eso,
+                es necesario revisar quién la elaboró, cuándo fue publicada,
+                qué evidencias presenta y si coincide con otras fuentes
+                reconocidas.
+            </p>
+
+            <h3>Tipos de fuentes</h3>
+
+            <ul>
+                <li><strong>Primarias:</strong> ofrecen información original, como entrevistas, fotografías, documentos y resultados de investigaciones.</li>
+                <li><strong>Secundarias:</strong> analizan o interpretan fuentes primarias, como libros de análisis y artículos de revisión.</li>
+                <li><strong>Terciarias:</strong> reúnen y organizan información de otras fuentes, como enciclopedias e índices.</li>
+            </ul>
+
+            <h3>Características de una fuente confiable</h3>
+
+            <ul>
+                <li>Identifica a su autor o institución responsable.</li>
+                <li>Presenta información verificable y evidencias.</li>
+                <li>Indica su fecha de publicación o actualización.</li>
+                <li>Utiliza referencias o bibliografía.</li>
+                <li>Distingue los hechos de las opiniones.</li>
+            </ul>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                Para investigar sobre el cambio climático, es preferible
+                consultar publicaciones científicas e instituciones
+                especializadas en lugar de compartir información
+                sin autor o sin evidencias.
+            </div>
+
+        </div>
+
+    </article>
+    <!-- TEMA 3 -->
+
+    <article class="tema">
+
+        <div class="tema-imagen">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=85"
+            alt="Redacción de un ensayo">
+            <span>03</span>
+        </div>
+
+        <div class="tema-contenido">
+
+            <span class="categoria">PRODUCCIÓN ESCRITA</span>
+
+            <h2>3. El ensayo académico</h2>
+
+            <p>
+                El ensayo académico es un texto en el que se analiza
+                un tema y se presenta una postura personal respaldada
+                por argumentos, explicaciones y fuentes de información.
+                Su finalidad es comunicar una reflexión razonada
+                sobre un asunto.
+            </p>
+
+            <p>
+                Para elaborar un buen ensayo es necesario comprender
+                el tema, organizar las ideas y utilizar información
+                que permita justificar las afirmaciones. También debe
+                mantener un lenguaje claro y una estructura ordenada.
+            </p>
+
+            <h3>Partes del ensayo</h3>
+
+            <ul>
+                <li><strong>Introducción:</strong> presenta el tema y explica el propósito del texto.</li>
+                <li><strong>Desarrollo:</strong> expone las ideas, argumentos, ejemplos y evidencias.</li>
+                <li><strong>Conclusión:</strong> recupera las ideas principales y presenta una reflexión final.</li>
+                <li><strong>Referencias:</strong> identifica las fuentes consultadas.</li>
+            </ul>
+
+            <h3>Características principales</h3>
+
+            <ul>
+                <li>Presenta un tema definido.</li>
+                <li>Desarrolla una postura o interpretación.</li>
+                <li>Utiliza argumentos relacionados con la tesis.</li>
+                <li>Organiza las ideas en párrafos coherentes.</li>
+                <li>Reconoce las fuentes utilizadas.</li>
+            </ul>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                En un ensayo sobre la importancia de la lectura,
+                el autor puede defender que leer fortalece el aprendizaje
+                y respaldar su postura con investigaciones y ejemplos
+                de la vida cotidiana.
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- TEMA 4 -->
+
+    <article class="tema">
+
+        <div class="tema-imagen">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"
+            alt="Computadora y trabajo digital">
+            <span>04</span>
+        </div>
+
+        <div class="tema-contenido">
+
+            <span class="categoria">ANÁLISIS DE INFORMACIÓN</span>
+
+            <h2>4. Análisis crítico y pensamiento argumentativo</h2>
+
+            <p>
+                El análisis crítico consiste en examinar la información
+                antes de aceptarla como verdadera. Implica identificar
+                las ideas principales, reconocer la intención del autor,
+                comparar diferentes puntos de vista y valorar las
+                evidencias que respaldan un mensaje.
+            </p>
+
+            <p>
+                El pensamiento argumentativo permite construir y defender
+                una opinión mediante razones claras. No se trata
+                solamente de expresar lo que pensamos, sino de explicar
+                por qué sostenemos una postura.
+            </p>
+
+            <h3>Elementos de un argumento</h3>
+
+            <ul>
+                <li><strong>Tesis:</strong> postura principal que se desea defender.</li>
+                <li><strong>Razones:</strong> explicaciones que apoyan la postura.</li>
+                <li><strong>Evidencias:</strong> datos, ejemplos o investigaciones que respaldan las razones.</li>
+                <li><strong>Conclusión:</strong> idea final que se obtiene después de analizar los argumentos.</li>
+            </ul>
+
+            <h3>¿Cómo analizar críticamente un mensaje?</h3>
+
+            <ul>
+                <li>Identificar quién elaboró la información.</li>
+                <li>Reconocer qué intención tiene el mensaje.</li>
+                <li>Separar hechos de opiniones.</li>
+                <li>Comparar distintas perspectivas.</li>
+                <li>Revisar si existen pruebas suficientes.</li>
+            </ul>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                Ante la afirmación de que las redes sociales mejoran
+                la educación, se pueden analizar sus beneficios,
+                limitaciones y estudios disponibles antes de aceptar
+                o rechazar esa postura.
+            </div>
+
+        </div>
+
+    </article>
+    <!-- TEMA 5 -->
+
+    <article class="tema">
+
+        <div class="tema-imagen">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"
+            alt="Comunicación mediante tecnología">
+            <span>05</span>
+        </div>
+
+        <div class="tema-contenido">
+
+            <span class="categoria">COMUNICACIÓN DIGITAL</span>
+
+            <h2>5. Comunicación y ciudadanía digital</h2>
+
+            <p>
+                La comunicación digital es el intercambio de mensajes
+                mediante herramientas tecnológicas, como redes sociales,
+                correos electrónicos, plataformas educativas y
+                aplicaciones de mensajería.
+            </p>
+
+            <p>
+                La ciudadanía digital se relaciona con el uso responsable,
+                seguro y respetuoso de la tecnología. Cada persona debe
+                comprender que sus publicaciones y comentarios pueden
+                tener consecuencias para sí misma y para los demás.
+            </p>
+
+            <h3>Principios de una ciudadanía digital responsable</h3>
+
+            <ul>
+                <li><strong>Respeto:</strong> comunicarse sin insultos, discriminación ni agresiones.</li>
+                <li><strong>Privacidad:</strong> proteger los datos personales y respetar los de otras personas.</li>
+                <li><strong>Responsabilidad:</strong> pensar antes de publicar o compartir contenido.</li>
+                <li><strong>Seguridad:</strong> utilizar contraseñas adecuadas y reconocer posibles engaños.</li>
+                <li><strong>Verificación:</strong> comprobar la información antes de difundirla.</li>
+            </ul>
+
+            <h3>La huella digital</h3>
+
+            <p>
+                Es el rastro de información que dejamos al utilizar
+                internet. Incluye publicaciones, comentarios, fotografías,
+                búsquedas y otras actividades realizadas en plataformas
+                digitales.
+            </p>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                Antes de publicar una fotografía de un compañero,
+                es importante pedirle autorización. Esto demuestra
+                respeto por su privacidad y por su información personal.
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- TEMA 6 -->
+
+    <article class="tema">
+
+        <div class="tema-imagen">
+            <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=900&q=85"
+            alt="Persona realizando una exposición">
+            <span>06</span>
+        </div>
+
+        <div class="tema-contenido">
+
+            <span class="categoria">EXPRESIÓN ORAL</span>
+
+            <h2>6. Exposición académica y comunicación oral</h2>
+
+            <p>
+                La exposición académica es una forma de comunicación
+                oral que permite presentar información sobre un tema
+                ante un público. Su objetivo es explicar, informar
+                o compartir los resultados de una investigación.
+            </p>
+
+            <p>
+                Para realizar una exposición efectiva se necesita
+                investigar el contenido, organizar las ideas,
+                preparar los materiales de apoyo y practicar
+                la presentación.
+            </p>
+
+            <h3>Etapas de una exposición</h3>
+
+            <ul>
+                <li><strong>Preparación:</strong> investigar y seleccionar información relevante.</li>
+                <li><strong>Organización:</strong> ordenar el contenido en introducción, desarrollo y conclusión.</li>
+                <li><strong>Presentación:</strong> explicar las ideas con claridad y mantener la atención del público.</li>
+                <li><strong>Preguntas:</strong> escuchar y responder las dudas de la audiencia.</li>
+            </ul>
+
+            <h3>Recursos para comunicar mejor</h3>
+
+            <ul>
+                <li>Utilizar un volumen de voz adecuado.</li>
+                <li>Hablar con claridad y mantener un ritmo apropiado.</li>
+                <li>Utilizar gestos y contacto visual de manera natural.</li>
+                <li>Apoyarse en imágenes, esquemas o diapositivas.</li>
+                <li>Evitar leer toda la presentación.</li>
+            </ul>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                Un estudiante que expone sobre el cuidado del agua
+                puede comenzar explicando el problema, presentar
+                datos y propuestas, y finalizar con una reflexión
+                sobre la importancia de utilizarla responsablemente.
+            </div>
+
+        </div>
+
+    </article>
+
+</main>
+
+
+<!-- RESUMEN -->
+
+<section class="resumen">
+
+    <span class="section-number">03 / REPASO GENERAL</span>
+
+    <h2>Lo más importante del semestre</h2>
+
+    <p>
+        Estos son los conocimientos principales que debes recordar
+        después de estudiar los seis temas.
+    </p>
+
+    <div class="resumen-grid">
+
+        <div class="resumen-item">
+            <span>01</span>
+            <h3>Investigar</h3>
+            <p>Buscar, seleccionar y organizar información.</p>
+        </div>
+
+        <div class="resumen-item">
+            <span>02</span>
+            <h3>Verificar</h3>
+            <p>Reconocer fuentes confiables y comprobar datos.</p>
+        </div>
+
+        <div class="resumen-item">
+            <span>03</span>
+            <h3>Redactar</h3>
+            <p>Construir textos claros y bien estructurados.</p>
+        </div>
+
+        <div class="resumen-item">
+            <span>04</span>
+            <h3>Argumentar</h3>
+            <p>Defender ideas mediante razones y evidencias.</p>
+        </div>
+
+        <div class="resumen-item">
+            <span>05</span>
+            <h3>Comunicar</h3>
+            <p>Utilizar la tecnología de manera responsable.</p>
+        </div>
+
+        <div class="resumen-item">
+            <span>06</span>
+            <h3>Exponer</h3>
+            <p>Presentar información de forma organizada y clara.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EJERCICIOS -->
+
+<section class="seccion-ejercicios">
+
+    <span class="section-number">04 / PON A PRUEBA LO APRENDIDO</span>
+
+    <h2>Ahora es momento de practicar.</h2>
+
+    <p>
+        Resuelve actividades para comprobar tus conocimientos
+        sobre los temas del cuarto semestre.
+    </p>
+
+    <a href="{{ url_for('lengua_4semestre_ejercicios') }}"
+       class="btn-gold">
+        Ir a los ejercicios →
+    </a>
+
+</section>
+
+
+<footer class="footer">
+
+    <div class="footer-logo">✦ Mundo del Saber</div>
+
+    <p>
+        Aprende, desarrolla tus ideas y construye nuevos conocimientos.
+    </p>
+
+    <div class="footer-bottom">
+        Lengua y Comunicación · Cuarto semestre
+    </div>
+
+</footer>
+
+</body>
+</html>

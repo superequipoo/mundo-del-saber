@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pensamiento algebraico | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/pensamiento_algebraico_informacion.css') }}">
+</head>
+
+<body>
+
+<header class="encabezado">
+    <div class="logo">
+        <span class="simbolo">✦</span>
+        <div>
+            <h1>Mundo del Saber</h1>
+            <p>APRENDE · DESCUBRE · CRECE</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#contenido">Contenido</a>
+        <a href="#ejemplos">Ejemplos</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="portada">
+        <div class="portada-contenido">
+            <span class="etiqueta">MATEMÁTICAS · 3.er SEMESTRE</span>
+
+            <h2>Pensamiento<br>Algebraico</h2>
+
+            <p>
+                Descubre cómo representar situaciones mediante números,
+                letras y operaciones para comprender y resolver problemas
+                matemáticos.
+            </p>
+
+            <a href="#contenido" class="boton-dorado">
+                Comenzar a aprender →
+            </a>
+        </div>
+
+        <div class="portada-decoracion">
+            <span>x + y</span>
+            <span> a² + b² </span>
+            <span>3x - 5</span>
+        </div>
+    </section>
+
+    <section class="introduccion" id="contenido">
+
+        <span class="subtitulo">CONOCE EL TEMA</span>
+
+        <h2>¿Qué es el pensamiento algebraico?</h2>
+
+        <p>
+            El pensamiento algebraico es una forma de razonar que permite
+            identificar relaciones entre cantidades, reconocer patrones
+            y representar situaciones utilizando números, letras y símbolos
+            matemáticos.
+        </p>
+
+        <p>
+            A diferencia de la aritmética, que trabaja principalmente con
+            cantidades conocidas, el álgebra también utiliza letras para
+            representar valores desconocidos o variables.
+        </p>
+
+        <p>
+            Esta forma de pensamiento ayuda a comprender situaciones,
+            encontrar soluciones y expresar reglas matemáticas de manera
+            general.
+        </p>
+
+    </section>
+
+    <section class="tarjetas">
+
+        <article class="tarjeta">
+            <span class="numero">01</span>
+            <h3>Razonamiento</h3>
+            <p>
+                Permite analizar información, relacionar cantidades
+                y encontrar soluciones mediante la lógica.
+            </p>
+        </article>
+
+        <article class="tarjeta">
+            <span class="numero">02</span>
+            <h3>Representación</h3>
+            <p>
+                Utiliza letras, números y símbolos para expresar
+                situaciones matemáticas.
+            </p>
+        </article>
+
+        <article class="tarjeta">
+            <span class="numero">03</span>
+            <h3>Resolución</h3>
+            <p>
+                Ayuda a encontrar valores desconocidos y resolver
+                problemas de diferentes niveles.
+            </p>
+        </article>
+
+    </section>
+
+    <section class="seccion-info">
+
+        <span class="subtitulo">BASES DEL ÁLGEBRA</span>
+
+        <h2>Elementos fundamentales</h2>
+
+        <div class="bloque-info">
+            <h3>1. Variables</h3>
+
+            <p>
+                Son letras que representan cantidades cuyo valor puede
+                cambiar o que todavía no conocemos.
+            </p>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                <span>x = 8</span>
+                <p>
+                    La letra x representa un número que en este caso
+                    tiene el valor de 8.
+                </p>
+            </div>
+        </div>
+
+        <div class="bloque-info">
+            <h3>2. Constantes</h3>
+
+            <p>
+                Son valores numéricos que permanecen fijos dentro
+                de una expresión algebraica.
+            </p>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                <span>x + 5</span>
+                <p>
+                    El número 5 es una constante porque su valor
+                    no cambia.
+                </p>
+            </div>
+        </div>
+
+        <div class="bloque-info">
+            <h3>3. Coeficientes</h3>
+
+            <p>
+                Son los números que acompañan y multiplican a una
+                variable en una expresión algebraica.
+            </p>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                <span>7x</span>
+                <p>
+                    El número 7 es el coeficiente y la letra x
+                    es la variable.
+                </p>
+            </div>
+        </div>
+
+        <div class="bloque-info">
+            <h3>4. Exponentes</h3>
+
+            <p>
+                Indican cuántas veces una cantidad se multiplica
+                por sí misma.
+            </p>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                <span>x² = x × x</span>
+                <p>
+                    El número 2 indica que la variable x se multiplica
+                    por sí misma dos veces.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="seccion-info">
+
+        <span class="subtitulo">LENGUAJE MATEMÁTICO</span>
+
+        <h2>Lenguaje algebraico</h2>
+
+        <p>
+            El lenguaje algebraico permite transformar expresiones
+            escritas con palabras en expresiones matemáticas mediante
+            números, letras y signos de operación.
+        </p>
+
+        <div class="tabla-contenedor">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Expresión verbal</th>
+                        <th>Expresión algebraica</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Un número cualquiera</td>
+                        <td>x</td>
+                    </tr>
+
+                    <tr>
+                        <td>El doble de un número</td>
+                        <td>2x</td>
+                    </tr>
+
+                    <tr>
+                        <td>El triple de un número</td>
+                        <td>3x</td>
+                    </tr>
+
+                    <tr>
+                        <td>Un número aumentado en 5</td>
+                        <td>x + 5</td>
+                    </tr>
+
+                    <tr>
+                        <td>Un número disminuido en 4</td>
+                        <td>x - 4</td>
+                    </tr>
+
+                    <tr>
+                        <td>La mitad de un número</td>
+                        <td>x / 2</td>
+                    </tr>
+
+                    <tr>
+                        <td>El cuadrado de un número</td>
+                        <td>x²</td>
+                    </tr>
+
+                    <tr>
+                        <td>La suma de dos números</td>
+                        <td>x + y</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+</main>
+<section class="seccion-info">
+
+    <span class="subtitulo">EXPRESIONES MATEMÁTICAS</span>
+
+    <h2>Expresiones algebraicas</h2>
+
+    <p>
+        Una expresión algebraica es una combinación de números,
+        variables y operaciones matemáticas que representa una
+        cantidad o relación.
+    </p>
+
+    <div class="bloque-info">
+        <h3>Tipos de expresiones algebraicas</h3>
+
+        <div class="ejemplo">
+            <strong>Monomio</strong>
+            <span>5x</span>
+            <p>
+                Está formado por un solo término.
+            </p>
+        </div>
+
+        <div class="ejemplo">
+            <strong>Binomio</strong>
+            <span>x + 3</span>
+            <p>
+                Está formado por dos términos.
+            </p>
+        </div>
+
+        <div class="ejemplo">
+            <strong>Trinomio</strong>
+            <span>x² + 3x + 2</span>
+            <p>
+                Está formado por tres términos.
+            </p>
+        </div>
+
+        <div class="ejemplo">
+            <strong>Polinomio</strong>
+            <span>2x³ + 4x² - 3x + 6</span>
+            <p>
+                Es una expresión formada por varios términos
+                algebraicos.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<section class="seccion-info">
+
+    <span class="subtitulo">IDENTIFICACIÓN DE REGULARIDADES</span>
+
+    <h2>Patrones y sucesiones</h2>
+
+    <p>
+        Un patrón es una regla que permite identificar cómo cambian
+        los elementos de una secuencia. Las sucesiones son conjuntos
+        ordenados de números que siguen una regla determinada.
+    </p>
+
+    <div class="ejemplo">
+        <strong>Ejemplo 1: sucesión creciente</strong>
+        <span>2, 4, 6, 8, 10...</span>
+        <p>
+            Cada número aumenta de dos en dos.
+        </p>
+    </div>
+
+    <div class="ejemplo">
+        <strong>Ejemplo 2: sucesión decreciente</strong>
+        <span>20, 17, 14, 11, 8...</span>
+        <p>
+            Cada número disminuye tres unidades.
+        </p>
+    </div>
+
+    <div class="ejemplo">
+        <strong>Ejemplo 3: sucesión cuadrática</strong>
+        <span>1, 4, 9, 16, 25...</span>
+        <p>
+            Los números corresponden a los cuadrados de los números
+            naturales: 1², 2², 3², 4² y 5².
+        </p>
+    </div>
+
+</section>
+
+<section class="seccion-info" id="ejemplos">
+
+    <span class="subtitulo">APRENDIZAJE PASO A PASO</span>
+
+    <h2>Ejemplos resueltos</h2>
+
+    <div class="bloque-info">
+        <h3>Ejemplo 1. Evaluación de expresiones</h3>
+
+        <p>
+            Si tenemos la expresión 3x + 4 y sabemos que x = 2,
+            sustituimos la letra por su valor.
+        </p>
+
+        <div class="procedimiento">
+            <p>3x + 4</p>
+            <p>3(2) + 4</p>
+            <p>6 + 4</p>
+            <strong>= 10</strong>
+        </div>
+    </div>
+
+    <div class="bloque-info">
+        <h3>Ejemplo 2. Traducción algebraica</h3>
+
+        <p>
+            Representa el doble de un número más siete.
+        </p>
+
+        <div class="procedimiento">
+            <p>Sea x el número desconocido.</p>
+            <p>El doble del número: 2x</p>
+            <p>Más siete: + 7</p>
+            <strong>Resultado: 2x + 7</strong>
+        </div>
+    </div>
+
+    <div class="bloque-info">
+        <h3>Ejemplo 3. Identificación de patrones</h3>
+
+        <p>
+            Encuentra el siguiente número de la sucesión:
+            5, 10, 15, 20...
+        </p>
+
+        <div class="procedimiento">
+            <p>La diferencia entre cada número es 5.</p>
+            <p>20 + 5 = 25</p>
+            <strong>Respuesta: 25</strong>
+        </div>
+    </div>
+
+    <div class="bloque-info">
+        <h3>Ejemplo 4. Ecuación sencilla</h3>
+
+        <p>
+            Encuentra el valor de x en la ecuación x + 6 = 14.
+        </p>
+
+        <div class="procedimiento">
+            <p>x + 6 = 14</p>
+            <p>x = 14 - 6</p>
+            <strong>x = 8</strong>
+        </div>
+    </div>
+
+</section>
+
+<section class="seccion-info">
+
+    <span class="subtitulo">EL ÁLGEBRA EN TU ENTORNO</span>
+
+    <h2>Aplicaciones en la vida cotidiana</h2>
+
+    <div class="tarjetas">
+
+        <article class="tarjeta">
+            <span class="numero">01</span>
+            <h3>Compras</h3>
+            <p>
+                Calcular el precio total de varios productos
+                utilizando una variable para representar
+                su cantidad.
+            </p>
+        </article>
+
+        <article class="tarjeta">
+            <span class="numero">02</span>
+            <h3>Ahorro</h3>
+            <p>
+                Representar cuánto dinero se acumula al ahorrar
+                una cantidad determinada cada semana.
+            </p>
+        </article>
+
+        <article class="tarjeta">
+            <span class="numero">03</span>
+            <h3>Distancia</h3>
+            <p>
+                Calcular la distancia recorrida según el tiempo
+                y la velocidad de un movimiento.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="conclusion">
+
+    <span class="subtitulo">PARA RECORDAR</span>
+
+    <h2>Conclusión</h2>
+
+    <p>
+        El pensamiento algebraico es una herramienta fundamental
+        para desarrollar el razonamiento matemático. Nos permite
+        representar cantidades desconocidas, identificar patrones,
+        comprender relaciones y resolver problemas mediante
+        expresiones y ecuaciones.
+    </p>
+
+    <p>
+        Aprender álgebra no consiste únicamente en realizar operaciones,
+        sino también en comprender cómo se relacionan los números
+        y cómo podemos utilizar las matemáticas en situaciones reales.
+    </p>
+
+</section>
+
+<div class="volver">
+    <a href="{{ url_for('panel') }}" class="boton-dorado">
+        ← Volver al panel principal
+    </a>
+</div>
+
+</main>
+
+<footer>
+    <h3>✦ Mundo del Saber ✦</h3>
+    <p>APRENDE · DESCUBRE · CRECE</p>
+    <small>Matemáticas · Tercer semestre</small>
+</footer>
+
+</body>
+</html>

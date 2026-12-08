@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Álgebra - Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/algebra_informacion.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="encabezado">
+
+    <a href="/matematicas" class="logo">
+        ✦ MUNDO DEL SABER
+        <span>APRENDE · DESCUBRE · CRECE</span>
+    </a>
+
+    <nav>
+        <a href="/matematicas">Inicio</a>
+        <a href="#temas">Temas</a>
+        <a href="/algebra_ejercicios">Ejercicios</a>
+    </nav>
+
+</header>
+
+<main>
+
+    <!-- PORTADA -->
+
+    <section class="portada">
+
+        <div class="portada-contenido">
+
+            <span class="etiqueta">
+                MATEMÁTICAS · SEGUNDO SEMESTRE
+            </span>
+
+            <h1>
+                El lenguaje<br>
+                del <i>álgebra.</i>
+            </h1>
+
+            <p>
+                El álgebra permite representar cantidades,
+                descubrir valores desconocidos y resolver
+                problemas mediante letras, números y operaciones.
+                Es una herramienta fundamental para desarrollar
+                el razonamiento matemático.
+            </p>
+
+            <a href="#temas" class="boton-dorado">
+                EXPLORAR LOS TEMAS →
+            </a>
+
+            <div class="portada-datos">
+                <span>01 · VARIABLES</span>
+                <span>02 · EXPRESIONES</span>
+                <span>03 · ECUACIONES</span>
+            </div>
+
+        </div>
+
+        <div class="portada-decoracion">
+
+            <span class="simbolo-grande">∑</span>
+            <span class="simbolo-secundario">x² + y²</span>
+            <span class="simbolo-terciario">√144</span>
+            <span>MATEMÁTICAS · ÁLGEBRA</span>
+
+        </div>
+
+    </section>
+
+    <!-- ESTADÍSTICAS -->
+
+    <section class="estadisticas">
+
+        <div class="estadistica">
+            <span class="estadistica-icono">✦</span>
+            <strong>08</strong>
+            <p>Temas de aprendizaje</p>
+        </div>
+
+        <div class="estadistica">
+            <span class="estadistica-icono">∑</span>
+            <strong>02</strong>
+            <p>Segundo semestre</p>
+        </div>
+
+        <div class="estadistica">
+            <span class="estadistica-icono">∞</span>
+            <strong>100%</strong>
+            <p>Aprendizaje continuo</p>
+        </div>
+
+    </section>
+
+    <!-- INTRODUCCIÓN -->
+
+    <section class="introduccion">
+
+        <span class="etiqueta">CONOCE LA MATERIA</span>
+
+        <h2>¿Qué es el álgebra?</h2>
+
+        <p>
+            El álgebra es una rama de las matemáticas que utiliza
+            letras, números y símbolos para representar cantidades
+            conocidas y desconocidas.
+
+            Las letras reciben el nombre de variables y permiten
+            expresar relaciones matemáticas. Mediante el álgebra
+            podemos simplificar operaciones, resolver ecuaciones
+            y encontrar soluciones a diferentes situaciones.
+        </p>
+
+    </section>
+
+    <!-- TEMAS -->
+
+    <section class="contenido-algebra" id="temas">
+
+        <div class="titulo-seccion">
+
+            <span class="etiqueta">CONTENIDO ACADÉMICO</span>
+
+            <h2>Explora los temas</h2>
+
+            <p>
+                Conoce los conceptos fundamentales del álgebra
+                y aprende mediante explicaciones y ejemplos.
+            </p>
+
+        </div>
+
+        <!-- TEMA 1 -->
+
+        <article class="tema-card" id="lenguaje">
+
+            <span class="tema-numero">TEMA 01</span>
+
+            <h2>Lenguaje algebraico</h2>
+
+            <p>
+                El lenguaje algebraico consiste en representar
+                situaciones y expresiones comunes mediante
+                números, letras y símbolos matemáticos.
+            </p>
+
+            <h3>Ejemplos de representación</h3>
+
+            <div class="tabla-algebra">
+
+                <div class="fila-algebra encabezado-tabla">
+                    <span>Expresión verbal</span>
+                    <span>Lenguaje algebraico</span>
+                </div>
+
+                <div class="fila-algebra">
+                    <span>Un número</span>
+                    <strong>x</strong>
+                </div>
+
+                <div class="fila-algebra">
+                    <span>Un número más cinco</span>
+                    <strong>x + 5</strong>
+                </div>
+
+                <div class="fila-algebra">
+                    <span>El doble de un número</span>
+                    <strong>2x</strong>
+                </div>
+
+                <div class="fila-algebra">
+                    <span>El triple de un número</span>
+                    <strong>3x</strong>
+                </div>
+
+                <div class="fila-algebra">
+                    <span>La mitad de un número</span>
+                    <strong>x / 2</strong>
+                </div>
+
+                <div class="fila-algebra">
+                    <span>Un número al cuadrado</span>
+                    <strong>x²</strong>
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- TEMA 2 -->
+
+        <article class="tema-card" id="elementos">
+
+            <span class="tema-numero">TEMA 02</span>
+
+            <h2>Elementos algebraicos</h2>
+
+            <p>
+                Las expresiones algebraicas están formadas por
+                diferentes elementos. Cada uno cumple una función
+                importante para representar cantidades.
+            </p>
+
+            <div class="formula-destacada">
+                5x² + 3x - 8
+            </div>
+
+            <div class="conceptos-grid">
+
+                <div class="concepto">
+                    <strong>5</strong>
+                    <h3>Coeficiente</h3>
+                    <p>
+                        Número que multiplica a una variable.
+                    </p>
+                </div>
+
+                <div class="concepto">
+                    <strong>x</strong>
+                    <h3>Variable</h3>
+                    <p>
+                        Letra que representa una cantidad.
+                    </p>
+                </div>
+
+                <div class="concepto">
+                    <strong>2</strong>
+                    <h3>Exponente</h3>
+                    <p>
+                        Indica cuántas veces se multiplica la base.
+                    </p>
+                </div>
+
+                <div class="concepto">
+                    <strong>-8</strong>
+                    <h3>Constante</h3>
+                    <p>
+                        Valor numérico que no contiene variables.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="nota-algebra">
+                <strong>IMPORTANTE:</strong>
+                Los términos algebraicos pueden contener
+                coeficientes, variables y exponentes.
+            </div>
+
+        </article>
+
+        <!-- TEMA 3 -->
+
+        <article class="tema-card" id="expresiones">
+
+            <span class="tema-numero">TEMA 03</span>
+
+            <h2>Expresiones algebraicas</h2>
+
+            <p>
+                Son combinaciones de números, variables y signos
+                de operación. Se clasifican según la cantidad
+                de términos que contienen.
+            </p>
+
+            <div class="clasificacion-grid">
+
+                <div class="clasificacion-card">
+                    <span>01</span>
+                    <h3>Monomio</h3>
+                    <div class="formula">7x</div>
+                    <p>Contiene un solo término.</p>
+                </div>
+
+                <div class="clasificacion-card">
+                    <span>02</span>
+                    <h3>Binomio</h3>
+                    <div class="formula">x + 4</div>
+                    <p>Contiene dos términos.</p>
+                </div>
+
+                <div class="clasificacion-card">
+                    <span>03</span>
+                    <h3>Trinomio</h3>
+                    <div class="formula">x² + 3x + 2</div>
+                    <p>Contiene tres términos.</p>
+                </div>
+
+                <div class="clasificacion-card">
+                    <span>04</span>
+                    <h3>Polinomio</h3>
+                    <div class="formula">x³ + 2x² - 4x + 6</div>
+                    <p>Contiene varios términos.</p>
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- TEMA 4 -->
+
+        <article class="tema-card" id="operaciones">
+
+            <span class="tema-numero">TEMA 04</span>
+
+            <h2>Operaciones algebraicas</h2>
+
+            <p>
+                Son procedimientos que permiten combinar
+                expresiones algebraicas y simplificar sus resultados.
+            </p>
+
+            <div class="operacion-card">
+
+                <h3>Suma algebraica</h3>
+
+                <p>
+                    Se suman los coeficientes de los términos
+                    semejantes, conservando sus variables.
+                </p>
+
+                <div class="formula">3x + 5x = 8x</div>
+
+            </div>
+
+            <div class="operacion-card">
+
+                <h3>Resta algebraica</h3>
+
+                <p>
+                    Se restan los coeficientes de los términos
+                    semejantes.
+                </p>
+
+                <div class="formula">9x - 4x = 5x</div>
+
+            </div>
+
+            <div class="operacion-card">
+
+                <h3>Multiplicación algebraica</h3>
+
+                <p>
+                    Se multiplican los coeficientes y se aplican
+                    las reglas correspondientes a las variables.
+                </p>
+
+                <div class="formula">3x × 2x = 6x²</div>
+
+            </div>
+
+            <div class="operacion-card">
+
+                <h3>División algebraica</h3>
+
+                <p>
+                    Se dividen los coeficientes y se restan
+                    los exponentes cuando las bases son iguales.
+                </p>
+
+                <div class="formula">12x³ ÷ 3x = 4x²</div>
+
+            </div>
+
+        </article>
+
+        <!-- TEMA 5 -->
+
+        <article class="tema-card" id="exponentes">
+
+            <span class="tema-numero">TEMA 05</span>
+
+            <h2>Leyes de los exponentes</h2>
+
+            <p>
+                Son reglas matemáticas que permiten simplificar
+                operaciones con potencias.
+            </p>
+
+            <div class="tabla-algebra">
+
+                <div class="fila-algebra encabezado-tabla">
+                    <span>Propiedad</span>
+                    <span>Regla</span>
+                </div>
+
+                <div class="fila-algebra">
+                    <span>Producto de potencias</span>
+                    <strong>aᵐ × aⁿ = aᵐ⁺ⁿ</strong>
+                </div>
+
+                <div class="fila-algebra">
+                    <span>División de potencias</span>
+                    <strong>aᵐ ÷ aⁿ = aᵐ⁻ⁿ</strong>
+                </div>
+
+                <div class="fila-algebra">
+                    <span>Potencia de una potencia</span>
+                    <strong>(aᵐ)ⁿ = aᵐⁿ</strong>
+                </div>
+
+                <div class="fila-algebra">
+                    <span>Exponente cero</span>
+                    <strong>a⁰ = 1</strong>
+                </div>
+
+                <div class="fila-algebra">
+                    <span>Exponente negativo</span>
+                    <strong>a⁻ⁿ = 1/aⁿ</strong>
+                </div>
+
+            </div>
+
+            <div class="ejemplo-algebra">
+                <span>EJEMPLO RESUELTO</span>
+                <h3>x³ × x²</h3>
+                <p>
+                    Como las bases son iguales, sumamos los exponentes.
+                </p>
+                <strong>x⁵</strong>
+            </div>
+
+        </article>
+
+        <!-- TEMA 6 -->
+
+        <article class="tema-card" id="productos">
+
+            <span class="tema-numero">TEMA 06</span>
+
+            <h2>Productos notables</h2>
+
+            <p>
+                Son multiplicaciones algebraicas que siguen
+                fórmulas específicas y permiten obtener resultados
+                de manera más rápida.
+            </p>
+
+            <div class="operacion-card">
+                <h3>Cuadrado de una suma</h3>
+                <div class="formula">
+                    (a + b)² = a² + 2ab + b²
+                </div>
+                <p>(x + 3)² = x² + 6x + 9</p>
+            </div>
+
+            <div class="operacion-card">
+                <h3>Cuadrado de una diferencia</h3>
+                <div class="formula">
+                    (a - b)² = a² - 2ab + b²
+                </div>
+                <p>(x - 2)² = x² - 4x + 4</p>
+            </div>
+
+            <div class="operacion-card">
+                <h3>Suma por diferencia</h3>
+                <div class="formula">
+                    (a + b)(a - b) = a² - b²
+                </div>
+                <p>(x + 5)(x - 5) = x² - 25</p>
+            </div>
+
+        </article>
+
+        <!-- TEMA 7 -->
+
+        <article class="tema-card" id="factorizacion">
+
+            <span class="tema-numero">TEMA 07</span>
+
+            <h2>Factorización</h2>
+
+            <p>
+                La factorización consiste en transformar una
+                expresión algebraica en una multiplicación
+                de factores más sencillos.
+            </p>
+
+            <div class="operacion-card">
+                <h3>Factor común</h3>
+                <div class="formula">
+                    6x + 12 = 6(x + 2)
+                </div>
+                <p>
+                    Se identifica el factor que se repite
+                    en los términos.
+                </p>
+            </div>
+
+            <div class="operacion-card">
+                <h3>Diferencia de cuadrados</h3>
+                <div class="formula">
+                    a² - b² = (a + b)(a - b)
+                </div>
+                <p>
+                    Se descompone como el producto de una suma
+                    por una diferencia.
+                </p>
+            </div>
+
+        </article>
+
+        <!-- TEMA 8 -->
+
+        <article class="tema-card" id="ecuaciones">
+
+            <span class="tema-numero">TEMA 08</span>
+
+            <h2>Ecuaciones de primer grado</h2>
+
+            <p>
+                Una ecuación es una igualdad matemática que
+                contiene una o más incógnitas. Resolverla
+                significa encontrar el valor que hace verdadera
+                la igualdad.
+            </p>
+
+            <div class="formula-destacada">
+                ax + b = 0
+            </div>
+
+            <h3>Ejemplo paso a paso</h3>
+
+            <div class="pasos-algebra">
+
+                <div class="paso-algebra">
+                    <span>01</span>
+                    <p>2x + 6 = 14</p>
+                </div>
+
+                <div class="paso-algebra">
+                    <span>02</span>
+                    <p>2x = 14 - 6</p>
+                </div>
+
+                <div class="paso-algebra">
+                    <span>03</span>
+                    <p>2x = 8</p>
+                </div>
+
+                <div class="paso-algebra">
+                    <span>04</span>
+                    <p>x = 8 ÷ 2</p>
+                </div>
+
+                <div class="paso-algebra resultado">
+                    <span>✓</span>
+                    <p>x = 4</p>
+                </div>
+
+            </div>
+
+            <div class="nota-algebra">
+                <strong>COMPROBACIÓN:</strong>
+                Sustituimos x por 4: 2(4) + 6 = 14.
+                La igualdad es correcta.
+            </div>
+
+        </article>
+
+    </section>
+
+    <!-- CIERRE -->
+
+    <section class="cierre-algebra">
+
+        <span>✦</span>
+
+        <h2>Aprender también es descubrir.</h2>
+
+        <p>
+            Cada expresión tiene una solución.
+            Continúa practicando y desarrolla tu razonamiento
+            matemático paso a paso.
+        </p>
+
+        <a href="/algebra_ejercicios" class="boton-dorado">
+            PRACTICAR ÁLGEBRA →
+        </a>
+
+    </section>
+
+</main>
+
+<!-- PIE -->
+
+<footer class="pie">
+
+    <h2>✦ MUNDO DEL SABER</h2>
+
+    <span>APRENDE · DESCUBRE · CRECE</span>
+
+    <p>ÁLGEBRA · SEGUNDO SEMESTRE</p>
+
+    <a href="/matematicas">REGRESAR A MATEMÁTICAS</a>
+
+</footer>
+
+</body>
+</html>

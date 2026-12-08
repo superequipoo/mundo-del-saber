@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Álgebra - Ejercicios | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/algebra_ejercicios.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="encabezado">
+
+    <a href="/matematicas" class="logo">
+        ✦ MUNDO DEL SABER
+        <span>APRENDE · DESCUBRE · CRECE</span>
+    </a>
+
+    <nav>
+        <a href="/matematicas">Inicio</a>
+        <a href="/algebra_informacion">Información</a>
+        <a href="#practica">Ejercicios</a>
+    </nav>
+
+</header>
+
+<main>
+
+<!-- PORTADA -->
+
+<section class="portada">
+
+    <div class="portada-contenido">
+
+        <span class="etiqueta">
+            MATEMÁTICAS · SEGUNDO SEMESTRE
+        </span>
+
+        <h1>
+            Descubre el valor<br>
+            de las <i>incógnitas.</i>
+        </h1>
+
+        <p>
+            Pon a prueba tus conocimientos de álgebra.
+            Resuelve expresiones, identifica variables,
+            simplifica operaciones y encuentra soluciones
+            mediante ejercicios prácticos.
+        </p>
+
+        <a href="#practica" class="boton-dorado">
+            COMENZAR A PRACTICAR →
+        </a>
+
+        <div class="portada-datos">
+            <span>01 · EXPRESIONES</span>
+            <span>02 · OPERACIONES</span>
+            <span>03 · ECUACIONES</span>
+        </div>
+
+    </div>
+
+    <div class="portada-decoracion">
+
+        <span class="simbolo-grande">x²</span>
+        <span class="simbolo-secundario">a + b</span>
+        <span class="simbolo-terciario">√x</span>
+        <span>RAZONAMIENTO ALGEBRAICO</span>
+
+    </div>
+
+</section>
+
+<!-- ESTADÍSTICAS -->
+
+<section class="estadisticas">
+
+    <div class="estadistica">
+        <span class="estadistica-icono">✦</span>
+        <strong id="totalEjercicios">10</strong>
+        <p>Preguntas por sesión</p>
+    </div>
+
+    <div class="estadistica">
+        <span class="estadistica-icono">✓</span>
+        <strong id="aciertosTotales">0</strong>
+        <p>Respuestas correctas</p>
+    </div>
+
+    <div class="estadistica">
+        <span class="estadistica-icono">∞</span>
+        <strong id="sesionesTotales">0</strong>
+        <p>Sesiones completadas</p>
+    </div>
+
+</section>
+
+<!-- INTRODUCCIÓN -->
+
+<section class="introduccion">
+
+    <span class="etiqueta">APRENDE PRACTICANDO</span>
+
+    <h2>El conocimiento se construye paso a paso.</h2>
+
+    <p>
+        El álgebra necesita práctica, observación y razonamiento.
+        Selecciona un tema, resuelve cada pregunta y revisa
+        las explicaciones para comprender cómo se obtiene
+        cada resultado.
+    </p>
+
+</section>
+
+<!-- ZONA DE PRÁCTICA -->
+
+<section class="zona-practica" id="practica">
+
+    <div class="titulo-seccion">
+
+        <span class="etiqueta">ZONA DE APRENDIZAJE</span>
+
+        <h2>Selecciona tu desafío</h2>
+
+        <p>
+            Elige el contenido que deseas practicar.
+            Cada sesión contiene 10 preguntas.
+        </p>
+
+    </div>
+
+    <!-- CATEGORÍAS -->
+
+    <div class="categorias-grid">
+
+        <button class="categoria activa"
+        data-tema="todos">
+
+            <span>∑</span>
+
+            <h3>Todos los temas</h3>
+
+            <p>
+                Una combinación de ejercicios
+                de diferentes contenidos.
+            </p>
+
+        </button>
+
+        <button class="categoria"
+        data-tema="lenguaje">
+
+            <span>x</span>
+
+            <h3>Lenguaje algebraico</h3>
+
+            <p>
+                Traducción de expresiones
+                y representación de cantidades.
+            </p>
+
+        </button>
+
+        <button class="categoria"
+        data-tema="expresiones">
+
+            <span>±</span>
+
+            <h3>Expresiones algebraicas</h3>
+
+            <p>
+                Identificación de términos,
+                variables y constantes.
+            </p>
+
+        </button>
+
+        <button class="categoria"
+        data-tema="operaciones">
+
+            <span>×</span>
+
+            <h3>Operaciones algebraicas</h3>
+
+            <p>
+                Sumas, restas, multiplicaciones
+                y divisiones.
+            </p>
+
+        </button>
+
+        <button class="categoria"
+        data-tema="exponentes">
+
+            <span>x²</span>
+
+            <h3>Leyes de exponentes</h3>
+
+            <p>
+                Propiedades de las potencias
+                y simplificación.
+            </p>
+
+        </button>
+
+        <button class="categoria"
+        data-tema="productos">
+
+            <span>( )</span>
+
+            <h3>Productos notables</h3>
+
+            <p>
+                Fórmulas algebraicas
+                y multiplicaciones especiales.
+            </p>
+
+        </button>
+
+        <button class="categoria"
+        data-tema="factorizacion">
+
+            <span>◇</span>
+
+            <h3>Factorización</h3>
+
+            <p>
+                Descomposición de expresiones
+                en factores.
+            </p>
+
+        </button>
+
+        <button class="categoria"
+        data-tema="ecuaciones">
+
+            <span>=</span>
+
+            <h3>Ecuaciones</h3>
+
+            <p>
+                Resolución de incógnitas
+                de primer grado.
+            </p>
+
+        </button>
+
+    </div>
+
+    <!-- PANEL DE EJERCICIOS -->
+
+    <div class="panel-ejercicios">
+
+        <div class="panel-encabezado">
+
+            <div>
+                <span class="etiqueta">TU SESIÓN DE PRÁCTICA</span>
+
+                <h2 id="tituloTema">
+                    Todos los temas
+                </h2>
+
+                <p id="descripcionTema">
+                    Resuelve ejercicios variados de álgebra.
+                </p>
+            </div>
+
+            <div class="nivel">
+                NIVEL
+                <strong id="nivelActual">BÁSICO</strong>
+            </div>
+
+        </div>
+
+        <!-- PROGRESO -->
+
+        <div class="progreso-contenedor">
+
+            <div class="progreso-texto">
+                <span>PROGRESO DE LA SESIÓN</span>
+                <span id="contadorPreguntas">0 / 10</span>
+            </div>
+
+            <div class="barra-fondo">
+                <div class="barra-progreso"
+                id="barraProgreso"></div>
+            </div>
+
+        </div>
+
+        <!-- EJERCICIO -->
+
+        <div class="ejercicio-card" id="ejercicioCard">
+
+            <div class="ejercicio-superior">
+
+                <span id="numeroPregunta">
+                    PREGUNTA 01
+                </span>
+
+                <span class="dificultad"
+                id="dificultadPregunta">
+                    BÁSICO
+                </span>
+
+            </div>
+
+            <h3 id="preguntaTexto">
+                Presiona comenzar para generar tus ejercicios.
+            </h3>
+
+            <div class="operacion" id="operacion">
+                x + 5 = 12
+            </div>
+
+            <div class="respuesta-contenedor">
+
+                <p class="instruccion">
+                    Selecciona la respuesta correcta:
+                </p>
+
+                <div class="opciones" id="opciones">
+
+                    <button class="opcion">
+                        Opción A
+                    </button>
+
+                    <button class="opcion">
+                        Opción B
+                    </button>
+
+                    <button class="opcion">
+                        Opción C
+                    </button>
+
+                    <button class="opcion">
+                        Opción D
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- MENSAJE -->
+
+            <div class="mensaje" id="mensaje"
+            aria-live="polite"></div>
+
+            <!-- EXPLICACIÓN -->
+
+            <div class="explicacion"
+            id="explicacion">
+
+                <strong>EXPLICACIÓN</strong>
+
+                <p id="explicacionTexto"></p>
+
+            </div>
+
+            <!-- BOTONES -->
+
+            <div class="botones-ejercicio">
+
+                <button class="boton-comprobar"
+                id="comprobarBtn" disabled>
+                    COMPROBAR RESPUESTA
+                </button>
+
+                <button class="boton-siguiente"
+                id="siguienteBtn" disabled>
+                    SIGUIENTE PREGUNTA →
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CONTROLES -->
+
+        <div class="controles">
+
+            <button class="boton-principal"
+            id="comenzarBtn">
+                COMENZAR SESIÓN
+            </button>
+
+            <button class="boton-secundario"
+            id="nuevosBtn">
+                GENERAR NUEVOS EJERCICIOS
+            </button>
+
+        </div>
+
+        <p class="nota-ejercicios">
+            ✦ Los ejercicios se generan de forma aleatoria.
+            Practica con nuevas combinaciones en cada sesión.
+        </p>
+
+    </div>
+
+</section>
+<!-- RESULTADOS -->
+
+<section class="resultados" id="resultados">
+
+    <span class="etiqueta">RESUMEN DE APRENDIZAJE</span>
+
+    <h2>Tu progreso en álgebra</h2>
+
+    <p>
+        Aquí podrás consultar los resultados
+        de tu última sesión.
+    </p>
+
+    <div class="resultados-grid">
+
+        <div class="resultado-card">
+            <span>✓</span>
+            <strong id="resultadoAciertos">0</strong>
+            <p>Respuestas correctas</p>
+        </div>
+
+        <div class="resultado-card">
+            <span>✕</span>
+            <strong id="resultadoErrores">0</strong>
+            <p>Respuestas incorrectas</p>
+        </div>
+
+        <div class="resultado-card">
+            <span>★</span>
+            <strong id="resultadoPorcentaje">0%</strong>
+            <p>Porcentaje de aciertos</p>
+        </div>
+
+    </div>
+
+    <div class="mensaje-final">
+
+        <h3 id="mensajeFinalTitulo">
+            ¡Tu aprendizaje comienza aquí!
+        </h3>
+
+        <p id="mensajeFinalTexto">
+            Completa una sesión para conocer tus resultados.
+            Cada ejercicio es una oportunidad para aprender.
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+
+<footer class="pie">
+
+    <h2>✦ MUNDO DEL SABER</h2>
+
+    <span>APRENDE · DESCUBRE · CRECE</span>
+
+    <p>ÁLGEBRA · SEGUNDO SEMESTRE</p>
+
+    <p>El conocimiento se construye con práctica.</p>
+
+    <a href="/algebra_informacion">
+        REGRESAR A LA INFORMACIÓN
+    </a>
+
+</footer>
+
+<script src="{{ url_for('static',
+filename='js/algebra_ejercicios.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios | Lengua y Comunicación</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/lengua_4semestre_ejercicios.css') }}">
+</head>
+<body>
+
+<header class="header">
+    <a href="{{ url_for('lengua_4parcial') }}" class="logo">
+        <span>✦</span>
+        <div>
+            <strong>MUNDO DEL SABER</strong>
+            <small>APRENDE · DESCUBRE · CRECE</small>
+        </div>
+    </a>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="{{ url_for('lengua_4parcial') }}">Contenido</a>
+        <a href="{{ url_for('lengua_4semestre_informacion') }}">Información</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <span class="etiqueta">LENGUA Y COMUNICACIÓN · 4.º SEMESTRE</span>
+    <h1>Aprende poniendo en práctica tus conocimientos.</h1>
+    <p>
+        Resuelve actividades, analiza situaciones y aplica lo aprendido
+        sobre investigación, escritura y comunicación.
+    </p>
+</section>
+
+<main class="contenedor">
+
+    <section class="introduccion">
+        <span class="subtitulo">ACTIVIDADES DE APRENDIZAJE</span>
+        <h2>Es momento de practicar</h2>
+        <p>
+            Lee con atención cada situación y selecciona la respuesta
+            que consideres correcta. Cada intento presenta 10 ejercicios
+            diferentes seleccionados al azar.
+        </p>
+    </section>
+
+    <section class="panel-ejercicios">
+
+        <div class="barra-superior">
+            <div>
+                <span class="dato">PROGRESO</span>
+                <strong id="contador">Ejercicio 1 de 10</strong>
+            </div>
+
+            <div class="puntuacion">
+                <span class="dato">ACIERTOS</span>
+                <strong id="aciertos">0</strong>
+            </div>
+        </div>
+
+        <div class="progreso">
+            <div id="barraProgreso" class="barra-progreso"></div>
+        </div>
+
+        <div id="zonaEjercicio">
+
+            <span id="tema" class="tema">INVESTIGACIÓN DOCUMENTAL</span>
+
+            <div class="instruccion">
+                <span>✦ ACTIVIDAD</span>
+                <p id="instruccion">
+                    Lee el ejercicio y selecciona la respuesta correcta.
+                </p>
+            </div>
+
+            <h2 id="pregunta">Cargando ejercicio...</h2>
+
+            <div id="opciones" class="opciones"></div>
+
+            <div id="retroalimentacion" class="retroalimentacion"></div>
+
+            <div class="acciones">
+                <button id="btnSiguiente" class="btn-dorado" disabled>
+                    Siguiente ejercicio
+                </button>
+            </div>
+
+        </div>
+
+        <div id="resultadoFinal" class="resultado" hidden>
+
+            <span class="subtitulo">RESULTADO FINAL</span>
+            <h2>¡Terminaste tus ejercicios!</h2>
+
+            <div class="circulo">
+                <strong id="calificacion">0%</strong>
+                <span>Calificación</span>
+            </div>
+
+            <p id="mensajeFinal"></p>
+            <p id="detalleFinal"></p>
+
+            <button id="btnReiniciar" class="btn-dorado">
+                Practicar nuevamente
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="consejo">
+        <span>✦</span>
+        <div>
+            <h3>Consejo de aprendizaje</h3>
+            <p>
+                No te apresures al responder. Analiza cada situación,
+                identifica la información importante y piensa por qué
+                una opción es la más adecuada.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-logo">✦ MUNDO DEL SABER</div>
+    <p>APRENDE · DESCUBRE · CRECE</p>
+    <small>Lengua y Comunicación · Cuarto semestre</small>
+</footer>
+
+<script src="{{ url_for('static', filename='js/lengua_4semestre_ejercicios.js') }}"></script>
+</body>
+</html>

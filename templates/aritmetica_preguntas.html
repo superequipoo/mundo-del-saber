@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Preguntas de Aritmética | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/aritmetica_preguntas.css') }}">
+</head>
+
+<body>
+
+<header class="encabezado">
+    <div class="logo">
+        <span>✦</span>
+        <h1>Mundo del Saber</h1>
+    </div>
+
+    <a href="{{ url_for('aritmetica_informacion') }}"
+       class="volver">
+        ← Volver a estudiar
+    </a>
+</header>
+
+<main class="contenedor">
+
+    <!-- PRESENTACIÓN -->
+    <section class="presentacion">
+        <span class="etiqueta">PENSAMIENTO MATEMÁTICO I</span>
+
+        <h2>Evaluación de Aritmética</h2>
+
+        <p>
+            Pon a prueba tus conocimientos matemáticos.
+            Analiza cada pregunta, selecciona la respuesta
+            correcta y descubre cuánto has aprendido.
+        </p>
+
+        <div class="datos">
+            <div class="dato">
+                <strong>20</strong>
+                <span>Preguntas</span>
+            </div>
+
+            <div class="dato">
+                <strong>4</strong>
+                <span>Opciones</span>
+            </div>
+
+            <div class="dato">
+                <strong>100%</strong>
+                <span>Calificación máxima</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- INSTRUCCIONES -->
+    <section class="instrucciones" id="instrucciones">
+
+        <div class="icono-instrucciones">✎</div>
+
+        <h3>Antes de comenzar</h3>
+
+        <p>
+            Lee las siguientes indicaciones para realizar
+            correctamente tu evaluación.
+        </p>
+
+        <ul>
+            <li>La evaluación contiene 20 preguntas.</li>
+            <li>Cada pregunta tiene cuatro opciones.</li>
+            <li>Solo puedes elegir una respuesta.</li>
+            <li>Puedes regresar a preguntas anteriores.</li>
+            <li>Al finalizar conocerás tu calificación.</li>
+            <li>Las preguntas cambiarán en cada intento.</li>
+        </ul>
+
+        <button id="comenzarBtn" class="boton-principal">
+            Comenzar evaluación →
+        </button>
+
+    </section>
+
+    <!-- EVALUACIÓN -->
+    <section class="evaluacion oculto" id="evaluacion">
+
+        <div class="encabezado-evaluacion">
+            <div>
+                <span class="subtitulo">TU PROGRESO</span>
+                <h3 id="numeroPregunta">Pregunta 1 de 20</h3>
+            </div>
+
+            <span id="contador" class="contador">
+                0 respondidas
+            </span>
+        </div>
+
+        <div class="barra-progreso">
+            <div id="progreso"></div>
+        </div>
+
+        <div class="categoria">
+            <span id="temaPregunta">OPERACIONES BÁSICAS</span>
+        </div>
+
+        <div class="pregunta-contenido">
+
+            <span class="numero-decorativo" id="numeroDecorativo">
+                01
+            </span>
+
+            <h2 id="textoPregunta">
+                Aquí aparecerá la pregunta.
+            </h2>
+
+            <p class="indicacion">
+                Selecciona la opción que consideres correcta.
+            </p>
+
+            <div class="opciones" id="opciones">
+                <!-- JavaScript colocará las opciones aquí -->
+            </div>
+
+        </div>
+
+        <div class="navegacion">
+
+            <button id="anteriorBtn"
+                    class="boton-secundario"
+                    disabled>
+                ← Anterior
+            </button>
+
+            <button id="siguienteBtn"
+                    class="boton-principal">
+                Siguiente →
+            </button>
+
+        </div>
+
+    </section>
+</main>
+<!-- RESULTADOS -->
+<section class="resultados oculto" id="resultados">
+
+    <div class="resultado-icono">✦</div>
+
+    <span class="etiqueta">EVALUACIÓN FINALIZADA</span>
+
+    <h2>¡Buen trabajo!</h2>
+
+    <p id="mensajeResultado">
+        Has completado tu evaluación.
+    </p>
+
+    <div class="calificacion">
+        <span>Tu calificación</span>
+
+        <strong id="calificacionFinal">0</strong>
+
+        <small>de 100 puntos</small>
+    </div>
+
+    <div class="estadisticas">
+
+        <div class="estadistica correcta">
+            <strong id="respuestasCorrectas">0</strong>
+            <span>Correctas</span>
+        </div>
+
+        <div class="estadistica incorrecta">
+            <strong id="respuestasIncorrectas">0</strong>
+            <span>Incorrectas</span>
+        </div>
+
+        <div class="estadistica sin-responder">
+            <strong id="sinResponder">0</strong>
+            <span>Sin responder</span>
+        </div>
+
+    </div>
+
+    <div class="revision">
+
+        <h3>Revisión de tus respuestas</h3>
+
+        <p>
+            Consulta las respuestas correctas y
+            aprende de tus errores.
+        </p>
+
+        <div id="listaRevision">
+            <!-- Las respuestas se generan con JavaScript -->
+        </div>
+
+    </div>
+
+    <div class="acciones-finales">
+
+        <button id="repetirBtn" class="boton-principal">
+            ↻ Realizar otra evaluación
+        </button>
+
+        <a href="{{ url_for('aritmetica_informacion') }}"
+           class="boton-secundario enlace-boton">
+            Volver al contenido
+        </a>
+
+    </div>
+
+</section>
+
+<footer class="pie">
+    <span>✦</span>
+    <p>MUNDO DEL SABER</p>
+    <small>APRENDE · DESCUBRE · CRECE</small>
+</footer>
+
+</main>
+
+<script src="{{ url_for('static',
+filename='js/aritmetica_preguntas.js') }}"></script>
+
+</body>
+</html>

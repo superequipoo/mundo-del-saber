@@ -1,0 +1,511 @@
+:root {
+    --negro: #07131c;
+    --azul: #0b1d29;
+    --azul2: #142d3b;
+    --dorado: #b89555;
+    --oro-claro: #dfc48b;
+    --crema: #eee5d5;
+    --blanco: #fffaf0;
+    --texto: #55534d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--crema);
+    color: var(--azul);
+    font-family: Georgia, serif;
+}
+
+
+/* HEADER */
+
+.header {
+    background: var(--negro);
+    color: var(--blanco);
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo span {
+    color: var(--oro-claro);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo small {
+    display: block;
+    color: var(--crema);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.header nav a {
+    color: var(--crema);
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.header nav a:hover {
+    color: var(--oro-claro);
+}
+
+
+/* HERO */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 520px;
+    background: var(--azul);
+    color: var(--blanco);
+}
+
+.hero-content {
+    padding: 70px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.categoria {
+    color: var(--dorado);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 4vw, 52px);
+    line-height: 1.2;
+    margin: 22px 0;
+    font-weight: normal;
+}
+
+.hero p {
+    color: var(--crema);
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 500px;
+}
+
+.btn-gold {
+    display: inline-block;
+    background: var(--dorado);
+    color: var(--negro);
+    text-decoration: none;
+    padding: 15px 28px;
+    margin-top: 30px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.btn-gold:hover {
+    background: var(--oro-claro);
+}
+
+.hero-image {
+    min-height: 520px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: .85;
+}
+
+
+/* INTRODUCCIÓN */
+
+.introduccion {
+    max-width: 900px;
+    margin: auto;
+    padding: 95px 30px;
+    text-align: center;
+}
+
+.section-number {
+    color: #94733e;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.introduccion h2 {
+    font-size: 35px;
+    font-weight: normal;
+    margin: 25px 0;
+    line-height: 1.3;
+}
+
+.introduccion p {
+    color: var(--texto);
+    font-size: 15px;
+    line-height: 2;
+}
+
+
+/* TEMAS */
+
+.temas {
+    padding: 80px 8%;
+    background: var(--blanco);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    font-weight: normal;
+    margin-top: 15px;
+}
+
+.section-heading p {
+    max-width: 300px;
+    color: var(--texto);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+
+/* TARJETAS DE CADA TEMA */
+
+.tema {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    background: var(--crema);
+    margin-bottom: 35px;
+    border: 1px solid #d8cbb5;
+    overflow: hidden;
+}
+
+.tema:nth-of-type(even) {
+    grid-template-columns: 1.15fr 0.85fr;
+}
+
+.tema:nth-of-type(even) .tema-imagen {
+    order: 2;
+}
+
+.tema-imagen {
+    min-height: 420px;
+    position: relative;
+    overflow: hidden;
+}
+
+.tema-imagen img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.tema:hover .tema-imagen img {
+    transform: scale(1.04);
+}
+
+.tema-imagen span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: var(--dorado);
+    color: var(--negro);
+    padding: 13px 20px;
+    font-size: 17px;
+}
+
+.tema-contenido {
+    padding: 40px;
+}
+
+.tema-contenido h2 {
+    font-size: 27px;
+    font-weight: normal;
+    line-height: 1.3;
+    margin: 15px 0 20px;
+}
+
+.tema-contenido h3 {
+    color: #94733e;
+    font-size: 17px;
+    margin: 25px 0 12px;
+}
+
+.tema-contenido p {
+    color: var(--texto);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.tema-contenido ul {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.tema-contenido li {
+    color: var(--texto);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 9px;
+}
+
+.tema-contenido li strong {
+    color: var(--azul);
+}
+
+.ejemplo {
+    background: var(--azul);
+    color: var(--crema);
+    padding: 20px;
+    margin-top: 25px;
+    border-left: 4px solid var(--dorado);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.ejemplo strong {
+    color: var(--oro-claro);
+}
+
+
+/* RESUMEN */
+
+.resumen {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.resumen h2 {
+    font-size: 35px;
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+.resumen > p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--texto);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.resumen-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.resumen-item {
+    background: var(--blanco);
+    padding: 30px 22px;
+    border-bottom: 3px solid var(--dorado);
+    text-align: left;
+    transition: .3s;
+}
+
+.resumen-item:hover {
+    transform: translateY(-5px);
+}
+
+.resumen-item span {
+    color: var(--dorado);
+    font-size: 25px;
+}
+
+.resumen-item h3 {
+    font-size: 21px;
+    font-weight: normal;
+    margin: 15px 0 10px;
+}
+
+.resumen-item p {
+    color: var(--texto);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* SECCIÓN DE EJERCICIOS */
+
+.seccion-ejercicios {
+    background: var(--azul2);
+    color: var(--blanco);
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.seccion-ejercicios h2 {
+    font-size: 35px;
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+.seccion-ejercicios p {
+    color: var(--crema);
+    max-width: 600px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.seccion-ejercicios .btn-gold {
+    margin-top: 30px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: var(--negro);
+    color: var(--crema);
+    padding: 45px 8% 25px;
+    text-align: center;
+}
+
+.footer-logo {
+    color: var(--oro-claro);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-bottom {
+    border-top: 1px solid #ffffff20;
+    padding-top: 20px;
+    margin-top: 25px;
+    color: #b8ad9b;
+    font-size: 11px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .tema,
+    .tema:nth-of-type(even) {
+        grid-template-columns: 1fr;
+    }
+
+    .tema:nth-of-type(even) .tema-imagen {
+        order: 0;
+    }
+
+    .tema-imagen {
+        min-height: 300px;
+    }
+
+    .resumen-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .header nav a {
+        margin: 0 8px;
+        font-size: 12px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+        padding: 60px 8%;
+    }
+
+    .hero-image {
+        min-height: 280px;
+    }
+
+    .introduccion {
+        padding: 70px 25px;
+    }
+
+    .introduccion h2 {
+        font-size: 28px;
+    }
+
+    .temas {
+        padding: 60px 6%;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .tema-imagen {
+        min-height: 240px;
+    }
+
+    .tema-contenido {
+        padding: 27px 22px;
+    }
+
+    .tema-contenido h2 {
+        font-size: 23px;
+    }
+
+    .resumen {
+        padding: 65px 7%;
+    }
+
+    .resumen h2 {
+        font-size: 29px;
+    }
+
+    .resumen-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .seccion-ejercicios {
+        padding: 65px 8%;
+    }
+
+    .seccion-ejercicios h2 {
+        font-size: 28px;
+    }
+
+}

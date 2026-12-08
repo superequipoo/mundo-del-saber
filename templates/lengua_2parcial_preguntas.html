@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Preguntas | Lengua y Comunicación II</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/lengua_2parcial_preguntas.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header">
+
+    <div class="logo">
+        <span>✦</span>
+        MUNDO DEL SABER
+        <small>CONOCIMIENTO · CIENCIA · APRENDIZAJE</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="{{ url_for('lengua_2parcial') }}">Volver</a>
+        <a href="#evaluacion">Evaluación</a>
+    </nav>
+
+    <div class="header-icon">✧</div>
+
+</header>
+
+
+<!-- PORTADA -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitulo">SEGUNDO PARCIAL · EVALUACIÓN</span>
+
+        <h1>
+            Demuestra<br>
+            lo que has<br>
+            <i>aprendido.</i>
+        </h1>
+
+        <p>
+            Pon a prueba tus conocimientos sobre los tipos de textos,
+            sus características, la organización de ideas y
+            las propiedades de la comunicación.
+        </p>
+
+        <a href="#evaluacion" class="btn-gold">
+            COMENZAR EVALUACIÓN →
+        </a>
+
+        <div class="hero-details">
+            <span>✧ 10 PREGUNTAS</span>
+            <span>✧ OPCIÓN MÚLTIPLE</span>
+            <span>✧ CONOCIMIENTO</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img
+        src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1100&q=85"
+        alt="Material de estudio y evaluación">
+    </div>
+
+</section>
+
+
+<!-- INTRODUCCIÓN -->
+
+<section class="intro">
+
+    <div>
+        <span class="subtitulo">ES MOMENTO DE PRACTICAR</span>
+        <h2>El conocimiento se demuestra<br>con comprensión.</h2>
+    </div>
+
+    <p>
+        Lee cuidadosamente cada pregunta y selecciona
+        la respuesta que consideres correcta. Al terminar,
+        podrás consultar tu resultado y revisar tus respuestas.
+    </p>
+
+</section>
+
+
+<!-- EVALUACIÓN -->
+
+<main class="evaluacion" id="evaluacion">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="subtitulo">ACTIVIDAD ACADÉMICA</span>
+            <h2>Evaluación de conocimientos</h2>
+        </div>
+
+        <span class="section-number">02 — PARCIAL</span>
+
+    </div>
+
+
+    <!-- PANEL DE PROGRESO -->
+
+    <section class="panel-progreso">
+
+        <div class="progreso-texto">
+            <span id="contador">Pregunta 1 de 10</span>
+            <span id="porcentaje">0%</span>
+        </div>
+
+        <div class="barra">
+            <div class="barra-progreso" id="barraProgreso"></div>
+        </div>
+
+        <div class="progreso-detalles">
+            <span>✦ LENGUA Y COMUNICACIÓN II</span>
+            <span>SEGUNDO PARCIAL</span>
+        </div>
+
+    </section>
+
+
+    <!-- CONTENEDOR DE PREGUNTAS -->
+
+    <section class="ejercicio" id="contenedorEjercicio">
+
+        <span class="etiqueta-tema" id="tema">
+            FUNDAMENTOS TEXTUALES
+        </span>
+
+        <h3 id="pregunta">
+            Cargando pregunta...
+        </h3>
+
+        <div class="opciones" id="opciones">
+
+            <!-- Las opciones se generan con JavaScript -->
+
+        </div>
+
+        <div class="retroalimentacion" id="retroalimentacion"></div>
+
+        <div class="botones">
+
+            <button id="btnSiguiente" class="btn-siguiente" disabled>
+                SIGUIENTE PREGUNTA →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESULTADO FINAL -->
+
+    <section class="resultado" id="resultado" hidden>
+
+        <span class="subtitulo">EVALUACIÓN COMPLETADA</span>
+
+        <h2>Tu resultado</h2>
+
+        <div class="resultado-circulo">
+            <span id="calificacion">0/10</span>
+        </div>
+
+        <h3 id="mensajeResultado">¡Buen trabajo!</h3>
+
+        <p id="descripcionResultado">
+            Aquí aparecerá tu resultado.
+        </p>
+
+        <div class="estadisticas">
+
+            <div>
+                <strong id="correctas">0</strong>
+                <span>Correctas</span>
+            </div>
+
+            <div>
+                <strong id="incorrectas">0</strong>
+                <span>Incorrectas</span>
+            </div>
+
+            <div>
+                <strong id="porcentajeFinal">0%</strong>
+                <span>Porcentaje</span>
+            </div>
+
+        </div>
+
+        <button id="btnReiniciar" class="btn-reiniciar">
+            REALIZAR NUEVA EVALUACIÓN ↻
+        </button>
+
+    </section>
+
+</main>
+
+
+<!-- RECOMENDACIÓN -->
+
+<section class="consejo">
+
+    <span class="subtitulo">RECUERDA</span>
+
+    <h2>Aprender también es intentarlo.</h2>
+
+    <p>
+        Cada pregunta es una oportunidad para identificar
+        lo que ya sabes y descubrir qué temas puedes seguir
+        practicando. Lo importante es comprender, no solamente
+        memorizar respuestas.
+    </p>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <div class="footer-logo">
+        <h2>✦ MUNDO DEL SABER</h2>
+        <span>APRENDE · DESCUBRE · CRECE</span>
+    </div>
+
+    <div class="footer-links">
+
+        <a href="{{ url_for('panel') }}">Inicio</a>
+
+        <a href="{{ url_for('lengua_2parcial') }}">
+            Segundo parcial
+        </a>
+
+        <a href="{{ url_for('lengua_2parcial_informacion') }}">
+            Información
+        </a>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>LENGUA Y COMUNICACIÓN II · SEGUNDO PARCIAL</span>
+        <span>© MUNDO DEL SABER</span>
+    </div>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/lengua_2parcial_preguntas.js') }}"></script>
+
+</body>
+</html>

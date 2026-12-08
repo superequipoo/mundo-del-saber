@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cálculo Diferencial | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/matematicas_5parcial.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header-cd">
+
+    <div class="logo-cd">
+        ✦ MUNDO DEL SABER
+        <small>CIENCIA · MATEMÁTICAS · CONOCIMIENTO</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#temas">Contenido</a>
+        <a href="#aprendizaje">Aprendizaje</a>
+    </nav>
+
+</header>
+
+
+<!-- PORTADA PRINCIPAL -->
+
+<section class="hero-cd">
+
+    <div class="hero-texto-cd">
+
+        <span class="etiqueta-cd">
+            PREPARATORIA · QUINTO SEMESTRE
+        </span>
+
+        <h1>
+            El lenguaje<br>
+            del cambio<br>
+            <i>y movimiento.</i>
+        </h1>
+
+        <p>
+            Explora el cálculo diferencial y descubre cómo
+            las matemáticas permiten estudiar los cambios,
+            las variaciones y el comportamiento de las
+            funciones en diferentes situaciones.
+        </p>
+
+        <a href="#temas" class="boton-dorado-cd">
+            EXPLORAR CONTENIDO →
+        </a>
+
+        <div class="detalles-cd">
+            <span>✧ LÍMITES</span>
+            <span>✧ FUNCIONES</span>
+            <span>✧ DERIVADAS</span>
+        </div>
+
+    </div>
+
+    <div class="hero-imagen-cd">
+
+        <img
+        src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1200&q=85"
+        alt="Representación matemática y cálculo">
+
+    </div>
+
+</section>
+
+
+<!-- INTRODUCCIÓN -->
+
+<section class="introduccion-cd">
+
+    <div>
+
+        <span class="etiqueta-cd">
+            UNA NUEVA FORMA DE ENTENDER LAS MATEMÁTICAS
+        </span>
+
+        <h2>
+            Comprender cómo<br>
+            cambian las cosas.
+        </h2>
+
+    </div>
+
+    <p>
+        El cálculo diferencial es una rama de las matemáticas
+        que estudia cómo cambian las cantidades. A través
+        de conceptos como los límites, las funciones y las
+        derivadas, es posible analizar variaciones,
+        velocidades, pendientes y comportamientos.
+        Su aplicación está presente en la física,
+        la ingeniería, la economía y muchas otras ciencias.
+    </p>
+
+</section>
+
+
+<!-- TARJETAS DE CONTENIDO -->
+
+<section class="coleccion-cd" id="temas">
+
+    <div class="encabezado-seccion-cd">
+
+        <div>
+
+            <span class="etiqueta-cd">
+                EXPLORA Y DESCUBRE
+            </span>
+
+            <h2>Contenido académico</h2>
+
+        </div>
+
+        <span class="numero-seccion-cd">01 — 03</span>
+
+    </div>
+
+
+    <div class="tarjetas-cd">
+
+
+        <!-- INFORMACIÓN -->
+
+        <article class="tarjeta-cd">
+
+            <div class="imagen-tarjeta-cd">
+
+                <img
+                src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=85"
+                alt="Estudio de matemáticas">
+
+                <span>01</span>
+
+            </div>
+
+            <div class="contenido-tarjeta-cd">
+
+                <small>CONOCIMIENTO</small>
+
+                <h3>Información de cálculo diferencial</h3>
+
+                <p>
+                    Conoce los conceptos fundamentales:
+                    funciones, límites, continuidad,
+                    incrementos y derivadas.
+                </p>
+
+                <a href="{{ url_for('calculo_diferencial_informacion') }}">
+                    EXPLORAR INFORMACIÓN →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- EJERCICIOS -->
+
+        <article class="tarjeta-cd">
+
+            <div class="imagen-tarjeta-cd">
+
+                <img
+                src="https://images.unsplash.com/photo-1596495578065-6e0763fa1178?auto=format&fit=crop&w=800&q=85"
+                alt="Ejercicios matemáticos">
+
+                <span>02</span>
+
+            </div>
+
+            <div class="contenido-tarjeta-cd">
+
+                <small>PRÁCTICA</small>
+
+                <h3>Ejercicios de cálculo</h3>
+
+                <p>
+                    Resuelve actividades de límites,
+                    funciones y reglas de derivación
+                    paso a paso.
+                </p>
+
+                <a href="{{ url_for('calculo_diferencial_ejercicios') }}">
+                    COMENZAR A PRACTICAR →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PREGUNTAS -->
+
+        <article class="tarjeta-cd">
+
+            <div class="imagen-tarjeta-cd">
+
+                <img
+                src="https://images.unsplash.com/photo-1453738773917-9c3eff1db985?auto=format&fit=crop&w=800&q=85"
+                alt="Libros de estudio">
+
+                <span>03</span>
+
+            </div>
+
+            <div class="contenido-tarjeta-cd">
+
+                <small>EVALUACIÓN</small>
+
+                <h3>Preguntas de cálculo diferencial</h3>
+
+                <p>
+                    Pon a prueba tus conocimientos
+                    mediante preguntas sobre los temas
+                    estudiados.
+                </p>
+
+                <a href="{{ url_for('calculo_diferencial_preguntas') }}">
+                    REALIZAR EVALUACIÓN →
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- SECCIÓN DESTACADA -->
+
+<section class="destacado-cd" id="aprendizaje">
+
+    <div class="destacado-imagen-cd">
+
+        <img
+        src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1000&q=85"
+        alt="Conceptos matemáticos">
+
+    </div>
+
+    <div class="destacado-texto-cd">
+
+        <span class="etiqueta-cd">
+            EL ESTUDIO DEL CAMBIO
+        </span>
+
+        <h2>
+            Las matemáticas<br>
+            explican el<br>
+            <i>movimiento.</i>
+        </h2>
+
+        <p>
+            Mediante las derivadas podemos conocer
+            la rapidez con la que cambia una función
+            y estudiar sus características.
+            Esto permite resolver problemas
+            relacionados con situaciones reales.
+        </p>
+
+        <a href="{{ url_for('calculo_diferencial_informacion') }}">
+            DESCUBRIR MÁS →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- RECORRIDO DE APRENDIZAJE -->
+
+<section class="recorrido-cd">
+
+    <span class="etiqueta-cd">
+        TU RECORRIDO ACADÉMICO
+    </span>
+
+    <h2>Aprende paso a paso</h2>
+
+    <div class="pasos-cd">
+
+        <article>
+
+            <span>01</span>
+
+            <h3>Comprende</h3>
+
+            <p>
+                Aprende qué son las funciones,
+                los límites y la continuidad.
+            </p>
+
+        </article>
+
+        <article>
+
+            <span>02</span>
+
+            <h3>Practica</h3>
+
+            <p>
+                Resuelve ejercicios y aplica
+                las reglas de derivación.
+            </p>
+
+        </article>
+
+        <article>
+
+            <span>03</span>
+
+            <h3>Evalúa</h3>
+
+            <p>
+                Comprueba lo aprendido y
+                fortalece tus conocimientos.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer class="footer-cd">
+
+    <div class="footer-logo-cd">
+
+        <h2>✦ MUNDO DEL SABER</h2>
+
+        <span>APRENDE · DESCUBRE · CRECE</span>
+
+    </div>
+
+    <div class="footer-enlaces-cd">
+
+        <a href="{{ url_for('panel') }}">Inicio</a>
+
+        <a href="{{ url_for('calculo_diferencial_informacion') }}">
+            Información
+        </a>
+
+        <a href="{{ url_for('calculo_diferencial_ejercicios') }}">
+            Ejercicios
+        </a>
+
+        <a href="{{ url_for('calculo_diferencial_preguntas') }}">
+            Evaluación
+        </a>
+
+    </div>
+
+    <div class="footer-final-cd">
+
+        <span>PREPARATORIA · QUINTO SEMESTRE</span>
+
+        <span>© MUNDO DEL SABER</span>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

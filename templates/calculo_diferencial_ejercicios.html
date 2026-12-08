@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicios de Cálculo Diferencial</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/calculo_diferencial_ejercicios.css') }}">
+</head>
+
+<body>
+
+<header class="encabezado">
+
+    <div class="marca">
+        <div class="marca-icono">∫</div>
+
+        <div>
+            <h1>Mundo del Saber</h1>
+            <p>APRENDE · DESCUBRE · CRECE</p>
+        </div>
+    </div>
+
+    <a href="{{ url_for('panel') }}" class="btn-regresar">
+        ← Regresar
+    </a>
+
+</header>
+
+<main class="contenedor">
+
+    <section class="portada">
+
+        <div class="portada-contenido">
+
+            <span class="etiqueta">
+                MATEMÁTICAS · CUARTO SEMESTRE
+            </span>
+
+            <h2>Practiquemos Cálculo Diferencial</h2>
+
+            <p>
+                Resuelve ejercicios sobre funciones, límites
+                y derivadas. Pon a prueba tus conocimientos
+                y aprende de cada respuesta.
+            </p>
+
+            <a href="#zona-ejercicios" class="btn-explorar">
+                Comenzar ejercicios ↓
+            </a>
+
+        </div>
+
+        <div class="portada-formula">
+            <span>f'(x)</span>
+            <small>¡A practicar!</small>
+        </div>
+
+    </section>
+
+    <section class="informacion">
+
+        <div class="info-card">
+            <span>10</span>
+            <h3>Ejercicios</h3>
+            <p>Por cada ronda.</p>
+        </div>
+
+        <div class="info-card">
+            <span>∞</span>
+            <h3>Intentos</h3>
+            <p>Practica nuevamente.</p>
+        </div>
+
+        <div class="info-card">
+            <span>✓</span>
+            <h3>Resultados</h3>
+            <p>Revisa tus respuestas.</p>
+        </div>
+
+    </section>
+
+    <section class="instrucciones">
+
+        <h2>Antes de comenzar</h2>
+
+        <p>
+            Lee cada pregunta y selecciona la respuesta
+            que consideres correcta.
+        </p>
+
+        <ul>
+            <li>Se mostrarán 10 ejercicios por ronda.</li>
+            <li>Los ejercicios cambian al iniciar otra ronda.</li>
+            <li>Recibirás una explicación al revisar tus resultados.</li>
+            <li>Cada respuesta correcta suma un punto.</li>
+        </ul>
+
+    </section>
+
+    <section class="zona-ejercicios" id="zona-ejercicios">
+
+        <div class="encabezado-ejercicios">
+
+            <div>
+                <span class="subtitulo">ACTIVIDAD INTERACTIVA</span>
+                <h2>Resuelve los ejercicios</h2>
+            </div>
+
+            <div class="contador">
+                <span id="progreso">0 / 10</span>
+                <small>Respondidos</small>
+            </div>
+
+        </div>
+
+        <div class="barra-progreso">
+            <div id="barraProgreso"></div>
+        </div>
+
+        <div id="contenedorPreguntas">
+
+            <div class="mensaje-inicial">
+                <div class="simbolo">∫</div>
+
+                <h3>¿Estás listo para comenzar?</h3>
+
+                <p>
+                    Presiona el botón para generar
+                    tus primeros ejercicios.
+                </p>
+
+                <button id="btnComenzar" class="btn-principal">
+                    Generar ejercicios
+                </button>
+            </div>
+
+        </div>
+
+        <div class="acciones">
+
+            <button id="btnCalificar" class="btn-principal" disabled>
+                Revisar resultados
+            </button>
+
+            <button id="btnNuevo" class="btn-secundario">
+                Nueva ronda
+            </button>
+
+        </div>
+
+        <div id="resultado" class="resultado oculto">
+
+            <span class="subtitulo">RESULTADO FINAL</span>
+
+            <h2 id="calificacion">0 / 10</h2>
+
+            <p id="mensajeResultado"></p>
+
+            <div id="resumenResultado"></div>
+
+        </div>
+
+    </section>
+</main>
+<footer class="pie">
+
+    <div class="pie-logo">∫ Mundo del Saber</div>
+
+    <p>APRENDE · DESCUBRE · CRECE</p>
+
+    <span>El conocimiento se construye practicando.</span>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/calculo_diferencial_ejercicios.js') }}"></script>
+
+</body>
+</html>

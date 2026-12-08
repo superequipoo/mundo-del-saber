@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pensamiento Estadístico - Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/pensamiento_estadistico_informacion.css') }}">
+</head>
+
+<body>
+
+<header class="encabezado">
+
+    <a href="{{ url_for('panel') }}" class="logo">
+        <span class="logo-icono">✦</span>
+        <span>Mundo del Saber</span>
+    </a>
+
+    <a href="{{ url_for('panel') }}" class="regresar">
+        ← Volver al panel
+    </a>
+
+</header>
+
+<main class="contenedor">
+
+    <section class="portada">
+
+        <div class="portada-texto">
+
+            <span class="nivel">SEXTO SEMESTRE · MATEMÁTICAS</span>
+
+            <h1>
+                Pensamiento
+                <span>Estadístico</span>
+            </h1>
+
+            <p>
+                Aprende a recopilar, organizar, representar e interpretar
+                datos para comprender situaciones de la vida cotidiana
+                y tomar decisiones fundamentadas.
+            </p>
+
+            <a href="#introduccion" class="boton-portada">
+                Comenzar a estudiar ↓
+            </a>
+
+        </div>
+
+        <div class="figura-estadistica">
+
+            <div class="grafica-decorativa">
+                <span style="height: 35%"></span>
+                <span style="height: 65%"></span>
+                <span style="height: 48%"></span>
+                <span style="height: 85%"></span>
+                <span style="height: 58%"></span>
+            </div>
+
+            <div class="formula-decorativa">
+                x̄ = Σx / n
+            </div>
+
+            <small>LOS DATOS CUENTAN HISTORIAS</small>
+
+        </div>
+
+        <div class="numero-fondo">06</div>
+
+    </section>
+
+
+    <section class="resumen">
+
+        <article>
+            <span class="resumen-numero">01</span>
+            <h3>Recolectar</h3>
+            <p>Obtener datos mediante diferentes métodos.</p>
+        </article>
+
+        <article>
+            <span class="resumen-numero">02</span>
+            <h3>Organizar</h3>
+            <p>Clasificar y ordenar la información.</p>
+        </article>
+
+        <article>
+            <span class="resumen-numero">03</span>
+            <h3>Analizar</h3>
+            <p>Encontrar patrones y comprender resultados.</p>
+        </article>
+
+        <article>
+            <span class="resumen-numero">04</span>
+            <h3>Interpretar</h3>
+            <p>Utilizar los resultados para tomar decisiones.</p>
+        </article>
+
+    </section>
+
+
+    <section class="seccion" id="introduccion">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">01 · CONCEPTOS BÁSICOS</span>
+            <h2>¿Qué es el pensamiento estadístico?</h2>
+            <div class="linea"></div>
+        </div>
+
+        <div class="bloque-introduccion">
+
+            <div class="texto-introduccion">
+
+                <p>
+                    El pensamiento estadístico es la capacidad de analizar
+                    información mediante datos, reconocer tendencias,
+                    identificar diferencias y comprender fenómenos que
+                    ocurren en nuestro entorno.
+                </p>
+
+                <p>
+                    Se utiliza para estudiar situaciones que contienen
+                    incertidumbre o variaciones. En lugar de basarse
+                    únicamente en opiniones, permite utilizar evidencias
+                    para obtener conclusiones más razonables.
+                </p>
+
+                <p>
+                    Por ejemplo, una escuela puede utilizar la estadística
+                    para conocer cuántos estudiantes prefieren una materia,
+                    cuáles son sus resultados académicos o qué actividades
+                    necesitan mejorar.
+                </p>
+
+            </div>
+
+            <div class="idea-central">
+
+                <span>IDEA PRINCIPAL</span>
+
+                <strong>
+                    Los datos permiten comprender mejor la realidad.
+                </strong>
+
+                <p>
+                    Observar, preguntar, medir y analizar son pasos
+                    importantes del pensamiento estadístico.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">02 · UTILIDAD</span>
+            <h2>¿Por qué es importante?</h2>
+            <div class="linea"></div>
+        </div>
+
+        <p class="descripcion-seccion">
+            La estadística ayuda a transformar grandes cantidades de
+            información en resultados comprensibles. Su importancia
+            se encuentra en diferentes actividades:
+        </p>
+
+        <div class="rejilla-importancia">
+
+            <article class="tarjeta">
+                <span class="icono">🎓</span>
+                <h3>Educación</h3>
+                <p>
+                    Permite analizar calificaciones, asistencia,
+                    rendimiento escolar y necesidades de aprendizaje.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <span class="icono">🏥</span>
+                <h3>Salud</h3>
+                <p>
+                    Ayuda a estudiar enfermedades, hábitos de salud
+                    y resultados de investigaciones.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <span class="icono">🌎</span>
+                <h3>Sociedad</h3>
+                <p>
+                    Facilita el análisis de población, empleo,
+                    vivienda y condiciones sociales.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <span class="icono">💼</span>
+                <h3>Economía</h3>
+                <p>
+                    Se utiliza para estudiar precios, ventas,
+                    presupuestos y comportamiento del mercado.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="seccion seccion-oscura">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">03 · FUNDAMENTOS</span>
+            <h2>¿Qué es la estadística?</h2>
+            <div class="linea"></div>
+        </div>
+
+        <p>
+            La estadística es una rama de las matemáticas que se encarga
+            de recopilar, organizar, presentar, analizar e interpretar
+            datos. Su propósito es obtener información útil para
+            describir situaciones y apoyar la toma de decisiones.
+        </p>
+
+        <div class="dos-columnas">
+
+            <article>
+                <h3>Estadística descriptiva</h3>
+
+                <p>
+                    Se encarga de organizar, resumir y presentar los datos
+                    obtenidos. Utiliza tablas, gráficas y medidas como
+                    la media, mediana y moda.
+                </p>
+
+                <div class="ejemplo-texto">
+                    Ejemplo: calcular el promedio de calificaciones
+                    de un grupo escolar.
+                </div>
+            </article>
+
+            <article>
+                <h3>Estadística inferencial</h3>
+
+                <p>
+                    Permite obtener conclusiones o realizar estimaciones
+                    sobre una población a partir del análisis de una muestra.
+                    También estudia la incertidumbre de esas conclusiones.
+                </p>
+
+                <div class="ejemplo-texto">
+                    Ejemplo: encuestar a una parte de los estudiantes
+                    para estimar la opinión de toda la escuela.
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">04 · ELEMENTOS DE ESTUDIO</span>
+            <h2>Población y muestra</h2>
+            <div class="linea"></div>
+        </div>
+
+        <div class="dos-columnas">
+
+            <article class="concepto">
+                <h3>Población</h3>
+                <p>
+                    Es el conjunto completo de personas, objetos o elementos
+                    que se desean estudiar. Puede estar formado por todos
+                    los habitantes de una ciudad, los alumnos de una escuela
+                    o los productos de una fábrica.
+                </p>
+                <strong>Ejemplo:</strong>
+                <p>Todos los estudiantes de un plantel educativo.</p>
+            </article>
+
+            <article class="concepto">
+                <h3>Muestra</h3>
+                <p>
+                    Es una parte de la población que se selecciona para
+                    realizar un estudio. Debe representar adecuadamente
+                    las características del grupo completo.
+                </p>
+                <strong>Ejemplo:</strong>
+                <p>100 estudiantes seleccionados de ese plantel.</p>
+            </article>
+
+        </div>
+
+        <div class="nota">
+            <strong>Recuerda:</strong>
+            una muestra bien seleccionada permite estudiar una población
+            sin tener que recopilar información de cada uno de sus integrantes.
+        </div>
+
+    </section>
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">05 · CLASIFICACIÓN DE DATOS</span>
+            <h2>Tipos de variables estadísticas</h2>
+            <div class="linea"></div>
+        </div>
+
+        <p class="descripcion-seccion">
+            Una variable es una característica que puede cambiar o tomar
+            diferentes valores entre los elementos de una población.
+        </p>
+
+        <div class="rejilla-variables">
+
+            <article class="tarjeta-variable">
+
+                <span class="numero-tarjeta">A</span>
+
+                <h3>Variables cualitativas</h3>
+
+                <p>
+                    Describen características o cualidades que no se
+                    representan mediante cantidades numéricas.
+                </p>
+
+                <ul>
+                    <li>Color favorito.</li>
+                    <li>Tipo de música.</li>
+                    <li>Estado civil.</li>
+                    <li>Medio de transporte.</li>
+                </ul>
+
+            </article>
+
+            <article class="tarjeta-variable">
+
+                <span class="numero-tarjeta">B</span>
+
+                <h3>Variables cuantitativas</h3>
+
+                <p>
+                    Expresan cantidades numéricas y permiten realizar
+                    operaciones matemáticas.
+                </p>
+
+                <ul>
+                    <li>Edad de una persona.</li>
+                    <li>Estatura.</li>
+                    <li>Número de hermanos.</li>
+                    <li>Calificación escolar.</li>
+                </ul>
+
+            </article>
+
+        </div>
+
+        <div class="subbloque">
+
+            <h3>Clasificación de las variables cuantitativas</h3>
+
+            <div class="dos-columnas">
+
+                <article>
+                    <h4>Discretas</h4>
+                    <p>
+                        Se obtienen mediante conteos y generalmente
+                        utilizan números enteros.
+                    </p>
+                    <span class="ejemplo-texto">
+                        Ejemplo: 2 hermanos, 5 libros o 30 estudiantes.
+                    </span>
+                </article>
+
+                <article>
+                    <h4>Continuas</h4>
+                    <p>
+                        Pueden tomar cualquier valor dentro de un intervalo,
+                        incluyendo valores decimales.
+                    </p>
+                    <span class="ejemplo-texto">
+                        Ejemplo: 1.65 metros, 36.5 °C o 2.8 litros.
+                    </span>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="seccion seccion-oscura">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">06 · OBTENCIÓN DE INFORMACIÓN</span>
+            <h2>Recolección de datos</h2>
+            <div class="linea"></div>
+        </div>
+
+        <p>
+            La recolección de datos es el proceso de obtener información
+            necesaria para realizar una investigación. Es importante
+            elegir un método adecuado según el objetivo del estudio.
+        </p>
+
+        <div class="lista-metodos">
+
+            <article>
+                <span>01</span>
+                <div>
+                    <h3>Encuesta</h3>
+                    <p>
+                        Consiste en realizar preguntas a un grupo de personas
+                        para conocer sus opiniones, preferencias o hábitos.
+                    </p>
+                </div>
+            </article>
+
+            <article>
+                <span>02</span>
+                <div>
+                    <h3>Observación</h3>
+                    <p>
+                        Consiste en registrar comportamientos, hechos o
+                        situaciones sin depender necesariamente de preguntas.
+                    </p>
+                </div>
+            </article>
+
+            <article>
+                <span>03</span>
+                <div>
+                    <h3>Entrevista</h3>
+                    <p>
+                        Permite obtener información mediante una conversación
+                        organizada entre el investigador y una persona.
+                    </p>
+                </div>
+            </article>
+
+            <article>
+                <span>04</span>
+                <div>
+                    <h3>Experimento</h3>
+                    <p>
+                        Se realiza bajo condiciones controladas para observar
+                        los resultados de determinados cambios o factores.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">07 · ORDENAR INFORMACIÓN</span>
+            <h2>Tablas de frecuencia</h2>
+            <div class="linea"></div>
+        </div>
+
+        <p>
+            Una tabla de frecuencia organiza los datos y muestra cuántas
+            veces aparece cada valor o categoría. Facilita la comparación
+            y permite identificar cuáles resultados son más comunes.
+        </p>
+
+        <h3 class="titulo-ejemplo">Ejemplo: calificaciones de un grupo</h3>
+
+        <div class="tabla-contenedor">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Calificación</th>
+                        <th>Frecuencia (fi)</th>
+                        <th>Porcentaje</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>7</td>
+                        <td>2</td>
+                        <td>20%</td>
+                    </tr>
+
+                    <tr>
+                        <td>8</td>
+                        <td>3</td>
+                        <td>30%</td>
+                    </tr>
+
+                    <tr>
+                        <td>9</td>
+                        <td>4</td>
+                        <td>40%</td>
+                    </tr>
+
+                    <tr>
+                        <td>10</td>
+                        <td>1</td>
+                        <td>10%</td>
+                    </tr>
+
+                    <tr class="fila-total">
+                        <td>Total</td>
+                        <td>10</td>
+                        <td>100%</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="nota">
+            <strong>Frecuencia absoluta (fi):</strong>
+            indica cuántas veces aparece un dato.
+
+            <br><br>
+
+            <strong>Frecuencia relativa:</strong>
+            representa la proporción de veces que aparece un valor respecto
+            al total de observaciones.
+
+            <br><br>
+
+            <strong>Frecuencia acumulada:</strong>
+            muestra la suma progresiva de las frecuencias hasta determinado valor.
+        </div>
+
+    </section>
+
+
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">08 · REPRESENTACIÓN VISUAL</span>
+            <h2>Representación gráfica de datos</h2>
+            <div class="linea"></div>
+        </div>
+
+        <p>
+            Las gráficas permiten representar la información de manera
+            visual. Ayudan a identificar diferencias, tendencias,
+            proporciones y comportamientos de un conjunto de datos.
+        </p>
+
+        <div class="rejilla-graficas">
+
+            <article class="tarjeta-grafica">
+
+                <div class="mini-grafica barras">
+                    <span style="height: 40%"></span>
+                    <span style="height: 75%"></span>
+                    <span style="height: 55%"></span>
+                    <span style="height: 90%"></span>
+                </div>
+
+                <h3>Gráfica de barras</h3>
+
+                <p>
+                    Utiliza barras rectangulares para comparar cantidades
+                    entre distintas categorías.
+                </p>
+
+                <strong>Uso:</strong>
+                <p>Comparar las preferencias de varias materias.</p>
+
+            </article>
+
+            <article class="tarjeta-grafica">
+
+                <div class="mini-grafica circular">
+                    <div></div>
+                </div>
+
+                <h3>Gráfica circular</h3>
+
+                <p>
+                    Representa un total dividido en partes o porcentajes.
+                    Cada sección muestra una proporción.
+                </p>
+
+                <strong>Uso:</strong>
+                <p>Mostrar cómo se distribuye un presupuesto.</p>
+
+            </article>
+
+            <article class="tarjeta-grafica">
+
+                <div class="mini-grafica lineal">
+                    <svg viewBox="0 0 200 100" role="img"
+                         aria-label="Ejemplo de una línea ascendente">
+                        <polyline
+                            points="5,85 45,65 85,72 125,35 165,45 195,10"
+                            fill="none"
+                            stroke="#b89555"
+                            stroke-width="5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"/>
+                    </svg>
+                </div>
+
+                <h3>Gráfica de líneas</h3>
+
+                <p>
+                    Une puntos para mostrar cambios o tendencias
+                    de una variable a lo largo del tiempo.
+                </p>
+
+                <strong>Uso:</strong>
+                <p>Representar la temperatura durante una semana.</p>
+
+            </article>
+
+            <article class="tarjeta-grafica">
+
+                <div class="mini-grafica histograma">
+                    <span style="height: 35%"></span>
+                    <span style="height: 65%"></span>
+                    <span style="height: 90%"></span>
+                    <span style="height: 55%"></span>
+                    <span style="height: 25%"></span>
+                </div>
+
+                <h3>Histograma</h3>
+
+                <p>
+                    Representa la distribución de datos numéricos agrupados
+                    en intervalos mediante barras unidas.
+                </p>
+
+                <strong>Uso:</strong>
+                <p>Analizar la distribución de edades de un grupo.</p>
+
+            </article>
+
+        </div>
+
+    </section>
+    <section class="seccion seccion-oscura">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">09 · ANÁLISIS NUMÉRICO</span>
+            <h2>Medidas de tendencia central</h2>
+            <div class="linea"></div>
+        </div>
+
+        <p>
+            Son valores que permiten resumir un conjunto de datos
+            mediante una cantidad representativa. Las principales
+            medidas son la media, la mediana y la moda.
+        </p>
+
+        <div class="medidas-grid">
+
+            <article class="medida">
+
+                <span class="simbolo-medida">x̄</span>
+
+                <h3>Media aritmética</h3>
+
+                <p>
+                    Es el promedio de los datos. Se obtiene sumando
+                    todos los valores y dividiendo el resultado
+                    entre el número total de datos.
+                </p>
+
+                <div class="formula">
+                    Media = Σx / n
+                </div>
+
+                <strong>Ejemplo:</strong>
+                <p>
+                    Datos: 6, 8 y 10.
+                    <br>
+                    (6 + 8 + 10) / 3 = 8.
+                </p>
+
+            </article>
+
+            <article class="medida">
+
+                <span class="simbolo-medida">Me</span>
+
+                <h3>Mediana</h3>
+
+                <p>
+                    Es el valor central de un conjunto de datos
+                    cuando se ordenan de menor a mayor.
+                </p>
+
+                <div class="formula">
+                    Valor central
+                </div>
+
+                <strong>Ejemplo:</strong>
+                <p>
+                    Datos: 4, 6, 8, 10, 12.
+                    <br>
+                    La mediana es 8.
+                </p>
+
+            </article>
+
+            <article class="medida">
+
+                <span class="simbolo-medida">Mo</span>
+
+                <h3>Moda</h3>
+
+                <p>
+                    Es el valor que aparece con mayor frecuencia
+                    dentro de un conjunto de datos.
+                </p>
+
+                <div class="formula">
+                    Dato más frecuente
+                </div>
+
+                <strong>Ejemplo:</strong>
+                <p>
+                    Datos: 2, 3, 3, 5, 7.
+                    <br>
+                    La moda es 3.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">10 · VARIACIÓN DE LOS DATOS</span>
+            <h2>Medidas de dispersión</h2>
+            <div class="linea"></div>
+        </div>
+
+        <p>
+            Las medidas de dispersión muestran qué tan separados o
+            concentrados se encuentran los datos. Complementan las
+            medidas de tendencia central porque permiten conocer
+            las diferencias dentro de un conjunto.
+        </p>
+
+        <div class="lista-dispersion">
+
+            <article>
+                <h3>Rango</h3>
+                <p>
+                    Es la diferencia entre el valor máximo y el mínimo.
+                </p>
+                <div class="formula">Rango = Máximo − Mínimo</div>
+                <p>Ejemplo: 15 − 5 = 10.</p>
+            </article>
+
+            <article>
+                <h3>Varianza</h3>
+                <p>
+                    Mide qué tanto se alejan los datos respecto a la media,
+                    considerando las diferencias al cuadrado.
+                </p>
+                <div class="formula">
+                    Varianza = promedio de desviaciones al cuadrado
+                </div>
+            </article>
+
+            <article>
+                <h3>Desviación estándar</h3>
+                <p>
+                    Expresa la dispersión de los datos utilizando
+                    las mismas unidades de la variable original.
+                </p>
+                <div class="formula">Desviación estándar = √Varianza</div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">11 · INCERTIDUMBRE</span>
+            <h2>Introducción a la probabilidad</h2>
+            <div class="linea"></div>
+        </div>
+
+        <p>
+            La probabilidad estudia qué tan posible es que ocurra un evento.
+            Se expresa mediante valores entre 0 y 1, o mediante porcentajes
+            entre 0% y 100%.
+        </p>
+
+        <div class="probabilidad-panel">
+
+            <div>
+                <span class="probabilidad-numero">0</span>
+                <strong>Imposible</strong>
+                <p>El evento no puede ocurrir.</p>
+            </div>
+
+            <div>
+                <span class="probabilidad-numero">0.5</span>
+                <strong>Igualmente probable</strong>
+                <p>Existen posibilidades iguales.</p>
+            </div>
+
+            <div>
+                <span class="probabilidad-numero">1</span>
+                <strong>Seguro</strong>
+                <p>El evento ocurrirá con certeza.</p>
+            </div>
+
+        </div>
+
+        <div class="formula-grande">
+            P(A) = Casos favorables / Casos posibles
+        </div>
+
+        <p>
+            Por ejemplo, al lanzar un dado justo de seis caras, la
+            probabilidad de obtener un número par es 3/6, es decir,
+            1/2 o 50%, porque existen tres resultados pares posibles
+            entre seis resultados.
+        </p>
+
+    </section>
+
+
+    <section class="seccion seccion-oscura">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">12 · APLICACIÓN PRÁCTICA</span>
+            <h2>Etapas de una investigación estadística</h2>
+            <div class="linea"></div>
+        </div>
+
+        <div class="pasos">
+
+            <article>
+                <span>1</span>
+                <div>
+                    <h3>Planteamiento del problema</h3>
+                    <p>
+                        Definir qué situación se desea investigar
+                        y cuál es el objetivo del estudio.
+                    </p>
+                </div>
+            </article>
+
+            <article>
+                <span>2</span>
+                <div>
+                    <h3>Recolección de datos</h3>
+                    <p>
+                        Obtener información mediante encuestas,
+                        observaciones, entrevistas u otros métodos.
+                    </p>
+                </div>
+            </article>
+
+            <article>
+                <span>3</span>
+                <div>
+                    <h3>Organización</h3>
+                    <p>
+                        Clasificar los datos y ordenarlos en tablas
+                        o distribuciones de frecuencia.
+                    </p>
+                </div>
+            </article>
+
+            <article>
+                <span>4</span>
+                <div>
+                    <h3>Representación</h3>
+                    <p>
+                        Elaborar gráficas que permitan visualizar
+                        los resultados de forma clara.
+                    </p>
+                </div>
+            </article>
+
+            <article>
+                <span>5</span>
+                <div>
+                    <h3>Análisis e interpretación</h3>
+                    <p>
+                        Calcular medidas estadísticas, reconocer
+                        patrones y explicar lo que significan los datos.
+                    </p>
+                </div>
+            </article>
+
+            <article>
+                <span>6</span>
+                <div>
+                    <h3>Conclusiones</h3>
+                    <p>
+                        Responder la pregunta inicial y comunicar
+                        los resultados de la investigación.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="seccion">
+
+        <div class="encabezado-seccion">
+            <span class="etiqueta">13 · PENSAMIENTO CRÍTICO</span>
+            <h2>Interpretación responsable de los datos</h2>
+            <div class="linea"></div>
+        </div>
+
+        <p>
+            No basta con obtener números o elaborar gráficas.
+            También es necesario revisar la calidad de la información
+            y analizar si las conclusiones realmente están respaldadas
+            por los datos.
+        </p>
+
+        <div class="rejilla-importancia">
+
+            <article class="tarjeta">
+                <h3>Evitar sesgos</h3>
+                <p>
+                    Las preguntas y la selección de participantes
+                    no deben favorecer una respuesta determinada.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Usar muestras adecuadas</h3>
+                <p>
+                    La muestra debe representar razonablemente
+                    a la población que se desea estudiar.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Revisar las gráficas</h3>
+                <p>
+                    Los títulos, escalas y unidades deben ser claros
+                    para evitar interpretaciones equivocadas.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Respetar la privacidad</h3>
+                <p>
+                    La información personal debe manejarse con cuidado
+                    y utilizarse de forma responsable.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="conclusion">
+
+        <span class="etiqueta">PARA RECORDAR</span>
+
+        <h2>Los datos también cuentan historias.</h2>
+
+        <p>
+            El pensamiento estadístico permite comprender situaciones,
+            reconocer patrones y tomar decisiones basadas en evidencias.
+            Gracias a sus herramientas, podemos transformar información
+            aparentemente desordenada en conocimientos útiles.
+        </p>
+
+        <div class="frase-final">
+            "Analizar los datos es aprender a comprender nuestro entorno."
+        </div>
+
+    </section>
+
+
+    <section class="navegacion-final">
+
+        <a href="{{ url_for('panel') }}" class="enlace-final">
+            ← Regresar al panel
+        </a>
+
+        <a href="{{ url_for('pensamiento_estadistico_ejercicios') }}"
+           class="enlace-final principal">
+            Practicar ejercicios →
+        </a>
+
+    </section>
+
+</main>
+
+
+<footer class="pie">
+
+    <div class="pie-logo">✦ Mundo del Saber</div>
+
+    <p>APRENDE · DESCUBRE · CRECE</p>
+
+    <span>El conocimiento transforma nuestra manera de ver el mundo.</span>
+
+</footer>
+
+</body>
+</html>

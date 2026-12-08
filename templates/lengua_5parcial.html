@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lengua y Comunicación | Quinto Parcial</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/lengua_5parcial.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header">
+
+    <a href="{{ url_for('panel') }}" class="logo">
+        <span>✦</span>
+
+        <div>
+            <strong>MUNDO DEL SABER</strong>
+            <small>APRENDE · DESCUBRE · CRECE</small>
+        </div>
+    </a>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#coleccion">Contenido</a>
+        <a href="#historia">Aprendizaje</a>
+    </nav>
+
+</header>
+
+
+<!-- PORTADA -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitulo">LENGUA Y COMUNICACIÓN · QUINTO PARCIAL</span>
+
+        <h1>
+            Las palabras construyen
+            nuevas formas de pensar.
+        </h1>
+
+        <p>
+            Aprende a interpretar información, desarrollar ideas,
+            comunicar conocimientos y utilizar el lenguaje de manera
+            clara y responsable.
+        </p>
+
+        <a href="#coleccion" class="btn-gold">
+            Explorar contenido
+        </a>
+
+        <div class="hero-details">
+            <span>✦ Comunicación</span>
+            <span>✦ Análisis</span>
+            <span>✦ Expresión</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img
+            src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1000&q=85"
+            alt="Libros y materiales de escritura"
+        >
+    </div>
+
+</section>
+
+
+<!-- INTRODUCCIÓN -->
+
+<section class="intro">
+
+    <span class="section-number">05</span>
+
+    <div>
+        <span class="subtitulo">UNA NUEVA ETAPA DE APRENDIZAJE</span>
+
+        <h2>El conocimiento comienza con una idea.</h2>
+
+        <p>
+            En este parcial fortalecerás tus habilidades de lectura,
+            escritura, investigación y comunicación. Aprenderás a
+            organizar información, interpretar distintos mensajes y
+            expresar tus ideas de manera fundamentada.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- COLECCIÓN -->
+
+<main>
+
+<section class="coleccion" id="coleccion">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="subtitulo">QUINTO PARCIAL</span>
+            <h2>Explora tu aprendizaje</h2>
+        </div>
+
+        <p>
+            Selecciona una sección para comenzar a estudiar,
+            practicar y comprobar tus conocimientos.
+        </p>
+
+    </div>
+
+
+    <div class="tarjetas">
+
+        <!-- INFORMACIÓN -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+                <img
+                    src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=85"
+                    alt="Libros y apuntes"
+                >
+
+                <span class="tarjeta-numero">01</span>
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">ESTUDIO Y CONOCIMIENTO</span>
+
+                <h3>Información</h3>
+
+                <p>
+                    Consulta los temas del quinto parcial mediante
+                    explicaciones, conceptos y ejemplos que facilitan
+                    la comprensión.
+                </p>
+
+                <a href="{{ url_for('lengua_5parcial_informacion') }}" class="enlace">
+                    Explorar información →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PREGUNTAS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+                <img
+                    src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=85"
+                    alt="Cuaderno de preguntas"
+                >
+
+                <span class="tarjeta-numero">02</span>
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">EVALUACIÓN</span>
+
+                <h3>Preguntas</h3>
+
+                <p>
+                    Comprueba cuánto has aprendido con preguntas
+                    relacionadas con los contenidos de este parcial.
+                </p>
+
+                <a href="{{ url_for('lengua_5parcial_preguntas') }}" class="enlace">
+                    Resolver preguntas →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- EJERCICIOS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+                <img
+                    src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=85"
+                    alt="Cuaderno y lápiz"
+                >
+
+                <span class="tarjeta-numero">03</span>
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">PRÁCTICA</span>
+
+                <h3>Ejercicios</h3>
+
+                <p>
+                    Desarrolla tus habilidades mediante actividades
+                    prácticas y situaciones relacionadas con los temas.
+                </p>
+
+                <a href="{{ url_for('lengua_5parcial_ejercicios') }}" class="enlace">
+                    Comenzar ejercicios →
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- SECCIÓN DESTACADA -->
+
+<section class="destacado">
+
+    <div class="destacado-imagen">
+        <img
+            src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=85"
+            alt="Biblioteca con libros"
+        >
+    </div>
+
+    <div class="destacado-contenido">
+
+        <span class="subtitulo">EL VALOR DE COMUNICAR</span>
+
+        <h2>Comprender también es aprender.</h2>
+
+        <p>
+            La comunicación permite compartir conocimientos,
+            expresar opiniones y comprender diferentes puntos
+            de vista. Desarrollar esta habilidad ayuda a participar
+            de manera activa en la escuela y en la sociedad.
+        </p>
+
+        <a href="{{ url_for('lengua_5parcial_informacion') }}" class="btn-outline">
+            Comenzar a estudiar
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- LÍNEA DE APRENDIZAJE -->
+
+<section class="historia" id="historia">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="subtitulo">TU PROCESO DE APRENDIZAJE</span>
+            <h2>Aprende paso a paso</h2>
+        </div>
+
+    </div>
+
+
+    <div class="linea">
+
+        <div class="linea-item">
+
+            <span>01</span>
+
+            <div>
+                <h3>Comprende</h3>
+
+                <p>
+                    Lee la información y reconoce los conceptos
+                    principales de cada tema.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="linea-item">
+
+            <span>02</span>
+
+            <div>
+                <h3>Practica</h3>
+
+                <p>
+                    Resuelve actividades para aplicar lo aprendido
+                    y fortalecer tus conocimientos.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="linea-item">
+
+            <span>03</span>
+
+            <div>
+                <h3>Demuestra</h3>
+
+                <p>
+                    Contesta las preguntas y comprueba tu avance
+                    en los contenidos del parcial.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer class="footer">
+
+    <div class="footer-logo">
+        ✦ MUNDO DEL SABER
+    </div>
+
+    <p>APRENDE · DESCUBRE · CRECE</p>
+
+    <div class="footer-links">
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#coleccion">Contenido</a>
+        <a href="#historia">Aprendizaje</a>
+    </div>
+
+    <div class="footer-bottom">
+        Lengua y Comunicación · Quinto parcial
+    </div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemáticas | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/matematicas.css') }}">
+</head>
+<body>
+
+<header class="encabezado">
+    <a href="{{ url_for('panel') }}" class="logo">Mundo del Saber</a>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#preparatoria">Preparatoria</a>
+        <a href="#secundaria">Secundaria</a>
+    </nav>
+</header>
+
+<main>
+    <section class="portada">
+        <div class="portada-contenido">
+            <span class="etiqueta">ÁREA DE APRENDIZAJE</span>
+            <h1>Matemáticas</h1>
+            <p>Elige tu nivel y el semestre que quieres estudiar.</p>
+
+            <a href="{{ url_for('panel') }}"
+               class="boton-principal boton-secundario">
+                Volver al panel
+            </a>
+        </div>
+    </section>
+
+    <section class="seccion-cursos" id="preparatoria">
+        <div class="titulo-seccion">
+            <span>PREPARATORIA</span>
+            <h2>Semestres</h2>
+            <p>Selecciona el semestre que quieres repasar.</p>
+        </div>
+
+        <div class="carrusel" data-carrusel>
+            <div class="contenedor-tarjetas" data-carrusel-pista>
+                <article class="categoria">
+                    <div class="numero">01</div>
+                    <div class="simbolo">➗</div>
+                    <span class="nivel">PREPARATORIA · 1.º SEMESTRE</span>
+                    <h3>Pensamiento Matemático: Pensamiento aritmético</h3>
+                    <p>Estudia y practica los temas de pensamiento aritmético.</p>
+                    <a href="{{ url_for('matematicas_1parcial') }}" class="enlace-card">Entrar al semestre →</a>
+                </article>
+
+                <article class="categoria">
+                    <div class="numero">02</div>
+                    <div class="simbolo">📐</div>
+                    <span class="nivel">PREPARATORIA · 2.º SEMESTRE</span>
+                    <h3>Pensamiento Matemático: Introducción al álgebra</h3>
+                    <p>Estudia y practica los temas de introducción al álgebra.</p>
+                    <a href="{{ url_for('matematicas_2parcial') }}" class="enlace-card">Entrar al semestre →</a>
+                </article>
+
+                <article class="categoria">
+                    <div class="numero">03</div>
+                    <div class="simbolo">📈</div>
+                    <span class="nivel">PREPARATORIA · 3.º SEMESTRE</span>
+                    <h3>Pensamiento Matemático: Pensamiento algebraico e introducción a la geometría plana</h3>
+                    <p>Estudia y practica el pensamiento algebraico y la geometría plana.</p>
+                    <a href="{{ url_for('matematicas_3parcial') }}" class="enlace-card">Entrar al semestre →</a>
+                </article>
+
+                <article class="categoria">
+                    <div class="numero">04</div>
+                    <div class="simbolo">📐</div>
+                    <span class="nivel">PREPARATORIA · 4.º SEMESTRE</span>
+                    <h3>Pensamiento Matemático: Trigonometría y geometría analítica</h3>
+                    <p>Estudia y practica trigonometría y geometría analítica.</p>
+                    <a href="{{ url_for('matematicas_4parcial') }}" class="enlace-card">Temas del semestre →</a>
+                </article>
+
+                <article class="categoria">
+                    <div class="numero">05</div>
+                    <div class="simbolo">∫</div>
+                    <span class="nivel">PREPARATORIA · 5.º SEMESTRE</span>
+                    <h3>Pensamiento Matemático: Cálculo diferencial</h3>
+                    <p>Estudia y practica los temas de cálculo diferencial.</p>
+                    <a href="{{ url_for('matematicas_5parcial') }}" class="enlace-card">Temas del semestre →</a>
+                </article>
+
+                <article class="categoria">
+                    <div class="numero">06</div>
+                    <div class="simbolo">📊</div>
+                    <span class="nivel">PREPARATORIA · 6.º SEMESTRE</span>
+                    <h3>Pensamiento Matemático: Pensamiento estadístico y probabilístico</h3>
+                    <p>Estudia y practica estadística y probabilidad.</p>
+                    <a href="{{ url_for('matematicas_6parcial') }}" class="enlace-card">Temas del semestre →</a>
+                </article>
+            </div>
+
+            <div class="controles-carrusel">
+                <button type="button" class="boton-carrusel"
+                        data-carrusel-anterior aria-label="Semestre anterior">
+                    ←
+                </button>
+                <span class="estado-carrusel" data-carrusel-estado aria-live="polite"></span>
+                <button type="button" class="boton-carrusel"
+                        data-carrusel-siguiente aria-label="Siguiente semestre">
+                    →
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion-cursos seccion-secundaria" id="secundaria">
+        <div class="titulo-seccion">
+            <span>SECUNDARIA</span>
+            <h2>Grados</h2>
+            <p>Selecciona el grado que quieres estudiar.</p>
+        </div>
+
+        <div class="contenedor-tarjetas">
+            <article class="categoria">
+                <div class="numero">01</div>
+                <div class="simbolo">✏️</div>
+                <span class="nivel">SECUNDARIA</span>
+                <h3>1.º de secundaria</h3>
+                <p>Repasa y practica matemáticas de primer grado.</p>
+                <a href="{{ url_for('matematicas_1año') }}" class="enlace-card">Entrar al curso →</a>
+            </article>
+
+            <article class="categoria">
+                <div class="numero">02</div>
+                <div class="simbolo">📘</div>
+                <span class="nivel">SECUNDARIA</span>
+                <h3>2.º de secundaria</h3>
+                <p>Repasa y practica matemáticas de segundo grado.</p>
+                <a href="{{ url_for('matematicas_2año') }}" class="enlace-card">Entrar al curso →</a>
+            </article>
+
+            <article class="categoria">
+                <div class="numero">03</div>
+                <div class="simbolo">🎓</div>
+                <span class="nivel">SECUNDARIA</span>
+                <h3>3.º de secundaria</h3>
+                <p>Repasa y practica matemáticas de tercer grado.</p>
+                <a href="{{ url_for('matematicas_3año') }}" class="enlace-card">Entrar al curso →</a>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Mundo del Saber | Cada problema es una oportunidad para aprender.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/matematicas.js') }}"></script>
+</body>
+</html>

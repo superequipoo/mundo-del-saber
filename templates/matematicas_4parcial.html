@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trigonometría y Geometría Analítica | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/matematicas_4parcial.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header">
+
+    <div class="logo">
+        <span>✦</span>
+        MUNDO DEL SABER
+        <small>CONOCIMIENTO · CIENCIA · APRENDIZAJE</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#contenido">Contenido</a>
+        <a href="#aprendizaje">Aprendizaje</a>
+    </nav>
+
+    <div class="header-icon">✧</div>
+
+</header>
+
+
+<!-- PORTADA PRINCIPAL -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitulo">
+            PREPARATORIA · CUARTO SEMESTRE
+        </span>
+
+        <h1>
+            El lenguaje<br>
+            de las formas<br>
+            y los <i>ángulos.</i>
+        </h1>
+
+        <p>
+            Explora la trigonometría y la geometría analítica.
+            Aprende a comprender los ángulos, las figuras,
+            las distancias y las relaciones matemáticas
+            que describen nuestro entorno.
+        </p>
+
+        <a href="#contenido" class="btn-gold">
+            EXPLORAR CONTENIDO →
+        </a>
+
+        <div class="hero-details">
+            <span>✧ GEOMETRÍA</span>
+            <span>✧ TRIGONOMETRÍA</span>
+            <span>✧ RAZONAMIENTO</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img
+        src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1100&q=85"
+        alt="Representaciones matemáticas y geométricas">
+
+    </div>
+
+</section>
+
+
+<!-- INTRODUCCIÓN -->
+
+<section class="intro">
+
+    <div>
+
+        <span class="subtitulo">
+            MATEMÁTICAS EN EL ESPACIO
+        </span>
+
+        <h2>
+            Comprender las formas,<br>
+            los ángulos y las distancias.
+        </h2>
+
+    </div>
+
+    <p>
+        La trigonometría estudia las relaciones entre
+        los ángulos y los lados de los triángulos.
+        Por otro lado, la geometría analítica utiliza
+        coordenadas y ecuaciones para representar
+        figuras y resolver problemas en el plano.
+    </p>
+
+</section>
+
+
+<!-- COLECCIÓN DE CONTENIDOS -->
+
+<section class="coleccion" id="contenido">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="subtitulo">
+                EXPLORA Y APRENDE
+            </span>
+
+            <h2>Contenido académico</h2>
+
+        </div>
+
+        <span class="section-number">01 — 03</span>
+
+    </div>
+
+
+    <div class="tarjetas">
+
+
+        <!-- INFORMACIÓN -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+
+                <img
+                src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=85"
+                alt="Figuras y conceptos matemáticos">
+
+                <span class="tarjeta-numero">01</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">
+                    CONOCIMIENTO
+                </span>
+
+                <h3>Información de trigonometría y geometría</h3>
+
+                <p>
+                    Estudia los conceptos, fórmulas,
+                    propiedades, figuras, ángulos y
+                    coordenadas del plano cartesiano.
+                </p>
+
+                <a href="{{ url_for('trigonometria_informacion') }}"
+                class="enlace">
+
+                    EXPLORAR INFORMACIÓN <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- EJERCICIOS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+
+                <img
+                src="https://images.unsplash.com/photo-1596495578065-6e0763fa1178?auto=format&fit=crop&w=800&q=85"
+                alt="Estudio y práctica matemática">
+
+                <span class="tarjeta-numero">02</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">
+                    PRÁCTICA
+                </span>
+
+                <h3>Ejercicios matemáticos</h3>
+
+                <p>
+                    Resuelve problemas de triángulos,
+                    razones trigonométricas, distancias
+                    y coordenadas.
+                </p>
+
+                <a href="{{ url_for('trigonometria_ejercicios') }}"
+                class="enlace">
+
+                    COMENZAR A PRACTICAR <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PREGUNTAS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+
+                <img
+                src="https://images.unsplash.com/photo-1453738773917-9c3eff1db985?auto=format&fit=crop&w=800&q=85"
+                alt="Libros y aprendizaje">
+
+                <span class="tarjeta-numero">03</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">
+                    EVALUACIÓN
+                </span>
+
+                <h3>Preguntas de matemáticas</h3>
+
+                <p>
+                    Evalúa tus conocimientos con preguntas
+                    sobre trigonometría y geometría analítica.
+                </p>
+
+                <a href="{{ url_for('trigonometria_preguntas') }}"
+                class="enlace">
+
+                    REALIZAR EVALUACIÓN <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- SECCIÓN DESTACADA -->
+
+<section class="destacado" id="aprendizaje">
+
+    <div class="destacado-imagen">
+
+        <img
+        src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1000&q=85"
+        alt="Conceptos científicos y matemáticos">
+
+    </div>
+
+    <div class="destacado-contenido">
+
+        <span class="subtitulo">
+            LA MATEMÁTICA DEL ESPACIO
+        </span>
+
+        <h2>
+            Cada ángulo<br>
+            tiene una<br>
+            <i>relación.</i>
+        </h2>
+
+        <p>
+            Las matemáticas permiten estudiar el espacio
+            y comprender cómo se relacionan las figuras.
+            A través de la trigonometría y la geometría
+            analítica podemos calcular longitudes,
+            analizar ángulos y representar posiciones.
+        </p>
+
+        <a href="{{ url_for('trigonometria_informacion') }}"
+        class="btn-outline">
+
+            DESCUBRIR MÁS →
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- RECORRIDO DE APRENDIZAJE -->
+
+<section class="historia">
+
+    <span class="subtitulo">
+        UN RECORRIDO POR EL CONOCIMIENTO
+    </span>
+
+    <h2>Tu camino de aprendizaje</h2>
+
+    <div class="linea">
+
+        <div class="linea-item">
+
+            <span>01</span>
+
+            <h3>Explora</h3>
+
+            <p>
+                Identifica los elementos geométricos,
+                ángulos y relaciones trigonométricas.
+            </p>
+
+        </div>
+
+        <div class="linea-item">
+
+            <span>02</span>
+
+            <h3>Calcula</h3>
+
+            <p>
+                Aplica fórmulas y procedimientos
+                para resolver problemas matemáticos.
+            </p>
+
+        </div>
+
+        <div class="linea-item">
+
+            <span>03</span>
+
+            <h3>Comprueba</h3>
+
+            <p>
+                Demuestra lo aprendido mediante
+                ejercicios y evaluaciones.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <h2>✦ MUNDO DEL SABER</h2>
+
+        <span>APRENDE · DESCUBRE · CRECE</span>
+
+    </div>
+
+    <div class="footer-links">
+
+        <a href="{{ url_for('panel') }}">Inicio</a>
+
+        <a href="{{ url_for('trigonometria_informacion') }}">
+            Información
+        </a>
+
+        <a href="{{ url_for('trigonometria_ejercicios') }}">
+            Ejercicios
+        </a>
+
+        <a href="{{ url_for('trigonometria_preguntas') }}">
+            Evaluación
+        </a>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>
+            PENSAMIENTO MATEMÁTICO · CUARTO SEMESTRE
+        </span>
+
+        <span>© MUNDO DEL SABER</span>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

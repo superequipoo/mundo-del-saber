@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lengua y Comunicación | 4.º semestre</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/lengua_4parcial.css') }}">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        <span>✦ Mundo del Saber</span>
+        <small>APRENDE · DESCUBRE · CRECE</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#coleccion">Contenido</a>
+        <a href="#historia">Aprendizaje</a>
+    </nav>
+
+</header>
+
+
+<!-- PORTADA -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="categoria">LENGUA Y COMUNICACIÓN · 4.º SEMESTRE</span>
+
+        <h1>Las palabras que transforman el pensamiento.</h1>
+
+        <p>
+            Explora nuevas formas de comunicar, analizar y expresar
+            tus ideas. Desarrolla habilidades para comprender textos,
+            construir argumentos y participar en diferentes situaciones
+            comunicativas.
+        </p>
+
+        <a href="#coleccion" class="btn-gold">
+            Comenzar aprendizaje
+        </a>
+
+        <div class="hero-details">
+            <span>✦ Comunicación</span>
+            <span>✦ Pensamiento crítico</span>
+            <span>✦ Expresión</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1000&q=85"
+        alt="Libros y escritura">
+    </div>
+
+</section>
+
+
+<!-- INTRODUCCIÓN -->
+
+<section class="intro">
+
+    <span class="section-number">01 / INTRODUCCIÓN</span>
+
+    <h2>Aprender a comunicar es aprender a comprender.</h2>
+
+    <p>
+        Durante este semestre fortalecerás tus habilidades de lectura,
+        escritura y expresión. Conocerás distintas maneras de organizar
+        información, analizar mensajes y compartir tus ideas de forma
+        clara, crítica y responsable.
+    </p>
+
+</section>
+
+
+<!-- COLECCIÓN -->
+
+<section class="coleccion" id="coleccion">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="section-number">02 / CONTENIDO</span>
+            <h2>Explora el conocimiento</h2>
+        </div>
+
+        <p>
+            Selecciona una sección para comenzar
+            tu recorrido de aprendizaje.
+        </p>
+
+    </div>
+
+
+    <div class="tarjetas">
+
+
+        <!-- INFORMACIÓN -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+                <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=85"
+                alt="Libros de estudio">
+
+                <span class="tarjeta-numero">01</span>
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">APRENDE</span>
+
+                <h3>Información</h3>
+
+                <p>
+                    Descubre los temas del cuarto semestre mediante
+                    explicaciones, conceptos y ejemplos que facilitan
+                    la comprensión.
+                </p>
+
+                <a href="{{ url_for('lengua_4semestre_informacion') }}"
+                   class="enlace">
+                    Explorar información →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PREGUNTAS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+                <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=85"
+                alt="Cuaderno y escritura">
+
+                <span class="tarjeta-numero">02</span>
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">EVALÚATE</span>
+
+                <h3>Preguntas</h3>
+
+                <p>
+                    Comprueba cuánto has aprendido con preguntas
+                    de opción múltiple sobre los contenidos
+                    estudiados.
+                </p>
+
+                <a href="{{ url_for('lengua_4semestre_preguntas') }}"
+                   class="enlace">
+                    Comenzar evaluación →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- EJERCICIOS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen">
+                <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=800&q=85"
+                alt="Material de aprendizaje">
+
+                <span class="tarjeta-numero">03</span>
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">PRACTICA</span>
+
+                <h3>Ejercicios</h3>
+
+                <p>
+                    Resuelve actividades para aplicar tus conocimientos,
+                    mejorar tu comprensión y desarrollar tus habilidades
+                    comunicativas.
+                </p>
+
+                <a href="{{ url_for('lengua_4semestre_ejercicios') }}"
+                   class="enlace">
+                    Resolver ejercicios →
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- SECCIÓN DESTACADA -->
+
+<section class="destacado">
+
+    <div class="destacado-imagen">
+        <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1000&q=85"
+        alt="Persona escribiendo y organizando ideas">
+    </div>
+
+    <div class="destacado-contenido">
+
+        <span class="section-number">03 / DESARROLLO</span>
+
+        <h2>Las ideas tienen poder cuando sabemos expresarlas.</h2>
+
+        <p>
+            La comunicación no consiste solamente en transmitir
+            palabras. También implica comprender diferentes puntos
+            de vista, organizar pensamientos, interpretar mensajes
+            y construir opiniones propias.
+        </p>
+
+        <a href="{{ url_for('lengua_4semestre_informacion') }}"
+           class="btn-outline">
+            Descubrir los temas
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- APRENDIZAJE -->
+
+<section class="historia" id="historia">
+
+    <span class="section-number">04 / TU APRENDIZAJE</span>
+
+    <h2>Un recorrido para desarrollar tus habilidades</h2>
+
+    <div class="linea">
+
+        <div class="linea-item">
+
+            <span>01</span>
+
+            <div>
+                <h3>Comprende</h3>
+
+                <p>
+                    Conoce los conceptos y analiza la información
+                    de cada tema.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="linea-item">
+
+            <span>02</span>
+
+            <div>
+                <h3>Practica</h3>
+
+                <p>
+                    Aplica lo aprendido mediante actividades
+                    y situaciones comunicativas.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="linea-item">
+
+            <span>03</span>
+
+            <div>
+                <h3>Demuestra</h3>
+
+                <p>
+                    Evalúa tus conocimientos y reconoce
+                    tus avances.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-logo">✦ Mundo del Saber</div>
+
+    <p>
+        Aprende, desarrolla tus ideas y construye nuevos conocimientos.
+    </p>
+
+    <div class="footer-links">
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#coleccion">Contenido</a>
+        <a href="#historia">Aprendizaje</a>
+    </div>
+
+    <div class="footer-bottom">
+        Lengua y Comunicación · Cuarto semestre
+    </div>
+
+</footer>
+
+</body>
+</html>

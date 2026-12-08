@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicios de Trigonometría | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/trigonometria_ejercicios.css') }}">
+</head>
+
+<body>
+
+<header class="encabezado">
+    <div class="logo">
+        <span class="simbolo">✦</span>
+        <div>
+            <h1>Mundo del Saber</h1>
+            <p>APRENDE · DESCUBRE · CRECE</p>
+        </div>
+    </div>
+
+    <a href="{{ url_for('trigonometria_informacion') }}"
+       class="volver">← Regresar</a>
+</header>
+
+<main class="contenedor">
+
+    <section class="presentacion">
+        <span class="etiqueta">MATEMÁTICAS · CUARTO SEMESTRE</span>
+
+        <h2>Ejercicios de Trigonometría</h2>
+
+        <p>
+            Pon en práctica tus conocimientos sobre triángulos,
+            razones trigonométricas y el teorema de Pitágoras.
+            Resuelve cada ejercicio paso a paso.
+        </p>
+
+        <div class="datos">
+            <div class="dato">
+                <strong>10</strong>
+                <span>Ejercicios por ronda</span>
+            </div>
+
+            <div class="dato">
+                <strong>4</strong>
+                <span>Opciones</span>
+            </div>
+
+            <div class="dato">
+                <strong>✦</strong>
+                <span>Práctica aleatoria</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="instrucciones">
+        <h3>Instrucciones</h3>
+        <p>
+            Lee cada problema y selecciona una respuesta.
+            Después de contestar, aparecerá una explicación
+            para ayudarte a comprender el procedimiento.
+        </p>
+    </section>
+
+    <section class="panel-inicio" id="panelInicio">
+        <div class="icono-inicio">△</div>
+
+        <h3>¡Es momento de practicar!</h3>
+
+        <p>
+            Cada ronda genera nuevos valores y ejercicios.
+            Intenta resolverlos con calma y revisa tus resultados.
+        </p>
+
+        <button id="iniciarBtn" class="boton-principal">
+            Comenzar ejercicios →
+        </button>
+    </section>
+
+    <section class="cuestionario oculto" id="panelQuiz">
+
+        <div class="barra-superior">
+            <span id="numeroPregunta">Ejercicio 1 de 10</span>
+            <span id="contadorPuntos">Aciertos: 0</span>
+        </div>
+
+        <div class="progreso">
+            <div class="progreso-relleno" id="progresoRelleno"></div>
+        </div>
+
+        <div class="categoria" id="categoriaPregunta">
+            RAZONES TRIGONOMÉTRICAS
+        </div>
+
+        <div class="contenido-pregunta">
+            <h3 id="textoPregunta">
+                Aquí aparecerá el ejercicio.
+            </h3>
+
+            <div class="datos-ejercicio" id="datosEjercicio"></div>
+        </div>
+
+        <div class="opciones" id="contenedorOpciones"></div>
+
+        <div class="retroalimentacion oculto" id="retroalimentacion">
+            <h4 id="tituloRetroalimentacion"></h4>
+            <p id="textoRetroalimentacion"></p>
+        </div>
+
+        <div class="acciones">
+            <button id="siguienteBtn" class="boton-principal oculto">
+                Siguiente ejercicio →
+            </button>
+        </div>
+
+    </section>
+</main>
+<section class="resultado oculto" id="panelResultado">
+
+    <div class="resultado-icono">✦</div>
+
+    <span class="etiqueta">PRÁCTICA FINALIZADA</span>
+
+    <h2>¡Ejercicios completados!</h2>
+
+    <p class="mensaje-resultado" id="mensajeResultado">
+        Has terminado esta ronda.
+    </p>
+
+    <div class="marcador">
+        <strong id="calificacion">0/10</strong>
+        <span>Respuestas correctas</span>
+    </div>
+
+    <div class="estadisticas">
+        <div>
+            <strong id="totalCorrectas">0</strong>
+            <span>Correctas</span>
+        </div>
+
+        <div>
+            <strong id="totalIncorrectas">0</strong>
+            <span>Incorrectas</span>
+        </div>
+
+        <div>
+            <strong id="porcentaje">0%</strong>
+            <span>Porcentaje</span>
+        </div>
+    </div>
+
+    <div class="consejo" id="consejoFinal">
+        Sigue practicando para mejorar.
+    </div>
+
+    <button id="revisarBtn" class="boton-secundario">
+        Revisar procedimientos
+    </button>
+
+    <button id="reiniciarBtn" class="boton-principal">
+        Nueva ronda ↻
+    </button>
+
+</section>
+
+<section class="revision oculto" id="panelRevision">
+
+    <h2>Revisión de ejercicios</h2>
+
+    <p>
+        Aquí puedes consultar tus respuestas, las soluciones
+        correctas y los procedimientos.
+    </p>
+
+    <div id="listaRevision"></div>
+
+    <button id="volverResultadoBtn" class="boton-secundario">
+        Volver a resultados
+    </button>
+
+</section>
+
+<footer class="pie">
+    <span>✦</span>
+    <p>Mundo del Saber · Aprende algo nuevo cada día</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/trigonometria_ejercicios.js') }}"></script>
+
+</body>
+</html>

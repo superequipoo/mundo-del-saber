@@ -1,0 +1,508 @@
+:root {
+    --negro: #071622;
+    --azul: #102735;
+    --azul-claro: #294454;
+    --dorado: #b89555;
+    --oro: #dfc48b;
+    --crema: #eee6d8;
+    --blanco: #fffaf0;
+    --texto: #625f58;
+    --borde: #d7c9b3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: var(--crema);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    background: var(--negro);
+    color: var(--blanco);
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid var(--dorado);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--oro);
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 16px;
+}
+
+.logo-icono {
+    font-size: 25px;
+}
+
+.regresar {
+    color: var(--blanco);
+    text-decoration: none;
+    border: 1px solid var(--dorado);
+    padding: 8px 15px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.regresar:hover {
+    background: var(--dorado);
+    color: var(--negro);
+}
+
+/* CONTENEDOR */
+
+.contenedor {
+    width: 90%;
+    max-width: 1050px;
+    margin: 35px auto;
+}
+
+/* PORTADA */
+
+.portada {
+    background: linear-gradient(135deg, var(--negro), var(--azul));
+    color: var(--blanco);
+    padding: 45px;
+    border: 1px solid var(--dorado);
+    border-radius: 17px;
+    margin-bottom: 25px;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: var(--dorado);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.portada h1 {
+    color: var(--oro);
+    font-size: 37px;
+    margin-bottom: 12px;
+}
+
+.portada p {
+    max-width: 700px;
+    color: var(--crema);
+}
+
+.datos {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.datos div {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid var(--dorado);
+    border-radius: 10px;
+    padding: 12px 22px;
+    min-width: 110px;
+    display: flex;
+    flex-direction: column;
+}
+
+.datos strong {
+    color: var(--oro);
+    font-size: 22px;
+}
+
+.datos span {
+    font-size: 12px;
+    color: var(--crema);
+}
+
+/* INSTRUCCIONES */
+
+.instrucciones {
+    background: var(--blanco);
+    border-left: 5px solid var(--dorado);
+    border-radius: 10px;
+    padding: 23px 28px;
+    margin-bottom: 25px;
+}
+
+.instrucciones h2 {
+    color: var(--azul);
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+
+.instrucciones p {
+    margin-bottom: 5px;
+}
+
+/* ZONA DE PREGUNTAS */
+
+.zona-preguntas {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 18px rgba(7,22,34,0.05);
+}
+
+/* PROGRESO */
+
+.progreso-contenedor {
+    margin-bottom: 25px;
+}
+
+.progreso-texto {
+    display: flex;
+    justify-content: space-between;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.progreso-fondo {
+    width: 100%;
+    height: 10px;
+    background: var(--crema);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#barraProgreso {
+    height: 100%;
+    width: 0%;
+    background: var(--dorado);
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+/* MENSAJE INICIAL */
+
+.mensaje-inicial {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.mensaje-inicial span {
+    display: block;
+    color: var(--dorado);
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.mensaje-inicial h2 {
+    color: var(--azul);
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.mensaje-inicial p {
+    margin-bottom: 20px;
+}
+
+/* PREGUNTAS */
+
+.pregunta {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 23px;
+    margin-bottom: 20px;
+}
+
+.pregunta-categoria {
+    color: var(--dorado);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.pregunta h3 {
+    color: var(--azul);
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.numero-pregunta {
+    color: var(--dorado);
+    margin-right: 6px;
+}
+
+.opciones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.opcion {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--crema);
+    border: 1px solid var(--borde);
+    border-radius: 9px;
+    padding: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+    color: var(--texto);
+}
+
+.opcion:hover {
+    border-color: var(--dorado);
+    background: #f5eddf;
+}
+
+.opcion input {
+    accent-color: var(--azul);
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+.opcion.seleccionada {
+    border: 2px solid var(--dorado);
+    background: #f1e5cd;
+    color: var(--azul);
+}
+
+.opcion.correcta {
+    border: 2px solid #43845c;
+    background: #e3f0e5;
+}
+
+.opcion.incorrecta {
+    border: 2px solid #b85b50;
+    background: #f6e5e2;
+}
+
+.opcion input:disabled {
+    cursor: default;
+}
+
+/* BOTONES */
+
+.botones {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 25px;
+}
+
+.btn {
+    border: 2px solid var(--dorado);
+    border-radius: 28px;
+    padding: 12px 25px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.principal {
+    background: var(--azul);
+    color: var(--oro);
+}
+
+.principal:hover:not(:disabled) {
+    background: var(--dorado);
+    color: var(--negro);
+}
+
+.secundario {
+    background: var(--crema);
+    color: var(--azul);
+}
+
+.secundario:hover {
+    background: var(--dorado);
+    color: var(--negro);
+}
+
+/* RESULTADO */
+
+.resultado {
+    background: var(--azul);
+    color: var(--crema);
+    text-align: center;
+    border: 2px solid var(--dorado);
+    border-radius: 15px;
+    padding: 35px;
+    margin-top: 25px;
+}
+
+.resultado h2 {
+    color: var(--oro);
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+.resultado h3 {
+    color: var(--oro);
+    margin-bottom: 10px;
+}
+
+.resultado p {
+    max-width: 650px;
+    margin: auto;
+}
+
+/* REVISIÓN */
+
+.revision {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 15px;
+    padding: 28px;
+    margin-top: 25px;
+}
+
+.revision h2 {
+    color: var(--azul);
+    margin-bottom: 8px;
+}
+
+.revision > p {
+    margin-bottom: 20px;
+}
+
+.revision-item {
+    border-left: 4px solid var(--dorado);
+    background: var(--crema);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 13px;
+}
+
+.revision-item h3 {
+    color: var(--azul);
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.revision-item p {
+    margin-top: 5px;
+}
+
+.estado-correcto {
+    color: #34734b;
+    font-weight: bold;
+}
+
+.estado-incorrecto {
+    color: #a33e35;
+    font-weight: bold;
+}
+
+/* UTILIDADES */
+
+.oculto {
+    display: none;
+}
+
+/* PIE */
+
+.pie {
+    background: var(--negro);
+    color: var(--oro);
+    text-align: center;
+    padding: 27px;
+    border-top: 3px solid var(--dorado);
+    letter-spacing: 2px;
+}
+
+.pie p {
+    color: var(--crema);
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .encabezado {
+        padding: 15px 5%;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .regresar {
+        font-size: 12px;
+        padding: 7px 10px;
+    }
+
+    .contenedor {
+        width: 93%;
+        margin: 22px auto;
+    }
+
+    .portada {
+        padding: 30px 23px;
+    }
+
+    .portada h1 {
+        font-size: 29px;
+    }
+
+    .portada p {
+        font-size: 14px;
+    }
+
+    .zona-preguntas {
+        padding: 20px 15px;
+    }
+
+    .opciones {
+        grid-template-columns: 1fr;
+    }
+
+    .pregunta {
+        padding: 18px 14px;
+    }
+
+    .pregunta h3 {
+        font-size: 16px;
+    }
+
+    .datos div {
+        min-width: 95px;
+        padding: 10px 14px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .resultado {
+        padding: 25px 18px;
+    }
+
+    .revision {
+        padding: 20px 15px;
+    }
+}

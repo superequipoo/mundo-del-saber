@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicios de Aritmética | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/aritmetica_ejercicios.css') }}">
+</head>
+
+<body>
+
+<!-- =================================
+     ENCABEZADO
+================================= -->
+
+<header class="encabezado">
+
+    <a href="{{ url_for('matematicas_1parcial') }}"
+       class="logo">
+
+        ✦ MUNDO DEL SABER
+
+        <span>APRENDE · DESCUBRE · CRECE</span>
+
+    </a>
+
+    <nav>
+        <a href="{{ url_for('matematicas_1parcial') }}">
+            Regresar
+        </a>
+
+        <a href="{{ url_for('aritmetica_informacion') }}">
+            Información
+        </a>
+
+        <a href="#practica">
+            Practicar
+        </a>
+    </nav>
+
+</header>
+
+
+<!-- =================================
+     PORTADA
+================================= -->
+
+<section class="portada">
+
+    <div class="portada-contenido">
+
+        <span class="etiqueta">
+            PENSAMIENTO MATEMÁTICO I
+        </span>
+
+        <h1>
+            El conocimiento<br>
+            se demuestra <i>practicando.</i>
+        </h1>
+
+        <p>
+            Pon a prueba tus conocimientos de aritmética
+            mediante diferentes ejercicios. Resuelve,
+            comprueba tus respuestas y mejora tus
+            habilidades matemáticas.
+        </p>
+
+        <a href="#practica" class="boton-dorado">
+            COMENZAR A PRACTICAR →
+        </a>
+
+        <div class="portada-datos">
+            <span>01 · RAZONAMIENTO</span>
+            <span>02 · CÁLCULO</span>
+            <span>03 · APRENDIZAJE</span>
+        </div>
+
+    </div>
+
+    <div class="portada-decoracion">
+
+        <div class="simbolo-grande">∑</div>
+
+        <div class="simbolo-secundario">√x</div>
+
+        <div class="simbolo-terciario">π</div>
+
+        <span>MATHEMATICAL PRACTICE</span>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     ESTADÍSTICAS
+================================= -->
+
+<section class="estadisticas">
+
+    <div class="estadistica">
+        <span class="estadistica-icono">✦</span>
+        <strong id="totalResueltos">0</strong>
+        <p>Ejercicios resueltos</p>
+    </div>
+
+    <div class="estadistica">
+        <span class="estadistica-icono">✓</span>
+        <strong id="totalCorrectos">0</strong>
+        <p>Respuestas correctas</p>
+    </div>
+
+    <div class="estadistica">
+        <span class="estadistica-icono">%</span>
+        <strong id="porcentajeAciertos">0%</strong>
+        <p>Precisión</p>
+    </div>
+
+</section>
+
+
+<!-- =================================
+     INTRODUCCIÓN
+================================= -->
+
+<section class="introduccion">
+
+    <span class="etiqueta">ÁREA DE APRENDIZAJE</span>
+
+    <h2>Aprender también significa practicar.</h2>
+
+    <p>
+        La práctica permite reforzar los conocimientos
+        adquiridos durante el estudio de la aritmética.
+        Cada actividad presenta un desafío diferente
+        que ayuda a desarrollar el pensamiento lógico,
+        la concentración y la capacidad de cálculo.
+    </p>
+
+</section>
+
+
+<!-- =================================
+     SELECCIÓN DE EJERCICIOS
+================================= -->
+
+<main class="zona-practica" id="practica">
+
+    <div class="titulo-seccion">
+
+        <span class="etiqueta">SELECCIONA TU ACTIVIDAD</span>
+
+        <h2>¿Qué deseas practicar?</h2>
+
+        <p>
+            Elige una categoría para comenzar.
+        </p>
+
+    </div>
+
+
+    <div class="categorias-grid">
+
+        <button class="categoria activa"
+                data-categoria="todos">
+
+            <span>∑</span>
+
+            <h3>Todos los temas</h3>
+
+            <p>Una combinación de diferentes operaciones.</p>
+
+        </button>
+
+
+        <button class="categoria"
+                data-categoria="suma">
+
+            <span>＋</span>
+
+            <h3>Sumas</h3>
+
+            <p>Adición de números naturales y enteros.</p>
+
+        </button>
+
+
+        <button class="categoria"
+                data-categoria="resta">
+
+            <span>−</span>
+
+            <h3>Restas</h3>
+
+            <p>Diferencias y operaciones numéricas.</p>
+
+        </button>
+
+
+        <button class="categoria"
+                data-categoria="multiplicacion">
+
+            <span>×</span>
+
+            <h3>Multiplicaciones</h3>
+
+            <p>Productos y cálculo mental.</p>
+
+        </button>
+
+
+        <button class="categoria"
+                data-categoria="division">
+
+            <span>÷</span>
+
+            <h3>Divisiones</h3>
+
+            <p>Repartos y cocientes exactos.</p>
+
+        </button>
+
+
+        <button class="categoria"
+                data-categoria="fracciones">
+
+            <span>½</span>
+
+            <h3>Fracciones</h3>
+
+            <p>Operaciones con partes de una unidad.</p>
+
+        </button>
+
+
+        <button class="categoria"
+                data-categoria="porcentajes">
+
+            <span>%</span>
+
+            <h3>Porcentajes</h3>
+
+            <p>Cálculo de porcentajes y cantidades.</p>
+
+        </button>
+
+
+        <button class="categoria"
+                data-categoria="potencias">
+
+            <span>x²</span>
+
+            <h3>Potencias y raíces</h3>
+
+            <p>Exponentes y operaciones radicales.</p>
+
+        </button>
+
+
+        <button class="categoria"
+                data-categoria="jerarquia">
+
+            <span>( )</span>
+
+            <h3>Jerarquía</h3>
+
+            <p>Orden correcto de las operaciones.</p>
+
+        </button>
+
+    </div>
+
+
+    <!-- =================================
+         PANEL DE EJERCICIOS
+    ================================= -->
+
+    <section class="panel-ejercicios">
+
+        <div class="panel-encabezado">
+
+            <div>
+                <span class="etiqueta">ZONA DE PRÁCTICA</span>
+
+                <h2 id="tituloCategoria">
+                    Todos los temas
+                </h2>
+
+                <p id="descripcionCategoria">
+                    Resuelve diferentes desafíos matemáticos.
+                </p>
+            </div>
+
+            <div class="nivel">
+                NIVEL ACADÉMICO
+                <strong>PREPARATORIA</strong>
+            </div>
+
+        </div>
+
+
+        <!-- PROGRESO -->
+
+        <div class="progreso-contenedor">
+
+            <div class="progreso-texto">
+                <span>PROGRESO DE LA SESIÓN</span>
+
+                <span id="progresoTexto">0 / 10</span>
+            </div>
+
+            <div class="barra-fondo">
+                <div class="barra-progreso"
+                     id="barraProgreso"></div>
+            </div>
+
+        </div>
+
+
+        <!-- TARJETA DINÁMICA -->
+
+        <div class="ejercicio-card" id="tarjetaEjercicio">
+
+            <div class="ejercicio-superior">
+
+                <span id="numeroEjercicio">
+                    EJERCICIO 01
+                </span>
+
+                <span class="dificultad"
+                      id="dificultadEjercicio">
+                    BÁSICO
+                </span>
+
+            </div>
+
+
+            <h3 id="preguntaEjercicio">
+                Presiona comenzar para generar tu primer ejercicio.
+            </h3>
+
+
+            <div class="operacion"
+                 id="operacionEjercicio">
+                ∑
+            </div>
+
+
+            <div class="respuesta-contenedor">
+
+                <label for="respuestaUsuario">
+                    TU RESPUESTA
+                </label>
+
+                <input
+                    type="text"
+                    id="respuestaUsuario"
+                    placeholder="Escribe tu respuesta aquí"
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+            <p class="mensaje"
+               id="mensajeResultado">
+            </p>
+
+
+            <div class="botones-ejercicio">
+
+                <button id="comprobarBtn"
+                        class="boton-comprobar"
+                        disabled>
+                    COMPROBAR RESPUESTA
+                </button>
+
+                <button id="siguienteBtn"
+                        class="boton-siguiente"
+                        disabled>
+                    SIGUIENTE →
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- CONTROLES -->
+
+        <div class="controles">
+
+            <button id="comenzarBtn"
+                    class="boton-principal">
+                COMENZAR EJERCICIOS
+            </button>
+
+            <button id="nuevosBtn"
+                    class="boton-secundario">
+                GENERAR NUEVOS EJERCICIOS ↻
+            </button>
+
+        </div>
+
+
+        <p class="nota-ejercicios">
+            ✦ Los ejercicios se generan automáticamente.
+            Cada combinación utilizada queda registrada
+            en este navegador.
+        </p>
+
+    </section>
+
+</main>
+<!-- =================================
+     RESULTADOS
+================================= -->
+
+<section class="resultados" id="resultados">
+
+    <span class="etiqueta">TU DESEMPEÑO</span>
+
+    <h2>Resumen de aprendizaje</h2>
+
+    <p>
+        Aquí podrás consultar los resultados
+        obtenidos durante tu práctica.
+    </p>
+
+    <div class="resultados-grid">
+
+        <div class="resultado-card">
+            <span>01</span>
+            <strong id="resumenResueltos">0</strong>
+            <p>Respondidos</p>
+        </div>
+
+        <div class="resultado-card">
+            <span>02</span>
+            <strong id="resumenCorrectos">0</strong>
+            <p>Correctos</p>
+        </div>
+
+        <div class="resultado-card">
+            <span>03</span>
+            <strong id="resumenIncorrectos">0</strong>
+            <p>Incorrectos</p>
+        </div>
+
+    </div>
+
+    <div class="mensaje-final" id="mensajeFinal">
+
+        <h3>¡Cada ejercicio cuenta!</h3>
+
+        <p>
+            Continúa practicando para fortalecer
+            tus conocimientos matemáticos.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     PIE DE PÁGINA
+================================= -->
+
+<footer class="pie">
+
+    <h2>✦ MUNDO DEL SABER</h2>
+
+    <span>APRENDE · DESCUBRE · CRECE</span>
+
+    <div class="pie-linea"></div>
+
+    <p>PENSAMIENTO MATEMÁTICO I</p>
+
+    <p>PREPARATORIA · PRIMER PARCIAL</p>
+
+    <p>ÁREA DE EJERCICIOS DE ARITMÉTICA</p>
+
+    <a href="{{ url_for('matematicas_1parcial') }}">
+        VOLVER AL TEMARIO
+    </a>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="{{ url_for('static', filename='js/aritmetica_ejercicios.js') }}"></script>
+
+</body>
+</html>

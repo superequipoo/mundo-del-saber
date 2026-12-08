@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pensamiento Aritmético I | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/matematicas_1parcial.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header">
+
+    <div class="logo">
+        <span>✦</span>
+        MUNDO DEL SABER
+        <small>CONOCIMIENTO · CIENCIA · APRENDIZAJE</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#coleccion">Contenido</a>
+        <a href="#historia">Aprendizaje</a>
+    </nav>
+
+    <div class="header-icon">✧</div>
+
+</header>
+
+
+<!-- PORTADA PRINCIPAL -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitulo">PRIMER PARCIAL · PREPARATORIA</span>
+
+        <h1>
+            El arte y la<br>
+            ciencia de los<br>
+            <i>números.</i>
+        </h1>
+
+        <p>
+            Explora los fundamentos del pensamiento aritmético,
+            descubre las propiedades de los números y aprende
+            a resolver problemas mediante las matemáticas.
+        </p>
+
+        <a href="#coleccion" class="btn-gold">
+            EXPLORAR CONTENIDO →
+        </a>
+
+        <div class="hero-details">
+            <span>✧ CONOCIMIENTO</span>
+            <span>✧ RAZONAMIENTO</span>
+            <span>✧ MATEMÁTICAS</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img
+        src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1100&q=85"
+        alt="Representación matemática y científica">
+    </div>
+
+</section>
+
+
+<!-- FRANJA DE INTRODUCCIÓN -->
+
+<section class="intro">
+
+    <div>
+        <span class="subtitulo">UNA DISCIPLINA FUNDAMENTAL</span>
+        <h2>Comprender los números<br>es comprender el mundo.</h2>
+    </div>
+
+    <p>
+        La aritmética permite analizar cantidades,
+        realizar operaciones y desarrollar habilidades
+        de razonamiento que utilizamos en nuestra vida diaria.
+    </p>
+
+</section>
+
+
+<!-- COLECCIÓN DE CONTENIDOS -->
+
+<section class="coleccion" id="coleccion">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="subtitulo">EXPLORA Y APRENDE</span>
+            <h2>Contenido académico</h2>
+        </div>
+
+        <span class="section-number">01 — 03</span>
+
+    </div>
+
+
+    <div class="tarjetas">
+
+        <!-- INFORMACIÓN -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen imagen-uno">
+
+                <img
+                src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=85"
+                alt="Números y matemáticas">
+
+                <span class="tarjeta-numero">01</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">CONOCIMIENTO</span>
+
+                <h3>Información de aritmética</h3>
+
+                <p>
+                    Conoce los conceptos, propiedades,
+                    operaciones y fundamentos de la aritmética.
+                </p>
+
+                <a href="{{ url_for('aritmetica_informacion') }}"
+                class="enlace">
+                    EXPLORAR INFORMACIÓN <span>↗</span>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- EJERCICIOS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen imagen-dos">
+
+                <img
+                src="https://images.unsplash.com/photo-1596495578065-6e0763fa1178?auto=format&fit=crop&w=800&q=85"
+                alt="Estudio y ejercicios matemáticos">
+
+                <span class="tarjeta-numero">02</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">PRÁCTICA</span>
+
+                <h3>Ejercicios de aritmética</h3>
+
+                <p>
+                    Pon a prueba tus conocimientos con
+                    operaciones y problemas generados
+                    para practicar.
+                </p>
+
+                <a href="{{ url_for('aritmetica_ejercicios') }}"
+                class="enlace">
+                    COMENZAR A PRACTICAR <span>↗</span>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PREGUNTAS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen imagen-tres">
+
+                <img
+                src="https://images.unsplash.com/photo-1453738773917-9c3eff1db985?auto=format&fit=crop&w=800&q=85"
+                alt="Libros y estudio">
+
+                <span class="tarjeta-numero">03</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">EVALUACIÓN</span>
+
+                <h3>Preguntas de aritmética</h3>
+
+                <p>
+                    Comprueba cuánto aprendiste mediante
+                    preguntas sobre los temas estudiados.
+                </p>
+
+                <a href="{{ url_for('aritmetica_preguntas') }}"
+                class="enlace">
+                    REALIZAR EVALUACIÓN <span>↗</span>
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- SECCIÓN DESTACADA -->
+
+<section class="destacado" id="historia">
+
+    <div class="destacado-imagen">
+
+        <img
+        src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1000&q=85"
+        alt="Matemáticas y conocimiento">
+
+    </div>
+
+    <div class="destacado-contenido">
+
+        <span class="subtitulo">ENFOQUE DE APRENDIZAJE</span>
+
+        <h2>
+            El pensamiento<br>
+            detrás de cada<br>
+            <i>operación.</i>
+        </h2>
+
+        <p>
+            Aprender aritmética no consiste únicamente
+            en memorizar resultados. También implica
+            comprender procedimientos, identificar
+            relaciones y desarrollar el razonamiento lógico.
+        </p>
+
+        <a href="{{ url_for('aritmetica_informacion') }}"
+        class="btn-outline">
+            DESCUBRIR MÁS →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- LÍNEA DE APRENDIZAJE -->
+
+<section class="historia">
+
+    <span class="subtitulo">UN RECORRIDO POR EL CONOCIMIENTO</span>
+
+    <h2>Tu camino de aprendizaje</h2>
+
+    <div class="linea">
+
+        <div class="linea-item">
+
+            <span>01</span>
+
+            <h3>Descubre</h3>
+
+            <p>
+                Conoce los conceptos y fundamentos
+                de la aritmética.
+            </p>
+
+        </div>
+
+        <div class="linea-item">
+
+            <span>02</span>
+
+            <h3>Practica</h3>
+
+            <p>
+                Resuelve operaciones y desarrolla
+                tus habilidades matemáticas.
+            </p>
+
+        </div>
+
+        <div class="linea-item">
+
+            <span>03</span>
+
+            <h3>Demuestra</h3>
+
+            <p>
+                Responde preguntas y comprueba
+                lo que has aprendido.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <h2>✦ MUNDO DEL SABER</h2>
+
+        <span>APRENDE · DESCUBRE · CRECE</span>
+
+    </div>
+
+    <div class="footer-links">
+
+        <a href="{{ url_for('panel') }}">Inicio</a>
+
+        <a href="{{ url_for('aritmetica_informacion') }}">
+            Información
+        </a>
+
+        <a href="{{ url_for('aritmetica_ejercicios') }}">
+            Ejercicios
+        </a>
+
+        <a href="{{ url_for('aritmetica_preguntas') }}">
+            Evaluación
+        </a>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>PENSAMIENTO ARITMÉTICO I · PRIMER PARCIAL</span>
+
+        <span>© MUNDO DEL SABER</span>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

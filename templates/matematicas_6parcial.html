@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pensamiento Estadístico y Probabilístico | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/matematicas_6parcial.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header-est">
+
+    <div class="logo-est">
+        ✦ MUNDO DEL SABER
+        <small>CIENCIA · DATOS · CONOCIMIENTO</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#contenido">Contenido</a>
+        <a href="#aprendizaje">Aprendizaje</a>
+    </nav>
+
+</header>
+
+
+<!-- PORTADA -->
+
+<section class="hero-est">
+
+    <div class="hero-texto-est">
+
+        <span class="etiqueta-est">
+            PREPARATORIA · SEXTO SEMESTRE
+        </span>
+
+        <h1>
+            El arte de<br>
+            interpretar<br>
+            los <i>datos.</i>
+        </h1>
+
+        <p>
+            Descubre el pensamiento estadístico y probabilístico.
+            Aprende a recopilar información, interpretar datos,
+            comprender gráficos y analizar la posibilidad
+            de que ocurran diferentes acontecimientos.
+        </p>
+
+        <a href="#contenido" class="boton-dorado-est">
+            EXPLORAR CONTENIDO →
+        </a>
+
+        <div class="detalles-est">
+            <span>✧ ESTADÍSTICA</span>
+            <span>✧ PROBABILIDAD</span>
+            <span>✧ ANÁLISIS DE DATOS</span>
+        </div>
+
+    </div>
+
+    <div class="hero-imagen-est">
+
+        <img
+        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85"
+        alt="Gráficas y análisis de datos">
+
+    </div>
+
+</section>
+
+
+<!-- INTRODUCCIÓN -->
+
+<section class="introduccion-est">
+
+    <div>
+
+        <span class="etiqueta-est">
+            EL MUNDO A TRAVÉS DE LOS DATOS
+        </span>
+
+        <h2>
+            Los datos cuentan<br>
+            historias.
+        </h2>
+
+    </div>
+
+    <p>
+        El pensamiento estadístico permite organizar,
+        analizar e interpretar información para comprender
+        diferentes situaciones. Por otra parte, la probabilidad
+        estudia qué tan posible es que ocurra un acontecimiento.
+        Ambas herramientas ayudan a tomar decisiones,
+        identificar patrones y comprender fenómenos
+        de la vida cotidiana.
+    </p>
+
+</section>
+
+
+<!-- CONTENIDO PRINCIPAL -->
+
+<section class="coleccion-est" id="contenido">
+
+    <div class="encabezado-est">
+
+        <div>
+
+            <span class="etiqueta-est">
+                EXPLORA Y DESCUBRE
+            </span>
+
+            <h2>Contenido académico</h2>
+
+        </div>
+
+        <span class="numero-est">01 — 03</span>
+
+    </div>
+
+
+    <div class="tarjetas-est">
+
+
+        <!-- INFORMACIÓN -->
+
+        <article class="tarjeta-est">
+
+            <div class="imagen-est">
+
+                <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=85"
+                alt="Análisis estadístico">
+
+                <span>01</span>
+
+            </div>
+
+            <div class="contenido-est">
+
+                <small>CONOCIMIENTO</small>
+
+                <h3>Información estadística y probabilidad</h3>
+
+                <p>
+                    Aprende sobre población, muestras,
+                    variables, tablas de frecuencia,
+                    medidas estadísticas y probabilidad.
+                </p>
+
+                <a href="{{ url_for('pensamiento_estadistico_informacion') }}">
+                    EXPLORAR INFORMACIÓN →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- EJERCICIOS -->
+
+        <article class="tarjeta-est">
+
+            <div class="imagen-est">
+
+                <img
+                src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=85"
+                alt="Estudio de matemáticas">
+
+                <span>02</span>
+
+            </div>
+
+            <div class="contenido-est">
+
+                <small>PRÁCTICA</small>
+
+                <h3>Ejercicios de estadística</h3>
+
+                <p>
+                    Resuelve problemas de porcentajes,
+                    promedios, interpretación de gráficas
+                    y cálculo de probabilidades.
+                </p>
+
+                <a href="{{ url_for('pensamiento_estadistico_ejercicios') }}">
+                    COMENZAR A PRACTICAR →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PREGUNTAS -->
+
+        <article class="tarjeta-est">
+
+            <div class="imagen-est">
+
+                <img
+                src="https://images.unsplash.com/photo-1453738773917-9c3eff1db985?auto=format&fit=crop&w=800&q=85"
+                alt="Material de estudio">
+
+                <span>03</span>
+
+            </div>
+
+            <div class="contenido-est">
+
+                <small>EVALUACIÓN</small>
+
+                <h3>Preguntas de estadística y probabilidad</h3>
+
+                <p>
+                    Comprueba tus conocimientos con preguntas
+                    sobre interpretación de datos,
+                    medidas estadísticas y probabilidad.
+                </p>
+
+                <a href="{{ url_for('pensamiento_estadistico_preguntas') }}">
+                    REALIZAR EVALUACIÓN →
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- SECCIÓN DESTACADA -->
+
+<section class="destacado-est" id="aprendizaje">
+
+    <div class="destacado-imagen-est">
+
+        <img
+        src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=85"
+        alt="Análisis e interpretación de información">
+
+    </div>
+
+    <div class="destacado-texto-est">
+
+        <span class="etiqueta-est">
+            COMPRENDER LA INFORMACIÓN
+        </span>
+
+        <h2>
+            Detrás de cada<br>
+            dato existe<br>
+            una <i>respuesta.</i>
+        </h2>
+
+        <p>
+            La estadística transforma grandes cantidades
+            de información en datos organizados y fáciles
+            de interpretar. La probabilidad permite estudiar
+            diferentes resultados posibles y comprender
+            situaciones de incertidumbre.
+        </p>
+
+        <a href="{{ url_for('pensamiento_estadistico_informacion') }}">
+            DESCUBRIR MÁS →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- RECORRIDO DE APRENDIZAJE -->
+
+<section class="recorrido-est">
+
+    <span class="etiqueta-est">
+        TU RECORRIDO ACADÉMICO
+    </span>
+
+    <h2>Aprende paso a paso</h2>
+
+    <div class="pasos-est">
+
+        <article>
+
+            <span>01</span>
+
+            <h3>Recopila</h3>
+
+            <p>
+                Identifica datos, variables y diferentes
+                formas de obtener información.
+            </p>
+
+        </article>
+
+        <article>
+
+            <span>02</span>
+
+            <h3>Analiza</h3>
+
+            <p>
+                Organiza los datos mediante tablas,
+                gráficas y medidas estadísticas.
+            </p>
+
+        </article>
+
+        <article>
+
+            <span>03</span>
+
+            <h3>Interpreta</h3>
+
+            <p>
+                Utiliza la probabilidad y la estadística
+                para comprender resultados.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer class="footer-est">
+
+    <div class="footer-logo-est">
+
+        <h2>✦ MUNDO DEL SABER</h2>
+
+        <span>APRENDE · DESCUBRE · CRECE</span>
+
+    </div>
+
+    <div class="footer-enlaces-est">
+
+        <a href="{{ url_for('panel') }}">Inicio</a>
+
+        <a href="{{ url_for('pensamiento_estadistico_informacion') }}">
+            Información
+        </a>
+
+        <a href="{{ url_for('pensamiento_estadistico_ejercicios') }}">
+            Ejercicios
+        </a>
+
+        <a href="{{ url_for('pensamiento_estadistico_preguntas') }}">
+            Evaluación
+        </a>
+
+    </div>
+
+    <div class="footer-final-est">
+
+        <span>PREPARATORIA · SEXTO SEMESTRE</span>
+
+        <span>© MUNDO DEL SABER</span>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

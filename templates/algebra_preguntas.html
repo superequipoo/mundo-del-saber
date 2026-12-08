@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Preguntas de Álgebra - Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/algebra_preguntas.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="encabezado">
+
+    <a href="{{ url_for('inicio') }}" class="logo">
+        ✦ MUNDO DEL SABER
+        <span>APRENDE · DESCUBRE · CRECE</span>
+    </a>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="{{ url_for('algebra_informacion') }}">Información</a>
+        <a href="{{ url_for('algebra_ejercicios') }}">Ejercicios</a>
+    </nav>
+
+</header>
+
+<main>
+
+<!-- PORTADA -->
+
+<section class="portada">
+
+    <div class="portada-contenido">
+
+        <span class="etiqueta">
+            SEGUNDO SEMESTRE · MATEMÁTICAS
+        </span>
+
+        <h1>
+            Pon a prueba<br>
+            tu conocimiento<br>
+            <i>en Álgebra.</i>
+        </h1>
+
+        <p>
+            Demuestra lo que has aprendido mediante preguntas
+            sobre lenguaje algebraico, expresiones, operaciones,
+            exponentes, productos notables, factorización y ecuaciones.
+        </p>
+
+        <a href="#zona-preguntas" class="boton-dorado">
+            COMENZAR CUESTIONARIO →
+        </a>
+
+        <div class="portada-datos">
+            <span>✦ OPCIÓN MÚLTIPLE</span>
+            <span>✦ 10 PREGUNTAS</span>
+            <span>✦ APRENDIZAJE</span>
+        </div>
+
+    </div>
+
+    <div class="portada-decoracion">
+
+        <span class="simbolo-secundario">x²</span>
+
+        <div class="simbolo-grande">∑</div>
+
+        <span class="simbolo-terciario">√x</span>
+
+        <span>EL LENGUAJE DE LAS MATEMÁTICAS</span>
+
+    </div>
+
+</section>
+
+<!-- ESTADÍSTICAS -->
+
+<section class="estadisticas">
+
+    <div class="estadistica">
+        <span class="estadistica-icono">✦</span>
+        <strong id="preguntasTotales">10</strong>
+        <p>Preguntas por sesión</p>
+    </div>
+
+    <div class="estadistica">
+        <span class="estadistica-icono">✓</span>
+        <strong id="aciertosTotales">0</strong>
+        <p>Aciertos acumulados</p>
+    </div>
+
+    <div class="estadistica">
+        <span class="estadistica-icono">◈</span>
+        <strong id="sesionesTotales">0</strong>
+        <p>Sesiones completadas</p>
+    </div>
+
+</section>
+
+<!-- INTRODUCCIÓN -->
+
+<section class="introduccion">
+
+    <span class="etiqueta">CONOCIMIENTO Y RAZONAMIENTO</span>
+
+    <h2>Aprender también es responder.</h2>
+
+    <p>
+        El álgebra permite representar cantidades desconocidas,
+        reconocer patrones y resolver problemas mediante símbolos
+        y operaciones. Este cuestionario te ayudará a repasar los
+        conceptos principales y reconocer qué temas necesitas reforzar.
+    </p>
+
+</section>
+
+<!-- ZONA DE PREGUNTAS -->
+
+<section class="zona-practica" id="zona-preguntas">
+
+    <div class="titulo-seccion">
+
+        <span class="etiqueta">EVALUACIÓN INTERACTIVA</span>
+
+        <h2>Selecciona tu tema</h2>
+
+        <p>
+            Elige una categoría o practica todos los temas.
+        </p>
+
+    </div>
+
+    <!-- CATEGORÍAS -->
+
+    <div class="categorias-grid">
+
+        <button class="categoria activa" data-tema="todos">
+
+            <span>∑</span>
+
+            <h3>Todos los temas</h3>
+
+            <p>
+                Preguntas variadas de álgebra.
+            </p>
+
+        </button>
+
+        <button class="categoria" data-tema="lenguaje">
+
+            <span> x </span>
+
+            <h3>Lenguaje algebraico</h3>
+
+            <p>
+                Traducción de expresiones y cantidades.
+            </p>
+
+        </button>
+
+        <button class="categoria" data-tema="expresiones">
+
+            <span>ƒ</span>
+
+            <h3>Expresiones algebraicas</h3>
+
+            <p>
+                Variables, coeficientes y términos.
+            </p>
+
+        </button>
+
+        <button class="categoria" data-tema="operaciones">
+
+            <span>±</span>
+
+            <h3>Operaciones algebraicas</h3>
+
+            <p>
+                Suma, resta, multiplicación y división.
+            </p>
+
+        </button>
+
+        <button class="categoria" data-tema="exponentes">
+
+            <span>x²</span>
+
+            <h3>Leyes de exponentes</h3>
+
+            <p>
+                Propiedades y simplificación de potencias.
+            </p>
+
+        </button>
+
+        <button class="categoria" data-tema="productos">
+
+            <span>▣</span>
+
+            <h3>Productos notables</h3>
+
+            <p>
+                Fórmulas y desarrollos algebraicos.
+            </p>
+
+        </button>
+
+        <button class="categoria" data-tema="factorizacion">
+
+            <span>⌘</span>
+
+            <h3>Factorización</h3>
+
+            <p>
+                Factores comunes y diferencia de cuadrados.
+            </p>
+
+        </button>
+
+        <button class="categoria" data-tema="ecuaciones">
+
+            <span>=</span>
+
+            <h3>Ecuaciones</h3>
+
+            <p>
+                Resolución de incógnitas.
+            </p>
+
+        </button>
+
+    </div>
+
+    <!-- PANEL DE PREGUNTAS -->
+
+    <div class="panel-ejercicios" id="panelPreguntas">
+
+        <div class="panel-encabezado">
+
+            <div>
+
+                <span class="etiqueta">CUESTIONARIO DE ÁLGEBRA</span>
+
+                <h2 id="tituloTema">Todos los temas</h2>
+
+                <p id="descripcionTema">
+                    Responde preguntas variadas para comprobar
+                    tus conocimientos.
+                </p>
+
+            </div>
+
+            <div class="nivel">
+                NIVEL
+                <strong id="nivelActual">MIXTO</strong>
+            </div>
+
+        </div>
+
+        <!-- PROGRESO -->
+
+        <div class="progreso-contenedor">
+
+            <div class="progreso-texto">
+
+                <span>PROGRESO DEL CUESTIONARIO</span>
+
+                <span id="contadorPreguntas">0 / 10</span>
+
+            </div>
+
+            <div class="barra-fondo">
+                <div class="barra-progreso" id="barraProgreso"></div>
+            </div>
+
+        </div>
+
+        <!-- TARJETA -->
+
+        <div class="ejercicio-card" id="preguntaCard">
+
+            <div class="ejercicio-superior">
+
+                <span id="numeroPregunta">PREGUNTA 01</span>
+
+                <span class="dificultad" id="dificultadPregunta">
+                    BÁSICO
+                </span>
+
+            </div>
+
+            <h3 id="preguntaTexto">
+                Presiona comenzar para iniciar el cuestionario.
+            </h3>
+
+            <div class="operacion" id="operacion">
+                x + y
+            </div>
+
+            <!-- RESPUESTAS -->
+
+            <div class="respuesta-contenedor">
+
+                <span class="instruccion">
+                    SELECCIONA UNA RESPUESTA
+                </span>
+
+                <div class="opciones" id="opciones">
+
+                    <button class="opcion" disabled>
+                        A. Respuesta
+                    </button>
+
+                    <button class="opcion" disabled>
+                        B. Respuesta
+                    </button>
+
+                    <button class="opcion" disabled>
+                        C. Respuesta
+                    </button>
+
+                    <button class="opcion" disabled>
+                        D. Respuesta
+                    </button>
+
+                </div>
+
+            </div>
+
+            <p class="mensaje" id="mensaje"></p>
+
+            <!-- EXPLICACIÓN -->
+
+            <div class="explicacion" id="explicacion">
+
+                <strong>EXPLICACIÓN</strong>
+
+                <p id="explicacionTexto"></p>
+
+            </div>
+
+            <!-- BOTONES -->
+
+            <div class="botones-ejercicio">
+
+                <button
+                    class="boton-comprobar"
+                    id="comprobarBtn"
+                    disabled>
+
+                    COMPROBAR RESPUESTA
+
+                </button>
+
+                <button
+                    class="boton-siguiente"
+                    id="siguienteBtn"
+                    disabled>
+
+                    SIGUIENTE PREGUNTA →
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CONTROLES -->
+
+        <div class="controles">
+
+            <button class="boton-principal" id="comenzarBtn">
+                COMENZAR CUESTIONARIO
+            </button>
+
+            <button class="boton-secundario" id="nuevosBtn">
+                GENERAR NUEVO CUESTIONARIO
+            </button>
+
+        </div>
+
+        <p class="nota-ejercicios">
+            Lee cada pregunta con atención. Después de comprobar
+            tu respuesta podrás consultar una explicación.
+        </p>
+
+    </div>
+
+</section>
+<!-- RESULTADOS -->
+
+<section class="resultados" id="resultados">
+
+    <span class="etiqueta">RESUMEN DE APRENDIZAJE</span>
+
+    <h2>Tu resultado</h2>
+
+    <p>
+        Consulta cómo te fue al completar el cuestionario.
+    </p>
+
+    <div class="resultados-grid">
+
+        <div class="resultado-card">
+            <span>✓</span>
+            <strong id="resultadoAciertos">0</strong>
+            <p>Respuestas correctas</p>
+        </div>
+
+        <div class="resultado-card">
+            <span>✕</span>
+            <strong id="resultadoErrores">0</strong>
+            <p>Respuestas incorrectas</p>
+        </div>
+
+        <div class="resultado-card">
+            <span>★</span>
+            <strong id="resultadoPorcentaje">0%</strong>
+            <p>Porcentaje obtenido</p>
+        </div>
+
+    </div>
+
+    <div class="mensaje-final">
+
+        <h3 id="mensajeFinalTitulo">
+            ¡Comienza a poner a prueba tus conocimientos!
+        </h3>
+
+        <p id="mensajeFinalTexto">
+            Completa un cuestionario para conocer tu resultado.
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+
+<footer class="pie">
+
+    <h2>✦ MUNDO DEL SABER</h2>
+
+    <span>APRENDE · DESCUBRE · CRECE</span>
+
+    <p>ÁLGEBRA · SEGUNDO SEMESTRE</p>
+
+    <p>El conocimiento se construye con práctica.</p>
+
+    <a href="{{ url_for('algebra_informacion') }}">
+        REGRESAR A LA INFORMACIÓN
+    </a>
+
+</footer>
+
+<script src="{{ url_for('static',
+filename='js/algebra_preguntas.js') }}"></script>
+
+</body>
+</html>

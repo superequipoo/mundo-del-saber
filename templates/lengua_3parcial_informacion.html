@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Información · Lengua y Comunicación III</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/lengua_3parcial_informacion.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header">
+
+    <div class="logo">
+        <span>✦</span>
+        MUNDO DEL SABER
+        <small>CONOCIMIENTO · CIENCIA · APRENDIZAJE</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="{{ url_for('lengua_3parcial') }}">Tercer parcial</a>
+    </nav>
+
+    <div class="header-icon">✧</div>
+
+</header>
+
+
+<!-- PORTADA -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitulo">
+            LENGUA Y COMUNICACIÓN · TERCER PARCIAL
+        </span>
+
+        <h1>
+            Comprender<br>
+            para poder<br>
+            <i>comunicar.</i>
+        </h1>
+
+        <p>
+            Aprende sobre la comunicación, los medios de
+            información, la argumentación y las diferentes
+            formas de expresar ideas. Conoce cómo se construyen
+            los mensajes y cómo interpretarlos.
+        </p>
+
+        <a href="#temas" class="btn-gold">
+            COMENZAR A ESTUDIAR →
+        </a>
+
+        <div class="hero-details">
+            <span>✧ COMUNICACIÓN</span>
+            <span>✧ ANÁLISIS</span>
+            <span>✧ EXPRESIÓN</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img
+        src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1100&q=85"
+        alt="Periódicos y medios de información">
+    </div>
+
+</section>
+
+
+<!-- INTRODUCCIÓN -->
+
+<section class="intro">
+
+    <div>
+        <span class="subtitulo">CONOCIMIENTO Y COMUNICACIÓN</span>
+
+        <h2>
+            Las palabras permiten<br>
+            compartir el conocimiento.
+        </h2>
+    </div>
+
+    <p>
+        La lengua y la comunicación son fundamentales
+        para expresar pensamientos, interpretar mensajes
+        y participar en la sociedad. En este parcial
+        conocerás distintas herramientas para analizar
+        y producir información.
+    </p>
+
+</section>
+
+
+<!-- CONTENIDO ACADÉMICO -->
+
+<section class="temas" id="temas">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="subtitulo">CONTENIDO ACADÉMICO</span>
+            <h2>Temas del tercer parcial</h2>
+        </div>
+
+        <span class="section-number">01 — 06</span>
+
+    </div>
+
+
+    <!-- TEMA 1 -->
+
+    <article class="tema">
+
+        <div class="tema-imagen">
+            <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85"
+            alt="Personas comunicándose">
+        </div>
+
+        <div class="tema-contenido">
+
+            <span class="categoria">TEMA 01 · COMUNICACIÓN</span>
+
+            <h2>1. La comunicación y sus elementos</h2>
+
+            <p>
+                La comunicación es el proceso mediante el cual
+                las personas intercambian información, ideas,
+                sentimientos y conocimientos.
+            </p>
+
+            <p>
+                Para que exista comunicación se necesitan
+                diferentes elementos que permiten transmitir
+                y comprender un mensaje.
+            </p>
+
+            <h3>Elementos de la comunicación</h3>
+
+            <ul>
+                <li><strong>Emisor:</strong> persona que transmite el mensaje.</li>
+                <li><strong>Receptor:</strong> quien recibe e interpreta la información.</li>
+                <li><strong>Mensaje:</strong> contenido que se desea comunicar.</li>
+                <li><strong>Código:</strong> conjunto de signos utilizados, como un idioma.</li>
+                <li><strong>Canal:</strong> medio por el que se transmite el mensaje.</li>
+                <li><strong>Contexto:</strong> situación en la que ocurre la comunicación.</li>
+            </ul>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                Una profesora explica un tema a sus estudiantes.
+                La profesora es el emisor, los alumnos son los
+                receptores y la explicación es el mensaje.
+            </div>
+
+            <div class="destacado">
+                La comunicación puede ser oral, escrita,
+                visual o no verbal.
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- TEMA 2 -->
+
+    <article class="tema">
+
+        <div class="tema-imagen">
+            <img
+            src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=85"
+            alt="Noticias y periódicos">
+        </div>
+
+        <div class="tema-contenido">
+
+            <span class="categoria">TEMA 02 · INFORMACIÓN</span>
+
+            <h2>2. Medios de comunicación e información</h2>
+
+            <p>
+                Los medios de comunicación son herramientas
+                que permiten transmitir noticias, conocimientos
+                y acontecimientos a un público.
+            </p>
+
+            <p>
+                Gracias a ellos podemos conocer lo que sucede
+                en nuestra comunidad, país y en otras partes
+                del mundo.
+            </p>
+
+            <h3>Principales medios</h3>
+
+            <ul>
+                <li><strong>Prensa:</strong> periódicos, revistas y publicaciones impresas.</li>
+                <li><strong>Radio:</strong> transmite información mediante sonidos y voz.</li>
+                <li><strong>Televisión:</strong> combina imágenes, sonidos y mensajes.</li>
+                <li><strong>Internet:</strong> permite consultar y compartir información digital.</li>
+                <li><strong>Redes sociales:</strong> facilitan la comunicación entre usuarios.</li>
+            </ul>
+
+            <h3>Importancia de verificar la información</h3>
+
+            <p>
+                No toda la información que encontramos es verdadera.
+                Por eso es importante revisar quién la publica,
+                cuándo se publicó y si existen fuentes confiables
+                que respalden lo que afirma.
+            </p>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                Antes de compartir una noticia en redes sociales,
+                conviene comprobarla en medios reconocidos
+                y consultar su fuente original.
+            </div>
+
+        </div>
+
+    </article>
+    <!-- TEMA 3 -->
+
+    <article class="tema">
+
+        <div class="tema-imagen">
+            <img
+            src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=85"
+            alt="Escritura de textos">
+        </div>
+
+        <div class="tema-contenido">
+
+            <span class="categoria">TEMA 03 · ARGUMENTACIÓN</span>
+
+            <h2>3. Textos argumentativos</h2>
+
+            <p>
+                Un texto argumentativo tiene como propósito
+                defender una opinión o postura sobre un tema
+                mediante razones, ejemplos y evidencias.
+            </p>
+
+            <h3>Características</h3>
+
+            <ul>
+                <li>Presenta una postura o tesis.</li>
+                <li>Incluye argumentos que respaldan una opinión.</li>
+                <li>Puede utilizar datos y ejemplos.</li>
+                <li>Busca convencer o persuadir al lector.</li>
+                <li>Termina con una conclusión.</li>
+            </ul>
+
+            <h3>Estructura</h3>
+
+            <ul>
+                <li><strong>Introducción:</strong> presenta el tema y la postura.</li>
+                <li><strong>Desarrollo:</strong> explica los argumentos.</li>
+                <li><strong>Conclusión:</strong> resume las ideas y reafirma la postura.</li>
+            </ul>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                La lectura debe fomentarse en las escuelas porque
+                mejora el vocabulario, desarrolla la imaginación
+                y fortalece la comprensión.
+            </div>
+
+            <div class="destacado">
+                Un argumento debe apoyarse en razones claras,
+                no solamente en opiniones.
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- TEMA 4 -->
+
+    <article class="tema">
+
+        <div class="tema-imagen">
+            <img
+            src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=900&q=85"
+            alt="Escritura y organización de ideas">
+        </div>
+
+        <div class="tema-contenido">
+
+            <span class="categoria">TEMA 04 · REDACCIÓN</span>
+
+            <h2>4. Producción y organización de textos</h2>
+
+            <p>
+                La producción de textos consiste en expresar
+                ideas por escrito de manera ordenada, clara
+                y comprensible para el lector.
+            </p>
+
+            <h3>Etapas de la escritura</h3>
+
+            <ul>
+                <li><strong>Planeación:</strong> elegir el tema, propósito y destinatario.</li>
+                <li><strong>Redacción:</strong> desarrollar las ideas en un borrador.</li>
+                <li><strong>Revisión:</strong> comprobar que el texto tenga claridad y coherencia.</li>
+                <li><strong>Corrección:</strong> mejorar ortografía, puntuación y gramática.</li>
+                <li><strong>Publicación:</strong> presentar la versión final.</li>
+            </ul>
+
+            <h3>Propiedades de un buen texto</h3>
+
+            <ul>
+                <li><strong>Coherencia:</strong> las ideas mantienen una relación lógica.</li>
+                <li><strong>Cohesión:</strong> las oraciones se conectan correctamente.</li>
+                <li><strong>Claridad:</strong> el mensaje se entiende fácilmente.</li>
+                <li><strong>Corrección:</strong> respeta las reglas del idioma.</li>
+            </ul>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                Para escribir un ensayo primero se organiza
+                la información, después se redactan los párrafos
+                y finalmente se revisa el resultado.
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- TEMA 5 -->
+
+    <article class="tema">
+
+        <div class="tema-imagen">
+            <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"
+            alt="Tecnología y comunicación digital">
+        </div>
+
+        <div class="tema-contenido">
+
+            <span class="categoria">TEMA 05 · COMUNICACIÓN DIGITAL</span>
+
+            <h2>5. Comunicación en entornos digitales</h2>
+
+            <p>
+                La comunicación digital utiliza dispositivos
+                y plataformas tecnológicas para intercambiar
+                mensajes, imágenes, documentos y otros contenidos.
+            </p>
+
+            <h3>Características</h3>
+
+            <ul>
+                <li>Permite comunicarse a grandes distancias.</li>
+                <li>Facilita el intercambio rápido de información.</li>
+                <li>Puede combinar texto, audio, imagen y video.</li>
+                <li>Permite la interacción entre muchas personas.</li>
+            </ul>
+
+            <h3>Uso responsable</h3>
+
+            <p>
+                Es importante respetar a los demás, proteger
+                los datos personales, evitar compartir información
+                sin verificar y utilizar un lenguaje adecuado.
+            </p>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                Una videollamada permite que estudiantes
+                y profesores compartan información aunque
+                se encuentren en lugares diferentes.
+            </div>
+
+            <div class="destacado">
+                La tecnología facilita la comunicación,
+                pero requiere responsabilidad y pensamiento crítico.
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- TEMA 6 -->
+
+    <article class="tema">
+
+        <div class="tema-imagen">
+            <img
+            src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=85"
+            alt="Personas participando en una exposición">
+        </div>
+
+        <div class="tema-contenido">
+
+            <span class="categoria">TEMA 06 · EXPRESIÓN ORAL</span>
+
+            <h2>6. Exposición y expresión oral</h2>
+
+            <p>
+                La expresión oral permite comunicar ideas
+                y conocimientos mediante la voz. Se utiliza
+                en exposiciones, debates, entrevistas y
+                conversaciones.
+            </p>
+
+            <h3>Elementos de una buena exposición</h3>
+
+            <ul>
+                <li>Conocer el tema que se va a presentar.</li>
+                <li>Organizar la información en introducción, desarrollo y conclusión.</li>
+                <li>Hablar con claridad y volumen adecuado.</li>
+                <li>Mantener contacto visual con el público.</li>
+                <li>Utilizar ejemplos y materiales de apoyo.</li>
+                <li>Responder preguntas de manera respetuosa.</li>
+            </ul>
+
+            <h3>La comunicación no verbal</h3>
+
+            <p>
+                También comunicamos mediante gestos, postura,
+                movimientos y expresiones faciales. Estos
+                elementos complementan lo que decimos.
+            </p>
+
+            <div class="ejemplo">
+                <strong>Ejemplo:</strong>
+                Durante una exposición, una persona puede
+                explicar un tema mientras utiliza imágenes
+                para facilitar la comprensión del público.
+            </div>
+
+        </div>
+
+    </article>
+    <!-- RESUMEN -->
+
+    <section class="resumen">
+
+        <span class="subtitulo">REPASO GENERAL</span>
+
+        <h2>Lo que aprendiste</h2>
+
+        <p>
+            Durante este parcial conociste distintos aspectos
+            de la comunicación y la producción de mensajes.
+            Recuerda los conceptos principales:
+        </p>
+
+        <div class="resumen-grid">
+
+            <div class="resumen-item">
+                <span>01</span>
+                <h3>Comunicación</h3>
+                <p>
+                    Intercambio de mensajes entre un emisor
+                    y un receptor.
+                </p>
+            </div>
+
+            <div class="resumen-item">
+                <span>02</span>
+                <h3>Medios</h3>
+                <p>
+                    Herramientas que permiten transmitir
+                    información a la sociedad.
+                </p>
+            </div>
+
+            <div class="resumen-item">
+                <span>03</span>
+                <h3>Argumentación</h3>
+                <p>
+                    Defensa de una postura mediante
+                    razones y evidencias.
+                </p>
+            </div>
+
+            <div class="resumen-item">
+                <span>04</span>
+                <h3>Redacción</h3>
+                <p>
+                    Organización y expresión escrita
+                    de ideas.
+                </p>
+            </div>
+
+            <div class="resumen-item">
+                <span>05</span>
+                <h3>Comunicación digital</h3>
+                <p>
+                    Intercambio de información mediante
+                    herramientas tecnológicas.
+                </p>
+            </div>
+
+            <div class="resumen-item">
+                <span>06</span>
+                <h3>Expresión oral</h3>
+                <p>
+                    Comunicación de ideas mediante
+                    la voz y el lenguaje corporal.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOTÓN DE EJERCICIOS -->
+
+    <section class="seccion-ejercicios">
+
+        <span class="subtitulo">CONTINÚA APRENDIENDO</span>
+
+        <h2>¿Listo para poner a prueba tus conocimientos?</h2>
+
+        <p>
+            Ahora que conoces los temas del tercer parcial,
+            puedes continuar con las actividades para reforzar
+            lo aprendido.
+        </p>
+
+        <a href="{{ url_for('lengua_3parcial_ejercicios') }}"
+           class="btn-gold">
+            IR A LOS EJERCICIOS →
+        </a>
+
+    </section>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <h2>✦ MUNDO DEL SABER</h2>
+
+        <span>APRENDE · DESCUBRE · CRECE</span>
+
+    </div>
+
+    <div class="footer-links">
+
+        <a href="{{ url_for('panel') }}">Inicio</a>
+
+        <a href="{{ url_for('lengua_3parcial') }}">
+            Tercer parcial
+        </a>
+
+        <a href="{{ url_for('lengua_3parcial_preguntas') }}">
+            Preguntas
+        </a>
+
+        <a href="{{ url_for('lengua_3parcial_ejercicios') }}">
+            Ejercicios
+        </a>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>LENGUA Y COMUNICACIÓN III</span>
+
+        <span>© MUNDO DEL SABER</span>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

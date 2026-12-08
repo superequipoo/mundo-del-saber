@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lengua y Comunicación I | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/lengua_1parcial.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="header">
+
+    <div class="logo">
+        <span>✦</span>
+        MUNDO DEL SABER
+        <small>CONOCIMIENTO · CIENCIA · APRENDIZAJE</small>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#coleccion">Contenido</a>
+        <a href="#historia">Aprendizaje</a>
+    </nav>
+
+    <div class="header-icon">✧</div>
+
+</header>
+
+
+<!-- PORTADA PRINCIPAL -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitulo">PRIMER PARCIAL · PREPARATORIA</span>
+
+        <h1>
+            El poder de<br>
+            las palabras<br>
+            <i>y la lectura.</i>
+        </h1>
+
+        <p>
+            Explora los fundamentos de la lengua y la comunicación,
+            descubre diferentes formas de interpretar textos
+            y desarrolla habilidades para comprender y expresar ideas.
+        </p>
+
+        <a href="#coleccion" class="btn-gold">
+            EXPLORAR CONTENIDO →
+        </a>
+
+        <div class="hero-details">
+            <span>✧ LECTURA</span>
+            <span>✧ COMUNICACIÓN</span>
+            <span>✧ CONOCIMIENTO</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img
+        src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1100&q=85"
+        alt="Libros y escritura">
+    </div>
+
+</section>
+
+
+<!-- FRANJA DE INTRODUCCIÓN -->
+
+<section class="intro">
+
+    <div>
+        <span class="subtitulo">UNA HABILIDAD FUNDAMENTAL</span>
+        <h2>Comprender las palabras<br>es comprender nuestro entorno.</h2>
+    </div>
+
+    <p>
+        La lengua y la comunicación nos permiten expresar
+        pensamientos, compartir información, interpretar
+        mensajes y relacionarnos con otras personas.
+    </p>
+
+</section>
+<!-- COLECCIÓN DE CONTENIDOS -->
+
+<section class="coleccion" id="coleccion">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="subtitulo">EXPLORA Y APRENDE</span>
+            <h2>Contenido académico</h2>
+        </div>
+
+        <span class="section-number">01 — 03</span>
+
+    </div>
+
+
+    <div class="tarjetas">
+
+        <!-- INFORMACIÓN -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen imagen-uno">
+
+                <img
+                src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=85"
+                alt="Libros de lectura">
+
+                <span class="tarjeta-numero">01</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">CONOCIMIENTO</span>
+
+                <h3>Información de Lengua y Comunicación</h3>
+
+                <p>
+                    Aprende los conceptos fundamentales de la
+                    comunicación, el lenguaje, los textos
+                    y la comprensión lectora.
+                </p>
+
+                <a href="{{ url_for('lengua_1parcial_informacion') }}"
+                class="enlace">
+                    EXPLORAR INFORMACIÓN <span>↗</span>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- TIPOS DE LECTURA -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen imagen-dos">
+
+                <img
+                src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=85"
+                alt="Biblioteca y libros">
+
+                <span class="tarjeta-numero">02</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">COMPRENSIÓN LECTORA</span>
+
+                <h3>Tipos de lectura</h3>
+
+                <p>
+                    Descubre diferentes formas de leer,
+                    interpretar textos e identificar
+                    información importante.
+                </p>
+
+                <a href="{{ url_for('tiposlectura') }}"
+                class="enlace">
+                    EXPLORAR LECTURAS <span>↗</span>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PREGUNTAS -->
+
+        <article class="tarjeta">
+
+            <div class="tarjeta-imagen imagen-tres">
+
+                <img
+                src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=85"
+                alt="Cuaderno y estudio">
+
+                <span class="tarjeta-numero">03</span>
+
+            </div>
+
+            <div class="tarjeta-contenido">
+
+                <span class="categoria">EVALUACIÓN</span>
+
+                <h3>Preguntas de Lengua y Comunicación</h3>
+
+                <p>
+                    Comprueba tus conocimientos mediante
+                    preguntas sobre comunicación,
+                    lenguaje y comprensión de textos.
+                </p>
+
+                <a href="{{ url_for('lengua_1parcial_preguntas') }}"
+                class="enlace">
+                    REALIZAR EVALUACIÓN <span>↗</span>
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- SECCIÓN DESTACADA -->
+
+<section class="destacado" id="historia">
+
+    <div class="destacado-imagen">
+
+        <img
+        src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1000&q=85"
+        alt="Lectura y aprendizaje">
+
+    </div>
+
+    <div class="destacado-contenido">
+
+        <span class="subtitulo">ENFOQUE DE APRENDIZAJE</span>
+
+        <h2>
+            El conocimiento<br>
+            comienza con<br>
+            <i>una lectura.</i>
+        </h2>
+
+        <p>
+            Aprender lengua y comunicación no consiste
+            únicamente en conocer palabras. También implica
+            comprender mensajes, interpretar ideas,
+            expresar opiniones y desarrollar el pensamiento crítico.
+        </p>
+
+        <a href="{{ url_for('lengua_1parcial_informacion') }}"
+        class="btn-outline">
+            DESCUBRIR MÁS →
+        </a>
+
+    </div>
+
+</section>
+<!-- LÍNEA DE APRENDIZAJE -->
+
+<section class="historia">
+
+    <span class="subtitulo">UN RECORRIDO POR EL CONOCIMIENTO</span>
+
+    <h2>Tu camino de aprendizaje</h2>
+
+    <div class="linea">
+
+        <div class="linea-item">
+
+            <span>01</span>
+
+            <h3>Comprende</h3>
+
+            <p>
+                Aprende los fundamentos del lenguaje
+                y la comunicación.
+            </p>
+
+        </div>
+
+        <div class="linea-item">
+
+            <span>02</span>
+
+            <h3>Lee</h3>
+
+            <p>
+                Explora diferentes tipos de lectura
+                y desarrolla tu comprensión.
+            </p>
+
+        </div>
+
+        <div class="linea-item">
+
+            <span>03</span>
+
+            <h3>Demuestra</h3>
+
+            <p>
+                Responde preguntas y comprueba
+                lo que has aprendido.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <h2>✦ MUNDO DEL SABER</h2>
+
+        <span>APRENDE · DESCUBRE · CRECE</span>
+
+    </div>
+
+    <div class="footer-links">
+
+        <a href="{{ url_for('panel') }}">Inicio</a>
+
+        <a href="{{ url_for('lengua_1parcial_informacion') }}">
+            Información
+        </a>
+
+        <a href="{{ url_for('tiposlectura') }}">
+            Tipos de lectura
+        </a>
+
+        <a href="{{ url_for('lengua_1parcial_preguntas') }}">
+            Evaluación
+        </a>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>LENGUA Y COMUNICACIÓN I · PRIMER PARCIAL</span>
+
+        <span>© MUNDO DEL SABER</span>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
